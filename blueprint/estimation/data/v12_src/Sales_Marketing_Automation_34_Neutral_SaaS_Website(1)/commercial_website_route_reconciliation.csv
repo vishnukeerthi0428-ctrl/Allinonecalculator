@@ -1,0 +1,35 @@
+﻿id,previous_name,previous_access,current_name,current_access,decision
+W01,Business growth platform homepage,Public,Home,Public,Repurposed / retained ID; neutral SaaS service only
+W02,Company and startup business directory,Public,Automation categories,Public,Repurposed / retained ID; neutral SaaS service only
+W03,Individual startup website,Public,Automation family details,Public,Repurposed / retained ID; neutral SaaS service only
+W04,"Product, service and programme catalog",Public,Complete automation catalog,Public,Repurposed / retained ID; neutral SaaS service only
+W05,"Product, service or programme details",Public,Individual automation details,Public,Repurposed / retained ID; neutral SaaS service only
+W06,Approved pricing and commercial packages,Public / Portal,Plans & automation selection,Public,Repurposed / retained ID; neutral SaaS service only
+W07,Industry and business solution pages,Public,Industry solution guide,Public,Repurposed / retained ID; neutral SaaS service only
+W08,"Blog, articles and knowledge centre",Public,Resources & automation guides,Public,Repurposed / retained ID; neutral SaaS service only
+W09,"Case studies, testimonials and business evidence",Public,Illustrative use cases,Public,Repurposed / retained ID; neutral SaaS service only
+W10,Campaign landing pages,Public,Campaign automation overview,Public,Repurposed / retained ID; neutral SaaS service only
+W11,AI website chat assistant,Public,Automation selection assistant,Public,Repurposed / retained ID; neutral SaaS service only
+W12,General business enquiry,Public,Service enquiry,Public,Repurposed / retained ID; neutral SaaS service only
+W13,Product demo and partnership enquiry,Public,Product demo & partnership enquiry,Public,Repurposed / retained ID; neutral SaaS service only
+W14,Request for quotation,Public / Portal,Custom quotation request,Public,Repurposed / retained ID; neutral SaaS service only
+W15,Project requirement submission,Public / Portal,Automation requirements builder,Public,Repurposed / retained ID; neutral SaaS service only
+W16,Supplier registration and product supply enquiry,Public / Portal,Channel & integration options,Public,Repurposed / retained ID; neutral SaaS service only
+W17,Student training and institutional enquiry,Public / Portal,Service delivery models,Public,Repurposed / retained ID; neutral SaaS service only
+W18,Meeting and appointment booking,Public / Portal,Consultation & demo booking,Public,Repurposed / retained ID; neutral SaaS service only
+W19,Webinar and event registration,Public,Product webinars & events,Public,Repurposed / retained ID; neutral SaaS service only
+W20,Partner referral form,Public,Service referral programme,Public,Repurposed / retained ID; neutral SaaS service only
+W21,"Customer registration, login and recovery",Authentication,Client sign-in & recovery,Demo entry,Repurposed / retained ID; neutral SaaS service only
+W22,Customer self-service dashboard,Portal,Client service dashboard,Private demo,Repurposed / retained ID; neutral SaaS service only
+W23,Proposal and quotation review,Portal,Subscription quotation review,Private demo,Repurposed / retained ID; neutral SaaS service only
+W24,Agreement review and e-signature,Portal,Service agreement review,Private demo,Repurposed / retained ID; neutral SaaS service only
+W25,"Order, project and service status",Portal,Subscription order status,Private demo,Repurposed / retained ID; neutral SaaS service only
+W26,Payment and invoice status,Portal,Billing & invoice status,Private demo,Repurposed / retained ID; neutral SaaS service only
+W27,Customer onboarding and document exchange,Portal,Private onboarding checklist,Private demo,Repurposed / retained ID; neutral SaaS service only
+W28,"Support, feedback and renewal requests",Portal,"Support, feedback & renewal",Private demo,Repurposed / retained ID; neutral SaaS service only
+W29,Communication preferences and opt-out,Public / Portal,Communication preferences,Private demo,Repurposed / retained ID; neutral SaaS service only
+W30,"Contact, privacy, terms and help centre",Public / Portal,"Contact, privacy & help",Public,Repurposed / retained ID; neutral SaaS service only
+W31,"SaaS introduction, plans & demo",Public,Compare bundles & service coverage,Public,Repurposed / retained ID; neutral SaaS service only
+W32,Startup & third-party client registration,Public / identity verification,Private client registration,Public entry,Repurposed / retained ID; neutral SaaS service only
+W33,AI business onboarding & configuration wizard,Authenticated SaaS applicant,Private configuration wizard,Private demo,Repurposed / retained ID; neutral SaaS service only
+W34,SaaS client service portal,Authenticated SaaS client,Client service portal,Private demo,Repurposed / retained ID; neutral SaaS service only

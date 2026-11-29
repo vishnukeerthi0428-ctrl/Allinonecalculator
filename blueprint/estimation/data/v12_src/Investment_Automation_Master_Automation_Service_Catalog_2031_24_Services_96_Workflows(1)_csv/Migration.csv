@@ -1,0 +1,28 @@
+Investment Automation | Service and workflow migration,,,,,
+"Retained IDs, new service IDs, and scope transitions. Existing subscription rights must not be silently revoked.",,,,,
+
+Service ID,Decision,Previous service / source,2031 service,Previous workflows,Target workflows,Workflow transition,Entitlement transition
+INV-SVC-01,Retain + expand,Global Funding & Investor Discovery Automation,Global Funding & Investor Discovery Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-02,Retain + expand,Investor Intelligence & Qualification Automation,Investor Intelligence & Qualification Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-03,Retain + expand,Investor Contact Intelligence Automation,Investor Contact Intelligence Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-04,Retain + expand,Investor Email Outreach Automation,Investor Email Outreach Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-05,Retain + expand,Investor WhatsApp Engagement Automation,Investor WhatsApp Engagement Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-06,Retain + expand,Investor Follow-up & Engagement Sequence Automation,Investor Follow-up & Engagement Sequence Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-07,Retain + expand,Investor Conversation & Objection Resolution Automation,Investor Conversation & Objection Resolution Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-08,Retain + expand,Investor Meeting & Briefing Automation,Investor Meeting & Briefing Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-09,Retain + expand,Fundraising Pitch & Financial Scenario Automation,Fundraising Pitch & Financial Scenario Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-10,Retain + expand,Due Diligence & Secure Data Room Automation,Due Diligence & Secure Data Room Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-11,Retain + expand,"Investment Terms, Offers & Agreement Automation","Investment Terms, Offers & Agreement Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-12,Retain + expand,Investment Receipt & Financial Reconciliation Automation,Investment Receipt & Financial Reconciliation Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-13,Retain + expand,Legal Investment Closing & Statutory Task Automation,Legal Investment Closing & Statutory Task Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-14,Retain + expand,Investor Reporting & Capital Lifecycle Automation,Investor Reporting & Capital Lifecycle Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-15,Retain + expand,"Fundraising CRM, Pipeline & Analytics Automation","Fundraising CRM, Pipeline & Analytics Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-16,Retain + expand,Private Website Enquiry & Integration Automation,Private Website Enquiry & Integration Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+INV-SVC-17,New service,,Grant & Non-Dilutive Funding Application Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+INV-SVC-18,New service,,Debt Financing & Credit Readiness Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+INV-SVC-19,New service,,Continuous Fundraising Readiness & Financial Intelligence Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+INV-SVC-20,New service,,Cap Table & Ownership Intelligence Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+INV-SVC-21,New service,,"ESG, Climate & Impact Funding Intelligence Automation",0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+INV-SVC-22,New service,,Cross-Border Funding Compliance Coordination Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+INV-SVC-23,New service,,Board & Shareholder Governance Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+INV-SVC-24,New service,,"Investor Identity, Ownership & Risk Evidence Automation",0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites

@@ -1,0 +1,17 @@
+Investment Automation | 2031 master automation service catalog,,,,
+"Current target architecture: independent SKU subscriptions, named workflows, protected private operations and explicit readiness gates.",,,,
+
+Scope metric,Previous,Target,Net increase,Definition / constraint
+Independent services,16,24,8,One service = one selectable SKU; all availability conditional.
+Named workflows,48,96,48,Four per service; existing WF01–03 retained; add WF04.
+Catalog fields,30,50,20,Both Service Catalog and Workflow Catalog.
+Original capabilities,100,100,0,"Original IDs and names retained; 25 foundation, 75 selectable legacy entries."
+Acceptance scenarios,64,120,56,Minimum one workflow and one entitlement scenario per SKU; all Not run.
+Shared logical engines,,15,,Reusable types; not separately billed or necessarily separate services.
+Website / Admin design,,19 / 51,,Existing route counts only; additional workspace fit not yet reconciled.
+Commercial model,,Full / partial / selective,,No compulsory upstream SKU if valid authorized input supplied.
+Service pricing,,Quotation pending,,Cost Model is illustrative text/compute only; live fees excluded.
+Neutral public site,,SaaS catalog only,,"No client or owned-startup profile, data or operational records."
+Release readiness,,Proposed; Not run,,"No new software, UI, API or database implementation claimed."
+Scope migration,,No service ID deleted,,SM procurement split; honor previously purchased entitlements.
+Horizon,,2027–2031,,"Design target, not prediction or rollout commitment."

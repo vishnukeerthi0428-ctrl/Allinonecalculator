@@ -57,7 +57,11 @@ def date_at(months):
 
 
 def tbl(head, rows):
-    out = ["| " + " | ".join(head) + " |", "|" + "|".join(["---"] * len(head)) + "|"]
+    # dashes proportional to content width, so pandoc sizes wide text columns sensibly (PDF and DOCX)
+    w = [max([len(str(h))] + [len(str(r[j])) for r in rows if j < len(r)]) for j, h in enumerate(head)]
+    w = [max(3, min(60, x)) for x in w]
+    w[0] = max(w[0], 10)
+    out = ["| " + " | ".join(head) + " |", "|" + "|".join("-" * x for x in w) + "|"]
     out += ["| " + " | ".join(str(c).replace("|", "/").replace("\n", " ") for c in r) + " |" for r in rows]
     return "\n".join(out) + "\n"
 
@@ -587,6 +591,8 @@ def build_xlsx(path):
             ["Builder Subscriptions", "Running Subscriptions", "Running by Service", "Third-party One-time", "Unit Economics", "GST View",
              "Payment Schedule", "Tech Stack-Skills", "Risks", "Reconciliation", "Assumptions"]
     wb._sheets = [wb[n] for n in order]
+    from openpyxl.workbook.properties import CalcProperties
+    wb.calculation = CalcProperties(fullCalcOnLoad=True)
     wb.save(path)
     return TS
 
@@ -621,7 +627,7 @@ def unit_econ():
     rows = []
     def line(label, f, basis):
         rows.append([label] + [f(p) for p in PLANS] + [basis])
-    line("AI tasks per month", lambda p: p[1], "DEC-047 plan quotas; Scale illustrative")
+    rows.append(["AI tasks per month (count, not ₹)"] + [f"{p[1]:,}" for p in PLANS] + ["DEC-047 plan quotas; Scale illustrative"])
     line("AI cost (model tokens via gateway)", lambda p: p[1] * AI_RS_TASK["central"], "₹0.69 mean internal cost per workflow invocation (src Cost_Model, 252 workflows) × 1.3 for retries and review calls")
     line("Email (SES)", lambda p: p[2] * 0.10 / 1000 * FX, "$0.10 per 1,000 emails; 5k / 20k / 100k emails")
     line("WhatsApp conversations", lambda p: p[3] * 0.86, "≈ ₹0.86 per marketing conversation in India (verify Meta rate card); 0 / 1k / 5k")
@@ -833,6 +839,9 @@ def build_md(path):
                 + [b(inr(x)) for x in tot] + [b(inr(GRAND)), b(usd(GRAND))])
     A(tbl(["Epic", "Name", "Stories", "SP", "Items"] + [g for g, _ in E2E_GROUPS] + ["E2E total", "USD"], rows))
     A("### 7.2 By automation service (build end to end, and running per month)\n")
+    A("These are the costs of the elements that belong to one service only: its four workflows, SKU configuration, evaluation suites, and the screens, APIs, agents and engines "
+      "the blueprint links to that service alone. Every service also runs on the shared platform (identity, tenancy, PDP, workflow engine, gateway, billing, shared screens and APIs), "
+      "whose cost is the \"shared\" row; §7.1 shows that platform by epic.\n")
     rows = []
     for sid, a in SVC_E2E.items():
         its = [i for i in ITEMS if i["service"] == sid]
@@ -947,7 +956,7 @@ def build_md(path):
              ["Independent second reviewer, 4 days × ₹7,000", inr(S.REVIEWER_M), lakh(REVIEWER[1])], [b("Total"), "", b(lakh(STAGING[1] + REVIEWER[1]))]]))
 
     A("## 10. Per-tenant unit economics (variable cost per tenant per month)\n")
-    A(tbl(UE_HEAD, [[r[0]] + [f"{v:,.0f}" if i == 0 else inr(v) for i, v in enumerate(r[1:4])] + [r[4]] for r in UE_ROWS]))
+    A(tbl(UE_HEAD, [[r[0]] + [v if isinstance(v, str) else inr(v) for v in r[1:4]] + [r[4]] for r in UE_ROWS]))
     A("Messaging, voice and AI scale with use; the fixed lines (NOC, audits, retainer) do not. Price plans above the variable cost plus a share of the fixed lines. "
       "DEC-008 ceilings cap the owned-portfolio AI spend; SaaS tenants carry their own metered AI budget.\n")
 

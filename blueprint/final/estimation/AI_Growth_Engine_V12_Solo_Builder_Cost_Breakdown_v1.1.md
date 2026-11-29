@@ -1,7 +1,7 @@
 # AI Growth Engine: Solo-Builder Cost Breakdown for the Full V12 Scope, Itemised (v1.1)
 
 | Field | Value |
-|---|---|
+|---------------|------------------------------------------------------------|
 | Document | Solo-builder cost breakdown, v1.1 (itemised register of every deliverable); supersedes v1.0 of 28 Nov 2026 |
 | Date | 29 Nov 2026 |
 | Scope priced | Application Blueprint v1.2 (Parts 0–11.25), every buildable element: epics, stories, FRs, services, workflows, agents, automations, LLM/RAG, engines, integrations, APIs, screens, tables, rule packs, jurisdiction activations, KPIs, reports, notifications, templates, SKUs/plans/bundles, infrastructure, test programmes, compliance, documentation and programme management |
@@ -17,7 +17,7 @@ The full V12 scope is **6,972 costed items** (plus 34 epic roll-ups). One builde
 ### 1.1 Solo build cost (one-time)
 
 | Build cost element | Low | **Central** | High | USD central |
-|---|---|---|---|---|
+|------------------------------------------------------------|------------|------------|-------------|------------|
 | Builder labour (builder-days × ₹5,682) | ₹1.41 Cr | **₹2.10 Cr** | ₹3.06 Cr | $232,957 |
 | AI agent API (background agents) | ₹0.13 Cr | **₹0.20 Cr** | ₹0.29 Cr | $21,961 |
 | Builder's AI and dev subscriptions while building (inside the fee, §9.1) | ₹0.54 Cr | **₹0.80 Cr** | ₹1.16 Cr | $88,561 |
@@ -32,7 +32,7 @@ The full V12 scope is **6,972 costed items** (plus 34 epic roll-ups). One builde
 ### 1.2 Subscription costs (recurring)
 
 | Subscription element | Low | **Central** | High | USD central | Who pays |
-|---|---|---|---|---|---|
+|------------------------------------------------------------|------------|------------|------------|-----------|----------------|
 | Builder's subscriptions per month while building (already inside the build cost) | ₹45,360 | **₹45,360** | ₹45,360 | $504 | Builder (in fee) |
 | Builder's subscriptions over the whole build (176 months) | ₹0.54 Cr | **₹0.80 Cr** | ₹1.16 Cr | $88,561 | Builder (in fee) |
 | Client running subscriptions per month at steady state (32 lines, §9.2) | ₹9.05 L | **₹17.77 L** | ₹30.13 L | $19,740 | Client |
@@ -46,7 +46,7 @@ The full V12 scope is **6,972 costed items** (plus 34 epic roll-ups). One builde
 ### 1.3 Build cost by item type (central)
 
 | Item type | Items | Builder-days | Agent-days | Labour | AI agent API | Subs share | Contingency | Total build ₹ | USD | Share |
-|---|---|---|---|---|---|---|---|---|---|---|
+|---------------------------------|---------|------------|-----------|----------------|--------------|--------------|--------------|----------------|------------|--------|
 | User stories | 1,191 | 95.1 | 186.2 | ₹5,40,190 | ₹1,13,700 | ₹2,05,359 | ₹98,084 | **₹9,57,333** | $10,637 | 2.8% |
 | Functional requirements | 2,049 | 185.1 | 232.8 | ₹10,51,581 | ₹1,42,146 | ₹3,99,769 | ₹1,79,059 | **₹17,72,556** | $19,695 | 5.2% |
 | Automation services | 63 | 30.7 | 40.4 | ₹1,74,328 | ₹24,659 | ₹66,272 | ₹29,848 | **₹2,95,107** | $3,279 | 0.9% |
@@ -80,7 +80,7 @@ Test drafting and automation are folded into every item (70% of the two test poo
 ## 2. What changed from v1.0
 
 | Change | Detail |
-|---|---|
+|-----------------------|------------------------------------------------------------|
 | Itemised register | Every buildable element of blueprint v1.2 is listed with ID, name, what it does, release, epic, service, size and its cost: 6,972 items |
 | Build vs subscriptions | Build cost (§1.1, §6) and subscriptions (§1.2, §9) are separate tables; builder subscriptions are shown inside the fee, client running lines outside it |
 | Feature end-to-end view | Each epic and each automation service shows the cost of all its APIs, screens, tables, agents, automations and workflows (§7) |
@@ -92,7 +92,7 @@ Test drafting and automation are folded into every item (70% of the two test poo
 ## 3. Scope: what is being built
 
 | Item type | Items | Code |
-|---|---|---|
+|---------------------------------|-----|--------|
 | Epics/features | 34 | EPIC |
 | User stories | 1,191 | STORY |
 | Functional requirements | 2,049 | FR |
@@ -122,7 +122,7 @@ Test drafting and automation are folded into every item (70% of the two test poo
 | Programme management | 12 | PM |
 
 | Release | Content | Traditional pd (L / C / H) | Items in the register |
-|---|---|---|---|
+|----------|------------------------------------------------------------|--------------------------|---------------------|
 | R0 | Foundation and V12 platform controls | 64 / 88 / 115 | 111 |
 | R1 | Core platform + SSO/SCIM + developer platform and connectors | 848 / 1,226 / 1,725 | 2,726 |
 | R2-A | Full V12 catalogue: 39 services, 156 workflows, billing, SLA tiers, 24×7 set-up, SOC 2 Type I | 910 / 1,407 / 2,173 | 1,541 |
@@ -151,7 +151,7 @@ Test drafting and automation are folded into every item (70% of the two test poo
 The model's builder-days and AI agent person-days per activity (`activity_rows`, release by release, Recommended scenario, central) are allocated to item types by the pool map below, then to items inside each type by complexity weight. Money uses the model's own formulas per item (labour = builder-days × day rate; agent API = agent-days × $6.78 × ₹90; subscriptions = builder-days ÷ 21 × $504 × ₹90; contingency = 15% of labour + agent API). Because the allocation is done inside each release, the register reproduces the model **exactly by release**, and so by type, epic and in total.
 
 | Activity pool | Builder-days (central) | Agent-days | Allocated to |
-|---|---|---|---|
+|------------------------------------------------------------|----------------------|----------|------------------------------------------------------------|
 | Requirements analysis, backlog and user-story drafting | 93.9 | 275.5 | requirements (stories, FRs) 100% |
 | UX/UI design and accessibility | 268.3 | 95.6 | screens + UI foundation 80%, KPI dashboards 6%, reports 5%, notifications/templates 6%, prototype-derived UI 3% |
 | Architecture, security and data design | 171.7 | 113.2 | tables 50%, engines/modules + integrations 50% |
@@ -166,7 +166,7 @@ The model's builder-days and AI agent person-days per activity (`activity_rows`,
 | AI overheads (orchestration, review, provenance, rework, fleet) | 1,013.5 | — | Pro rata to every item's cost |
 
 | Group | Split between types inside the group |
-|---|---|
+|---------------------|------------------------------------------------------------|
 | Requirements | User stories 60% (by central story points), FRs 40% (by weight); epics roll up their stories |
 | Service configuration | Automation services 70%, SKU/plan/bundle configurations 30% |
 | Workflows | Service workflows 80%, platform workflows 20% |
@@ -180,7 +180,7 @@ The model's builder-days and AI agent person-days per activity (`activity_rows`,
 ### 4.3 Complexity weights (S 1 · M 2 · L 3.5 · XL 6)
 
 | Item type | Signals used |
-|---|---|
+|------------------|------------------------------------------------------------|
 | APIs | Side effect R/Q → S; W/I/S → M; A/X → L; F → XL; +1 size for PDP-gated (P, D, P+D); +1 for money/law paths that write |
 | Tables | ≤ 6 columns S, ≤ 12 M, ≤ 20 L, > 20 XL; append-only/versioned (A/V) +1 |
 | Screens | Default M; wizard/workspace/console/builder/approval/inbox/pipeline L; money/law L → XL; login/status/help/privacy S |
@@ -199,7 +199,7 @@ The model's builder-days and AI agent person-days per activity (`activity_rows`,
 ## 5. Effort and calendar by release (central)
 
 | Release | Traditional pd | Solo builder-days | AI agent person-days | Months | Start | Go-live |
-|---|---|---|---|---|---|---|
+|----------|--------------|-----------------|--------------------|---------|--------|------------|
 | R0 | 88 | 50.9 | 44.7 | 2.4 | Dec 2026 | Feb 2027 |
 | R1 | 1,226 | 709.8 | 622.7 | 33.8 | Feb 2027 | Dec 2029 |
 | R2-A | 1,407 | 814.5 | 714.6 | 38.8 | Dec 2029 | Mar 2033 |
@@ -219,7 +219,7 @@ The model's builder-days and AI agent person-days per activity (`activity_rows`,
 ### 6.1 By release: register vs model
 
 | Release | Items | Labour | AI agent API | Subs | Contingency | Register total | Model fee | Difference | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|----------|---------|----------------|--------------|--------------|--------------|----------------|----------------|----------|------------|
 | R0 | 111 | ₹2,89,461 | ₹27,288 | ₹1,10,041 | ₹47,512 | **₹4,74,302** | ₹4,74,302 | ₹0 | $5,270 |
 | R1 | 2,726 | ₹40,32,713 | ₹3,80,165 | ₹15,33,076 | ₹6,61,932 | **₹66,07,886** | ₹66,07,886 | ₹0 | $73,421 |
 | R2-A | 1,541 | ₹46,28,081 | ₹4,36,291 | ₹17,59,411 | ₹7,59,656 | **₹75,83,438** | ₹75,83,438 | ₹0 | $84,260 |
@@ -237,7 +237,7 @@ The model's builder-days and AI agent person-days per activity (`activity_rows`,
 ### 6.2 Low / central / high
 
 | Component | Low | Central | High |
-|---|---|---|---|
+|--------------------------------|--------|--------|--------|
 | Builder labour | ₹1.41 Cr | ₹2.10 Cr | ₹3.06 Cr |
 | AI and development subscriptions | ₹0.54 Cr | ₹0.80 Cr | ₹1.16 Cr |
 | Agent API | ₹0.13 Cr | ₹0.20 Cr | ₹0.29 Cr |
@@ -249,7 +249,7 @@ Low and high scale every item in proportion (the item weights do not change).
 ### 6.3 Effort by activity (central, all releases)
 
 | Activity | Traditional pd | Builder-days | AI agent person-days | Builder saving |
-|---|---|---|---|---|
+|------------------------------------------------------------|--------------|------------|--------------------|--------------|
 | Requirements analysis, backlog and user-story drafting | 446 | 93.9 | 275.5 | 79% |
 | UX/UI design and accessibility | 382 | 268.3 | 95.6 | 30% |
 | Architecture, security and data design | 382 | 171.7 | 113.2 | 55% |
@@ -275,7 +275,7 @@ Each item belongs to exactly one epic (or to the cross-cutting programme row), s
 ### 7.1 By epic
 
 | Epic | Name | Stories | SP | Items | Req. (stories+FRs) | Screens/UI | APIs | Tables | Workflows | Agents | Automations | Other | E2E total | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|-------------------------------------------------------|---------|---------|---------|------------------|--------------|--------------|-------------|--------------|--------------|--------------|----------------|----------------|------------|
 | EP-01 | Platform foundation, identity reuse and tenancy | 86 | 395 | 571 | ₹2,11,804 | ₹1,48,929 | ₹1,44,367 | ₹88,091 | ₹1,08,900 | ₹0 | ₹66,502 | ₹1,00,501 | **₹8,69,093** | $9,657 |
 | EP-02 | Product truth and knowledge | 17 | 72 | 107 | ₹93,169 | ₹96,874 | ₹25,973 | ₹16,453 | ₹1,02,304 | ₹30,586 | ₹24,491 | ₹15,850 | **₹4,05,700** | $4,508 |
 | EP-03 | Consent, privacy, eligibility and compliance | 42 | 176 | 262 | ₹1,39,682 | ₹2,09,131 | ₹43,512 | ₹22,656 | ₹55,243 | ₹0 | ₹60,894 | ₹3,86,032 | **₹9,17,150** | $10,191 |
@@ -315,8 +315,10 @@ Each item belongs to exactly one epic (or to the cross-cutting programme row), s
 
 ### 7.2 By automation service (build end to end, and running per month)
 
+These are the costs of the elements that belong to one service only: its four workflows, SKU configuration, evaluation suites, and the screens, APIs, agents and engines the blueprint links to that service alone. Every service also runs on the shared platform (identity, tenancy, PDP, workflow engine, gateway, billing, shared screens and APIs), whose cost is the "shared" row; §7.1 shows that platform by epic.
+
 | Service | Name | Rel. | Items | Req. (stories+FRs) | Screens/UI | APIs | Tables | Workflows | Agents | Automations | Other | E2E build | USD | Running ₹/month |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|-----------------------------------------------------|------|---------|------------------|--------------|--------------|-------------|--------------|--------------|--------------|----------------|----------------|------------|---------------|
 | SM-SVC-01 | Market & Competitive Intelligence Automation | R2-A | 14 | ₹0 | ₹12,510 | ₹675 | ₹0 | ₹38,569 | ₹0 | ₹0 | ₹9,731 | **₹61,485** | $683 | ₹168 |
 | SM-SVC-02 | Global Business Opportunity Discovery Automation | R2-A | 11 | ₹0 | ₹0 | ₹675 | ₹0 | ₹14,979 | ₹0 | ₹0 | ₹10,754 | **₹26,407** | $293 | ₹168 |
 | SM-SVC-03 | B2B Contact & Decision-Maker Intelligence Automat… | R2-A | 10 | ₹0 | ₹0 | ₹1,349 | ₹0 | ₹14,979 | ₹0 | ₹0 | ₹7,345 | **₹23,673** | $263 | ₹126 |
@@ -390,7 +392,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.1 Epics/features (requirements cost of the epic's stories; end-to-end cost in §7.1)
 
 | Epic | Name | Stories | Story points | Stories cost | FRs | FRs cost | E2E total (all items) | USD |
-|---|---|---|---|---|---|---|---|---|
+|----------|------------------------------------------------------------|---------|------------|-------------|---------|--------------|---------------------|-------|
 | EP-01 | Platform foundation, identity reuse and tenancy | 86 | 395 | ₹74,629 | 221 | ₹1,37,176 | **₹8,69,093** | $9,657 |
 | EP-02 | Product truth and knowledge | 17 | 72 | ₹17,408 | 32 | ₹75,761 | **₹4,05,700** | $4,508 |
 | EP-03 | Consent, privacy, eligibility and compliance | 42 | 176 | ₹29,010 | 68 | ₹1,10,672 | **₹9,17,150** | $10,191 |
@@ -430,7 +432,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.2 User stories (summary; 1,191 in Excel)
 
 | Epic | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|----------------------------------------------|---------|------------|----------|-------------|-------------|-------------|-----------|-------------|-----------|
 | EP-01 Platform foundation, identity reuse and… | 86 | 7.6 | 12.4 | ₹43,080 | ₹7,573 | ₹16,377 | ₹7,598 | ₹74,629 | $829 |
 | EP-02 Product truth and knowledge | 17 | 1.8 | 3.0 | ₹10,004 | ₹1,825 | ₹3,803 | ₹1,774 | ₹17,408 | $193 |
 | EP-03 Consent, privacy, eligibility and compl… | 42 | 2.9 | 5.3 | ₹16,522 | ₹3,242 | ₹6,281 | ₹2,965 | ₹29,010 | $322 |
@@ -470,7 +472,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.3 Functional requirements (summary; all in Excel)
 
 | Family | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|--------------------|---------|------------|----------|--------------|-------------|-------------|-------------|--------------|-----------|
 | Baseline FR | 181 | 3.9 | 7.9 | ₹21,882 | ₹4,827 | ₹8,319 | ₹4,006 | ₹39,035 | $434 |
 | FR-ADV (X1) | 64 | 32.8 | 28.9 | ₹1,86,114 | ₹17,644 | ₹70,753 | ₹30,564 | ₹3,05,074 | $3,390 |
 | FR-ADV (X2) | 96 | 12.7 | 10.3 | ₹72,389 | ₹6,312 | ₹27,519 | ₹11,805 | ₹1,18,025 | $1,311 |
@@ -480,7 +482,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | **Total** | **2,049** | **185.1** | **232.8** | **₹10,51,581** | **₹1,42,146** | **₹3,99,769** | **₹1,79,059** | **₹17,72,556** | **$19,695** |
 
 | Epic | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|----------|---------|------------|----------|--------------|-------------|-------------|-------------|--------------|-----------|
 | EP-01 | 221 | 14.2 | 19.0 | ₹80,930 | ₹11,600 | ₹30,766 | ₹13,880 | ₹1,37,176 | $1,524 |
 | EP-02 | 32 | 8.0 | 8.8 | ₹45,493 | ₹5,348 | ₹17,295 | ₹7,626 | ₹75,761 | $842 |
 | EP-03 | 68 | 11.7 | 13.2 | ₹66,276 | ₹8,052 | ₹25,195 | ₹11,149 | ₹1,10,672 | $1,230 |
@@ -519,7 +521,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.4 Automation services (63)
 
 | ID | Name | What it does | Rel. | Bundle | Effect | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|------------------------------------------------------------|------------------------------------------------------------|------|------------------------------|------|----------|------------|----------|-------------|-----------|-----------|-----------|-------------|----------|
 | SM-SVC-01 | Market & Competitive Intelligence Automation | Track markets, demand, competitors, industry signals and geographic expansion o… | R2-A | Research & Lead Intelligence | R0 | AI-partial | 0.21 | 0.28 | ₹1,208 | ₹171 | ₹459 | ₹207 | ₹2,046 | $23 |
 | SM-SVC-02 | Global Business Opportunity Discovery Automation | Discover customers, buyers, suppliers, distributors, partners, institutions and… | R2-A | Research & Lead Intelligence | R0 | AI-partial | 0.21 | 0.28 | ₹1,208 | ₹171 | ₹459 | ₹207 | ₹2,046 | $23 |
 | SM-SVC-03 | B2B Contact & Decision-Maker Intelligence Automation | Identify and verify permitted business contacts and decision-makers | R2-A | Research & Lead Intelligence | R0 | AI-partial | 0.21 | 0.28 | ₹1,208 | ₹171 | ₹459 | ₹207 | ₹2,046 | $23 |
@@ -588,7 +590,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.5 SKU, plan and bundle configurations
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|--------------|------------------------------------------------------------|------------------------------------------------------------|------|----------|------------|----------|-----------|-----------|-----------|-----------|-------------|----------|
 | SKU-SM-SVC-01 | SKU configuration: Market & Competitive Intelligence Automa… | Entitlement, meter (market research batch), allowance, price card and bundle me… | R2-A | AI-full | 0.13 | 0.17 | ₹714 | ₹101 | ₹271 | ₹122 | ₹1,209 | $13 |
 | SKU-SM-SVC-02 | SKU configuration: Global Business Opportunity Discovery Au… | Entitlement, meter (discovery batch), allowance, price card and bundle membersh… | R2-A | AI-full | 0.13 | 0.17 | ₹714 | ₹101 | ₹271 | ₹122 | ₹1,209 | $13 |
 | SKU-SM-SVC-03 | SKU configuration: B2B Contact & Decision-Maker Intelligenc… | Entitlement, meter (contact assessed), allowance, price card and bundle members… | R2-A | AI-full | 0.13 | 0.17 | ₹714 | ₹101 | ₹271 | ₹122 | ₹1,209 | $13 |
@@ -680,7 +682,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.6 Service workflows (156 SM + 96 INV)
 
 | ID | Name | What it does | Rel. | Service | Runtime | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|---------------|------------------------------------------------------------|------------------------------------------------------------|------|----------|------------------------------|----------|------------|----------|-------------|-------------|-------------|-------------|--------------|-----------|
 | SM-SVC-01-WF01 | Market and demand monitoring | Track markets, demand, competitors, industry signals and geographic e… | R2-A | SM-SVC-01 | AI-assisted / supervised; con… | AI-partial | 0.39 | 0.51 | ₹2,212 | ₹313 | ₹841 | ₹379 | ₹3,745 | $42 |
 | SM-SVC-01-WF02 | Competitor and geographic intelligence | Track markets, demand, competitors, industry signals and geographic e… | R2-A | SM-SVC-01 | AI-assisted / supervised; con… | AI-partial | 0.39 | 0.51 | ₹2,212 | ₹313 | ₹841 | ₹379 | ₹3,745 | $42 |
 | SM-SVC-01-WF03 | Trend report and evidence refresh | Track markets, demand, competitors, industry signals and geographic e… | R2-A | SM-SVC-01 | AI-assisted / supervised; con… | AI-partial | 0.39 | 0.51 | ₹2,212 | ₹313 | ₹841 | ₹379 | ₹3,745 | $42 |
@@ -938,7 +940,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.7 Platform workflows WF-01…60 (58)
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|----------------------------------------------------|------------------------------------------------------------|----|----------|------------|----------|-------------|-----------|-------------|-------------|--------------|-----------|
 | WF-01 | Startup catalogue (product truth) | approve offering, price, claims, segment, customer roles, pipeline and workflow; no unapp… | R1 | AI-partial | 1.83 | 2.41 | ₹10,383 | ₹1,469 | ₹3,947 | ₹1,778 | ₹17,577 | $195 |
 | WF-02 | Market discovery | plan source query → evidence → signals/need → solution match → qualify, with allowed sour… | R1 | AI-full | 1.04 | 1.37 | ₹5,933 | ₹839 | ₹2,256 | ₹1,016 | ₹10,044 | $112 |
 | WF-03 | Professional contacts | find organization decision-makers, verify channel/source, deduplicate, eligibility; no pr… | R1 | AI-full | 1.04 | 1.37 | ₹5,933 | ₹839 | ₹2,256 | ₹1,016 | ₹10,044 | $112 |
@@ -1002,15 +1004,15 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.8 AI agents (179)
 
 | ID | Name | What it does | Rel. | Runtime autonomy | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| AG-001 | Knowledge & Claim Ingestion Assistant | Turns approved uploaded decks, brochures and FAQs into chunk summaries and *cla… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
+|----------|----------------------------------------------------------|------------------------------------------------------------|------|----------------------------------------|----------|------------|----------|--------------|-------------|-------------|-------------|--------------|-----------|
+| AG-001 | Knowledge & Claim Ingestion Assistant | Turns approved uploaded decks, brochures and FAQs into chunk summaries and clai… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
 | AG-002 | AI Quality Judge & Eval Runner | Scores generative outputs against rubrics (groundedness, claim compliance, tone… | R1 | L2 — acts after human approval | AI-partial | 3.29 | 1.93 | ₹18,702 | ₹1,177 | ₹7,110 | ₹2,982 | ₹29,971 | $333 |
 | AG-003 | Research Query Planner | Expands approved capability codes, geography and organization types into scoped… | R1 | L3 — acts within policy, human on excep… | AI-partial | 5.64 | 3.30 | ₹32,061 | ₹2,017 | ₹12,188 | ₹5,112 | ₹51,378 | $571 |
 | AG-004 | Evidence Extractor | Extracts organization-level business facts (projects, tenders, expansions, hiri… | R1 | L3 — acts within policy, human on excep… | AI-partial | 3.29 | 1.93 | ₹18,702 | ₹1,177 | ₹7,110 | ₹2,982 | ₹29,971 | $333 |
 | AG-005 | Buying Signal Classifier | Classifies each evidence item into the approved signal taxonomy with confidence… | R1 | L2 — acts after human approval | AI-partial | 3.29 | 1.93 | ₹18,702 | ₹1,177 | ₹7,110 | ₹2,982 | ₹29,971 | $333 |
-| AG-006 | Need Discovery Agent | Derives business needs from signals and evidence and labels each as *explicit*… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
+| AG-006 | Need Discovery Agent | Derives business needs from signals and evidence and labels each as explicit (s… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
 | AG-007 | Solution Match Explainer | Explains why each deterministically ranked offering (AU-016) fits a need and wh… | R1 | L0 — advisory/read-only | AI-partial | 0.94 | 0.55 | ₹5,344 | ₹336 | ₹2,031 | ₹852 | ₹8,563 | $95 |
-| AG-008 | Decision-Maker Role Extractor | Extracts role hypotheses (function, seniority) and *published* professional cha… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
+| AG-008 | Decision-Maker Role Extractor | Extracts role hypotheses (function, seniority) and published professional chann… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
 | AG-009 | Qualification Brief Assistant | Prepares a one-screen cited brief per opportunity (need, fit, evidence freshnes… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
 | AG-010 | Import Mapping Assistant | Maps unmatched CSV/JSON column headers and value formats to versioned import te… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
 | AG-011 | Outreach & Follow-up Message Drafter | Drafts evidence-cited first-touch emails, WhatsApp template variants, follow-up… | R1 | L1 — drafts; human decides | AI-partial | 1.88 | 1.10 | ₹10,687 | ₹672 | ₹4,063 | ₹1,704 | ₹17,126 | $190 |
@@ -1187,7 +1189,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.9 AI automations (273)
 
 | ID | Name | What it does | Rel. | Fully / partially automated | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|------------------------------------------------------------|------------------------------------------------------------|------|--------------------------------|----------|------------|----------|-------------|-----------|-------------|-------------|--------------|-----------|
 | AU-001 | Model gateway router, Tier 0 cache & template responder | Routing decision table (§7.3.4); exact-match cache key = hash(agent, prompt ver… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
 | AU-002 | Budget reservation, alerts & hard stop | Reserve estimated ₹ (max_tokens × output price + input estimate) against agent,… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
 | AU-003 | Output schema validation & repair controller | Validate JSON against versioned schema; up to 2 repair retries with the validat… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
@@ -1199,12 +1201,12 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | AU-009 | Policy Decision Point dispatch guard | Recheck scope, role, consent, jurisdiction, quiet hours, caps, entitlement, bud… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
 | AU-010 | Provider health checks & circuit breakers | Synthetic health probe; error-rate/latency windows; open circuit after 5 consec… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-011 | Privacy request locator & retention purge | Identifier search across tables incl. AI run logs and caches; purge AI payloads… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
-| AU-012 | FinOps cost attribution & anomaly alerts | Cost per task/agent/startup/tenant/provider; z-score and >150% of 7-day baselin… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
+| AU-012 | FinOps cost attribution & anomaly alerts | Cost per task/agent/startup/tenant/provider; z-score and ›150% of 7-day baselin… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-013 | Release pipeline gates | Secret scan, SAST, dependency update bot (Renovate-style), licence check, ID/tr… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-014 | URL normalization, blocked-host & duplicate-content filter | Canonicalize URLs, strip tracking, reject blocked hosts, content-hash dedupe (s… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-015 | Organization canonical upsert & safe merge | Match by domain + location + alias; conflicting attributes → merge task | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-016 | Readiness-gated solution match ranking | pgvector similarity between need and approved capability chunks + rule filters… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
-| AU-017 | Opportunity scoring | score = round(100 × Σ wᵢcᵢ / Σ w_known); Unknown if known weight < 0.60; bands | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
+| AU-017 | Opportunity scoring | score = round(100 × Σ wᵢcᵢ / Σ w_known); Unknown if known weight ‹ 0.60; bands | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-018 | Contact verification & freshness expiry | Provenance check (published on official page), channel syntax/MX check, freshne… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
 | AU-019 | Research review assignment & alerts | Round-robin/owner rules; SLA timers | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-020 | Lead dedupe, consent capture & form routing | Idempotency key; dedupe; consent with policy revision; route by typed fields; a… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
@@ -1217,9 +1219,9 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | AU-027 | Notification digest & approval SLA escalation | Severity routing, digests, escalation ladders | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-028 | Missed-schedule recovery | Recover once; further misses alert | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-029 | Publication pipeline & expiry monitor | Approved-hash check, atomic pointer swap, tenant-keyed cache invalidation; clai… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
-| AU-030 | Automation conflict resolution by priority rules | Hold both; priority compliance > transactional > sales > marketing; merge or es… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
+| AU-030 | Automation conflict resolution by priority rules | Hold both; priority compliance › transactional › sales › marketing; merge or es… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-031 | Compliance auto-pause on complaint threshold | Threshold per channel/campaign → pause + incident | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
-| AU-032 | Ad spend cap & anomaly pause | Cap check and >150% anomaly → pause via provider API | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
+| AU-032 | Ad spend cap & anomaly pause | Cap check and ›150% anomaly → pause via provider API | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-033 | SEO technical audit | Crawl checks (status, canonical, sitemap, metadata length), Search Console metr… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
 | AU-034 | Bid deadline & mandatory-checklist tracker | Deadline countdown (UTC, FR-DM-02), checklist completeness gate before human su… | R2-A | Fully automated (deterministic,… | AI-partial | 1.65 | 0.97 | ₹9,366 | ₹589 | ₹3,561 | ₹1,493 | ₹15,009 | $167 |
 | AU-035 | Quote calculator, invoice generation & approval routing | Decimal lines, ROUND_HALF_UP, tax profile; threshold routing to approvers | R2-A | Fully automated (deterministic,… | AI-partial | 1.65 | 0.97 | ₹9,366 | ₹589 | ₹3,561 | ₹1,493 | ₹15,009 | $167 |
@@ -1244,8 +1246,8 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | AU-054 | Agent version canary controller and auto-rollback | Hash (tenant_id, object_id) into buckets; route 5% → 25% → 100% with minimum dw… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
 | AU-055 | Intent fusion score | intent = Σ wₖ × sₖ × e^(−Δt/τₖ) over component types k (signal, inbound, web, e… | A2 | Fully automated (deterministic,… | AI-full | 0.37 | 0.22 | ₹2,107 | ₹133 | ₹801 | ₹336 | ₹3,376 | $38 |
 | AU-056 | Propensity model training, scoring and calibration (advisor… | Point-in-time features from ml_feature_snapshot (stage age, activity counts, AU… | A1 | Partially automated (human gate… | AI-partial | 0.48 | 0.28 | ₹2,730 | ₹172 | ₹1,038 | ₹435 | ₹4,374 | $49 |
-| AU-057 | Model and agent drift monitor | PSI per ML feature and score distribution (alert > 0.2); KS test on agent confi… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
-| AU-058 | Deal-risk rule pack | Rules DR-01 stage age > p75 of won deals for that stage and startup; DR-02 clos… | A2 | Fully automated (deterministic,… | AI-full | 0.37 | 0.22 | ₹2,107 | ₹133 | ₹801 | ₹336 | ₹3,376 | $38 |
+| AU-057 | Model and agent drift monitor | PSI per ML feature and score distribution (alert › 0.2); KS test on agent confi… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
+| AU-058 | Deal-risk rule pack | Rules DR-01 stage age › p75 of won deals for that stage and startup; DR-02 clos… | A2 | Fully automated (deterministic,… | AI-full | 0.37 | 0.22 | ₹2,107 | ₹133 | ₹801 | ₹336 | ₹3,376 | $38 |
 | AU-059 | Churn-risk model | Survival or logistic model on usage, ticket categories and severity, payment ti… | A3 | Partially automated (human gate… | AI-full | 0.61 | 0.36 | ₹3,465 | ₹218 | ₹1,317 | ₹552 | ₹5,552 | $62 |
 | AU-060 | Action catalogue eligibility filter | Candidate actions from the registered catalogue filtered by stage, open tasks,… | A2 | Fully automated (deterministic,… | AI-partial | 0.65 | 0.38 | ₹3,687 | ₹232 | ₹1,402 | ₹588 | ₹5,909 | $66 |
 | AU-061 | Memory consent, retention and purge controller | Enforce ai_memory_policy (enabled, fact types, TTL); expire items past expires_… | A1 | Fully automated (deterministic,… | AI-partial | 0.48 | 0.28 | ₹2,730 | ₹172 | ₹1,038 | ₹435 | ₹4,374 | $49 |
@@ -1256,7 +1258,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | AU-066 | Marketing-mix model run | Bayesian regression of weekly outcomes on channel spend with adstock and satura… | A3 | Fully automated (deterministic,… | AI-full | 0.61 | 0.36 | ₹3,465 | ₹218 | ₹1,317 | ₹552 | ₹5,552 | $62 |
 | AU-067 | Compliance pre-check for plans and campaigns | Checks: purpose and privacy-notice revision cover the processing; consent basis… | A1 | Fully automated (deterministic,… | AI-partial | 0.48 | 0.28 | ₹2,730 | ₹172 | ₹1,038 | ₹435 | ₹4,374 | $49 |
 | AU-068 | Gateway cost optimizer | From the cost ledger and eval results: cache-miss hot spots (same prefix, low h… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
-| AU-069 | RAG freshness and coverage monitor | Stale: chunk age > source freshness SLA or referencing superseded price/offerin… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
+| AU-069 | RAG freshness and coverage monitor | Stale: chunk age › source freshness SLA or referencing superseded price/offerin… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
 | AU-070 | Golden-set and red-team scheduler | Schedules AU-006 suites, AG-056 mutation runs and Tier 2 model resistance runs… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
 | AU-071 | Agent observability and AI SLO tracker | Per agent version SLOs (schema-valid ≥ 99.5%, groundedness ≥ 95% on sample, p95… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
 | AU-072 | Command registry and RBAC resolver | Command ID → required permission set, scope rule (single startup for mutations)… | A2 | Fully automated (deterministic,… | AI-full | 0.37 | 0.22 | ₹2,107 | ₹133 | ₹801 | ₹336 | ₹3,376 | $38 |
@@ -1275,12 +1277,12 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | AU-085 | Buying-committee coverage calculator | Coverage = filled and engaged required slots ÷ required slots; single-threaded… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
 | AU-086 | Multichannel cadence orchestrator | For each due step: PDP dry-run; automated channels → outbox with dispatch reche… | A1 | Partially automated (human gate… | AI-partial | 0.48 | 0.28 | ₹2,730 | ₹172 | ₹1,038 | ₹435 | ₹4,374 | $49 |
 | AU-087 | Forecast roll-up and weekly snapshot | Sum by category and owner chain; manager adjustments with reason; immutable sna… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
-| AU-088 | Pipeline hygiene and inspection flags | Rules: no next step; close date past; stage age > p75 of won deals; single-thre… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
+| AU-088 | Pipeline hygiene and inspection flags | Rules: no next step; close date past; stage age › p75 of won deals; single-thre… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
 | AU-089 | CPQ guardrail evaluator | Validate lines against active price-book revision; required/excluded options; q… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
 | AU-090 | Deal-room access and MAP tracker | Grant scoped object access to verified contact; expiry and revocation; mileston… | A2 | Fully automated (deterministic,… | AI-full | 0.37 | 0.22 | ₹2,107 | ₹133 | ₹801 | ₹336 | ₹3,376 | $38 |
 | AU-091 | Partner registration and channel-conflict checker | Duplicate check (AU-080 matcher), internal open opportunity check, existing reg… | A2 | Partially automated (human gate… | AI-full | 0.37 | 0.22 | ₹2,107 | ₹133 | ₹801 | ₹336 | ₹3,376 | $38 |
 | AU-092 | Partner tier and commission record calculator | Commission record = verified revenue × approved rate (Decimal, ROUND_HALF_UP);… | A2 | Fully automated (deterministic,… | AI-partial | 0.65 | 0.38 | ₹3,687 | ₹232 | ₹1,402 | ₹588 | ₹5,909 | $66 |
-| AU-093 | Customer health score v2 | Score = round(100 × Σ wᵢcᵢ ÷ Σ w_known); Unknown if known weight < 0.60; bands… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
+| AU-093 | Customer health score v2 | Score = round(100 × Σ wᵢcᵢ ÷ Σ w_known); Unknown if known weight ‹ 0.60; bands… | A1 | Fully automated (deterministic,… | AI-full | 0.27 | 0.16 | ₹1,560 | ₹98 | ₹593 | ₹249 | ₹2,500 | $28 |
 | AU-094 | QBR pack assembler | Snapshot verified metrics for the period (milestones, deliveries, usage, suppor… | A2 | Fully automated (deterministic,… | AI-partial | 0.65 | 0.38 | ₹3,687 | ₹232 | ₹1,402 | ₹588 | ₹5,909 | $66 |
 | AU-095 | Survey scheduler with fatigue and eligibility rules | Eligibility via PDP (adult business contact, consent basis, jurisdiction); freq… | A2 | Partially automated (human gate… | AI-full | 0.37 | 0.22 | ₹2,107 | ₹133 | ₹801 | ₹336 | ₹3,376 | $38 |
 | AU-096 | Multi-model attribution calculator | For touches in window: first, last, last non-direct, linear, position-based 40/… | A2 | Fully automated (deterministic,… | AI-partial | 0.65 | 0.38 | ₹3,687 | ₹232 | ₹1,402 | ₹588 | ₹5,909 | $66 |
@@ -1335,7 +1337,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | AU-151 | Model registry eligibility gate | Model row eligible only if: tier, provider, version, region, data classes, cont… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-152 | Cheapest-passing-tier selector and single escalation | Order: Tier 0 → Tier 1a (Haiku-class, MDL-S1) → Tier 1b (Sonnet, MDL-M1/L1) → h… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-153 | Prompt registry gate (PRM) | ID regex PRM-AGT-\d{2}-[a-z0-9-]+-v\d+; template hash; output-schema ref; local… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
-| AU-154 | Evaluation suite registry, enablement and regression gate | EVAL-<WF> suite per AI workflow (111); composite key (candidate/version, workfl… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
+| AU-154 | Evaluation suite registry, enablement and regression gate | EVAL-‹WF› suite per AI workflow (111); composite key (candidate/version, workfl… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-155 | Gold-set labelling agreement controller | Two independent annotators per case; Cohen's κ per batch; case enters gold set… | R1 | Fully automated (deterministic,… | AI-partial | 0.49 | 0.29 | ₹2,780 | ₹175 | ₹1,057 | ₹443 | ₹4,454 | $49 |
 | AU-156 | Judge calibration gate | Compare AG-002 judge labels with human labels on calibration set; κ ≥ 0.8 → jud… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-157 | Agent-loop termination and equivalent-action detector | Counters for steps, tool calls, elapsed time, tokens (limits §7.2.9); normalize… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
@@ -1352,7 +1354,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | AU-168 | Multimodal cost-tier gate | Order: text/OCR/transcript snippet → thumbnail → full media only with recorded… | R2-A | Fully automated (deterministic,… | AI-full | 0.94 | 0.55 | ₹5,352 | ₹337 | ₹2,035 | ₹853 | ₹8,576 | $95 |
 | AU-169 | Output URL allowlist, render sanitiser and Unicode normalis… | Input: Unicode NFKC, strip zero-width and bidi controls, hidden-text detection… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-170 | Jurisdiction pack lifecycle and stricter-default resolver | Pack states Draft → In review → Approved → Retired; only Approved enforced in p… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
-| AU-171 | Send preflight decision table evaluator | Evaluate 13 V8 cases + 7 V9 CJ-GL inputs with precedence emergency stop > revoc… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
+| AU-171 | Send preflight decision table evaluator | Evaluate 13 V8 cases + 7 V9 CJ-GL inputs with precedence emergency stop › revoc… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
 | AU-172 | Scoped consent ledger and withdrawal suppressor | Append-only consent versions per (contact, channel, purpose, market) with notic… | R1 | Fully automated (deterministic,… | AI-partial | 0.84 | 0.49 | ₹4,765 | ₹300 | ₹1,811 | ₹760 | ₹7,636 | $85 |
 | AU-173 | DLT, preference-registry and do-not-call scrubber | Check DLT entity/header/template IDs per channel account; scrub promotional rec… | R2-A | Fully automated (deterministic,… | AI-partial | 1.65 | 0.97 | ₹9,366 | ₹589 | ₹3,561 | ₹1,493 | ₹15,009 | $167 |
 | AU-174 | Regulatory clock manager | Start clocks by pack (CERT-In 6 h, GDPR 72 h, DPDP per Rules, DSAR 1 month +2);… | R1 | Fully automated (deterministic,… | AI-full | 0.28 | 0.16 | ₹1,588 | ₹100 | ₹604 | ₹253 | ₹2,545 | $28 |
@@ -1466,7 +1468,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.10 LLM, RAG and AI platform components (incl. the 111 evaluation suites)
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|-------------------|------------------------------------------------------------|------------------------------------------------------------|----|----------|------------|----------|-------------|-----------|-------------|-----------|-------------|----------|
 | LLM-00 | Model registry seed and gateway skeleton | Registry seed, provider adapter stub and budget guard so R1 agents can be built (R0 found… | R0 | AI-partial | 7.36 | 4.31 | ₹41,842 | ₹2,632 | ₹15,906 | ₹6,671 | ₹67,051 | $745 |
 | LLM-25 | Regional-language AI evaluation slices (ar and market local… | Adds Arabic and regional slices to the evaluation suites before R4 activation | R4 | AI-partial | 11.59 | 6.85 | ₹65,874 | ₹4,185 | ₹25,043 | ₹10,509 | ₹1,05,611 | $1,173 |
 | LLM-01 | Model gateway (single egress for every AI call) | Routes every AI request through policy, budget, cache and provider adapters; no direct pr… | R1 | AI-partial | 1.89 | 1.11 | ₹10,762 | ₹677 | ₹4,091 | ₹1,716 | ₹17,246 | $192 |
@@ -1609,7 +1611,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.11 Platform engines and modules
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|-----------|------------------------------------------------------------|------------------------------------------------------------|------|----------|------------|----------|-------------|-----------|-------------|-----------|-------------|----------|
 | ENG-FND | Foundation architecture and security baseline | ADRs, tenancy and RLS model, security baseline, coding standards and service skeletons (R… | R0 | AI-partial | 3.56 | 1.92 | ₹20,253 | ₹1,175 | ₹7,699 | ₹3,214 | ₹32,341 | $359 |
 | ENG-TEN | Tenancy and scope engine | Tenant → startup → business line scope, membership-derived scope, RLS context | R1 | AI-partial | 1.35 | 0.73 | ₹7,649 | ₹444 | ₹2,908 | ₹1,214 | ₹12,214 | $136 |
 | ENG-IDN | Identity, BFF sessions, SSO (SAML/OIDC) and SCIM | OIDC + PKCE BFF, per-tenant SAML/OIDC broker, SCIM provisioning, MFA/passkeys | R1 | AI-partial | 1.35 | 0.73 | ₹7,649 | ₹444 | ₹2,908 | ₹1,214 | ₹12,214 | $136 |
@@ -1634,7 +1636,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | ENG-PORTAL | Developer portal, SDKs and sandbox | W47 developer portal, OpenAPI docs, generated SDKs, sandbox tenants | R1 | AI-partial | 0.79 | 0.42 | ₹4,462 | ₹259 | ₹1,696 | ₹708 | ₹7,125 | $79 |
 | ENG-CONN | Connector framework (CF-01…12) | Common connector contract, activation state machine, credential refs, health probes | R1 | AI-partial | 0.79 | 0.42 | ₹4,462 | ₹259 | ₹1,696 | ₹708 | ₹7,125 | $79 |
 | ENG-BENCH | Benchmarks engine | Provider and service benchmarks with privacy thresholds (US-17-ZR24/25) | R2-A | AI-partial | 0.78 | 0.42 | ₹4,456 | ₹259 | ₹1,694 | ₹707 | ₹7,116 | $79 |
-| ENG-NOTIF | Notification engine | In-app, email and digest notifications NT-*, preferences, quiet hours | R1 | AI-partial | 0.45 | 0.24 | ₹2,550 | ₹148 | ₹969 | ₹405 | ₹4,071 | $45 |
+| ENG-NOTIF | Notification engine | In-app, email and digest notifications NT-, preferences, quiet hours | R1 | AI-partial | 0.45 | 0.24 | ₹2,550 | ₹148 | ₹969 | ₹405 | ₹4,071 | $45 |
 | ENG-AUDIT | Audit log with hash chain | Append-only audit events with hash chain and SIEM export | R1 | AI-partial | 0.79 | 0.42 | ₹4,462 | ₹259 | ₹1,696 | ₹708 | ₹7,125 | $79 |
 | ENG-SEARCH | Search service | Scoped full-text search over records the user may see | R1 | AI-partial | 0.45 | 0.24 | ₹2,550 | ₹148 | ₹969 | ₹405 | ₹4,071 | $45 |
 | ENG-FILES | Files and document store | Quarantine, malware scan (AD-20), versioning, signed URLs, retention | R1 | AI-partial | 0.45 | 0.24 | ₹2,550 | ₹148 | ₹969 | ₹405 | ₹4,071 | $45 |
@@ -1681,7 +1683,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.12 Integrations and connectors
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|------------------------------------------------------------|------------------------------------------------------------|----|----------|------------|----------|-------------|----------|-----------|-----------|-------------|----------|
 | AD-01 | Amazon SES (EmailPort) | Transactional and approved outreach email; receiving (optional); bounce/complaint events | R1 | AI-full | 0.21 | 0.11 | ₹1,186 | ₹69 | ₹451 | ₹188 | ₹1,893 | $21 |
 | AD-02 | Meta WhatsApp Cloud API (MessagingPort) | Template messages, service-window replies, inbound, statuses | R1 | AI-partial | 0.37 | 0.20 | ₹2,075 | ₹120 | ₹789 | ₹329 | ₹3,313 | $37 |
 | AD-03 | Google Calendar (CalendarPort) | Free/busy, create/update/cancel own booking events, push notifications | R1 | AI-full | 0.21 | 0.11 | ₹1,186 | ₹69 | ₹451 | ₹188 | ₹1,893 | $21 |
@@ -1718,7 +1720,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 ### 8.13 API operations (summary; 1,122 in Excel)
 
 | Namespace | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|--------------|---------|------------|----------|--------------|-------------|-------------|-------------|--------------|-----------|
 | admin | 668 | 243.3 | 320.2 | ₹13,82,194 | ₹1,95,511 | ₹5,25,455 | ₹2,36,656 | ₹23,39,815 | $25,998 |
 | admin+internal | 3 | 0.6 | 0.8 | ₹3,587 | ₹507 | ₹1,363 | ₹614 | ₹6,071 | $67 |
 | admin+portal | 2 | 0.5 | 0.7 | ₹2,923 | ₹413 | ₹1,111 | ₹500 | ₹4,948 | $55 |
@@ -1739,7 +1741,7 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 | **Total** | **1,122** | **402.0** | **529.2** | **₹22,84,165** | **₹3,23,094** | **₹8,68,348** | **₹3,91,089** | **₹38,66,696** | **$42,963** |
 
 | Module (tag) | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|------------------------------------------------------------|---------|------------|----------|--------------|-------------|-------------|-------------|--------------|-----------|
 | AI gateway, cost, quality and Copilot | 24 | 3.9 | 5.1 | ₹21,918 | ₹3,100 | ₹8,332 | ₹3,753 | ₹37,104 | $412 |
 | AI improvement (Part 11.13b) | 26 | 45.9 | 60.5 | ₹2,61,079 | ₹36,930 | ₹99,252 | ₹44,701 | ₹4,41,961 | $4,911 |
 | AI voice and recordings (Part 11.18) | 49 | 22.5 | 29.6 | ₹1,27,812 | ₹18,079 | ₹48,589 | ₹21,884 | ₹2,16,364 | $2,404 |
@@ -1777,13 +1779,13 @@ Full tables below for epics, services, workflows, agents, automations, LLM/RAG, 
 Each screen is one responsive build with full mobile parity (DEC-623). Excel splits each screen's cost 65% desktop build and 35% mobile parity.
 
 | Surface | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|----------|-------|------------|----------|--------------|-------------|--------------|-------------|--------------|-----------|
 | Admin | 269 | 665.8 | 565.2 | ₹37,83,021 | ₹3,45,106 | ₹14,38,153 | ₹6,19,219 | ₹61,85,498 | $68,728 |
 | Website | 99 | 96.1 | 81.6 | ₹5,45,890 | ₹49,799 | ₹2,07,525 | ₹89,353 | ₹8,92,567 | $9,917 |
 | **Total** | **368** | **761.9** | **646.8** | **₹43,28,910** | **₹3,94,904** | **₹16,45,678** | **₹7,08,572** | **₹70,78,065** | **$78,645** |
 
 | Module (epic) | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|---------------------------------------------------|-------|------------|----------|--------------|-------------|--------------|-------------|--------------|-----------|
 | EP-01 Platform foundation, identity reuse and tena… | 9 | 13.3 | 11.3 | ₹75,718 | ₹6,907 | ₹28,785 | ₹12,394 | ₹1,23,804 | $1,376 |
 | EP-02 Product truth and knowledge | 7 | 10.3 | 8.8 | ₹58,652 | ₹5,350 | ₹22,297 | ₹9,600 | ₹95,900 | $1,066 |
 | EP-03 Consent, privacy, eligibility and compliance | 8 | 14.9 | 12.6 | ₹84,535 | ₹7,712 | ₹32,137 | ₹13,837 | ₹1,38,221 | $1,536 |
@@ -1820,7 +1822,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.15 UI foundation, localisation and prototype-derived items
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|-------------------------------------------------------|------------------------------------------------------------|----|----------|------------|----------|-------------|-----------|-------------|-----------|-------------|----------|
 | UI-01 | Design system and component library | Tokens, accessible components, domain-panel component (ADR-202) shared by Website and Adm… | R0 | AI-partial | 8.00 | 6.79 | ₹45,469 | ₹4,148 | ₹17,285 | ₹7,442 | ₹74,344 | $826 |
 | UI-02 | Website and Admin application shells and route manifest | App shells, navigation, route manifest as the single source for inventory and parity test… | R0 | AI-partial | 4.67 | 3.96 | ₹26,523 | ₹2,420 | ₹10,083 | ₹4,341 | ₹43,368 | $482 |
 | UI-03 | Responsive mobile-parity layout classes | One responsive build per frontend with layout classes; full mobile parity (ADR-200, DEC-6… | R1 | AI-partial | 1.18 | 1.00 | ₹6,695 | ₹611 | ₹2,545 | ₹1,096 | ₹10,946 | $122 |
@@ -1837,7 +1839,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.16 Database tables (summary; 470 in Excel)
 
 | Module (prefix) | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|---------------|-------|------------|----------|-------------|-----------|-------------|-----------|-------------|----------|
 | access_* | 2 | 0.1 | 0.0 | ₹415 | ₹24 | ₹158 | ₹66 | ₹663 | $7 |
 | agent_* | 2 | 0.6 | 0.3 | ₹3,156 | ₹183 | ₹1,200 | ₹501 | ₹5,040 | $56 |
 | ai_* | 12 | 2.4 | 1.3 | ₹13,595 | ₹789 | ₹5,168 | ₹2,157 | ₹21,709 | $241 |
@@ -1940,7 +1942,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.17 Rule packs and the rule-pack engine (32 + 1)
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|------------------|------------------------------------------------------------|------------------------------------------------------------|------|----------|------------|----------|-------------|-----------|-------------|-----------|-------------|----------|
 | RP-IN-ADV | India advertising standards: truthful, substantiated, fair… | Machine-checkable rule pack for IN (recipient or targeted market in India, or sender esta… | R1 | AI-partial | 2.10 | 2.76 | ₹11,930 | ₹1,687 | ₹4,535 | ₹2,043 | ₹20,195 | $224 |
 | RP-IN-SMS | India commercial communications over telecom networks: SMS,… | Machine-checkable rule pack for IN (any +91 number, J3); channels SMS, VO (RCS: apply thi… | R1 | AI-partial | 2.10 | 2.76 | ₹11,930 | ₹1,687 | ₹4,535 | ₹2,043 | ₹20,195 | $224 |
 | RP-IN-DPDP | India DPDP Act 2023 and DPDP Rules 2025: notice, consent, w… | Machine-checkable rule pack for IN (data principals in India; processing in India; or off… | R1 | AI-partial | 2.10 | 2.76 | ₹11,930 | ₹1,687 | ₹4,535 | ₹2,043 | ₹20,195 | $224 |
@@ -1979,7 +1981,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.18 Jurisdiction activations (70)
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|
+|--------------------------------------------|------------------------------------------------|------------------------------------------------------------|------|----------|------------|----------|-------------|----------|
 | activation.outreach.email.IN | Activation: outreach.email in IN | Requires packs RP-IN-DPDP;RP-IN-ADV;RP-COMMIT; default OFF; enable when every required pack approved, counsel… | R1 | AI-partial | 0.78 | 1.03 | ₹7,533 | $84 |
 | activation.outreach.email.EU | Activation: outreach.email in EU | Requires packs RP-EU-MKT;RP-EU-AI;RP-COMMIT; default OFF; enable when every required pack approved, counsel s… | R3 | AI-partial | 0.88 | 1.16 | ₹8,483 | $94 |
 | activation.outreach.email.UK | Activation: outreach.email in UK | Requires packs —; default OFF (hard); enable when not activatable: no rule pack exists for this jurisdiction… | R4 | AI-partial | 0.13 | 0.19 | ₹1,296 | $14 |
@@ -2055,7 +2057,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.19 KPI/OKPI dashboards (124)
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|
+|-------------|------------------------------------------------------------|------------------------------------------------------------|----|----------|------------|----------|-------------|----------|
 | KPI-01 | KPI: Qualification precision | Formula: accepted-as-qualified ÷ AI/rule-proposed qualified (human-reviewed, same period); computed… | R1 | AI-full | 0.12 | 0.10 | ₹1,081 | $12 |
 | KPI-02 | KPI: Signal precision | Formula: correct signals ÷ reviewed signals; computed, trended and shown on dashboards | R1 | AI-full | 0.12 | 0.10 | ₹1,081 | $12 |
 | KPI-03 | KPI: Verified contact rate | Formula: contacts with verified professional channel ÷ contacts discovered; computed, trended and s… | R1 | AI-full | 0.12 | 0.10 | ₹1,081 | $12 |
@@ -2185,7 +2187,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.20 Reports (30)
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|
+|----------|---------------------------------------|------------------------------------------------------------|----|----------|------------|----------|-----------|--------|
 | RP-01 | Portfolio overview | Report/dashboard view (Overview); scoped, as-of time, export rules RPT-R1…R10 | R1 | AI-full | 0.29 | 0.25 | ₹2,733 | $30 |
 | RP-02 | Startup growth dashboard | Report/dashboard view (Overview); scoped, as-of time, export rules RPT-R1…R10 | R1 | AI-full | 0.29 | 0.25 | ₹2,733 | $30 |
 | RP-03 | Management / team dashboard | Report/dashboard view (Overview); scoped, as-of time, export rules RPT-R1…R10 | R1 | AI-full | 0.29 | 0.25 | ₹2,733 | $30 |
@@ -2221,7 +2223,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.21 Notifications and templates (summary; 242 in Excel)
 
 | Family | Items | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|
+|--------------|-------|------------|----------|-------------|-----------|-----------|-----------|-------------|----------|
 | NT | 45 | 4.7 | 4.0 | ₹26,812 | ₹2,446 | ₹10,193 | ₹4,389 | ₹43,840 | $487 |
 | NT-ADV-X2 | 38 | 5.6 | 4.7 | ₹31,585 | ₹2,881 | ₹12,008 | ₹5,170 | ₹51,644 | $574 |
 | NT-ENH-A | 7 | 0.7 | 0.6 | ₹4,171 | ₹380 | ₹1,586 | ₹683 | ₹6,820 | $76 |
@@ -2267,7 +2269,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.22 Infrastructure and DevOps
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|-------------------------|---------------------------------------------------|------------------------------------------------------------|------|----------|------------|----------|--------------|-----------|-------------|-------------|--------------|-----------|
 | ENV-LOCAL | Local development environment | Docker compose, seeded fixtures, fake providers | R0 | AI-partial | 0.10 | 0.05 | ₹583 | ₹30 | ₹222 | ₹92 | ₹927 | $10 |
 | ENV-DEV | Dev environment (IN) | Shared integration environment per APP_ENV | R0 | AI-partial | 0.21 | 0.10 | ₹1,166 | ₹61 | ₹443 | ₹184 | ₹1,853 | $21 |
 | ENV-STAGING | Staging environment (IN) | Production-like staging with provider sandboxes | R0 | AI-partial | 0.21 | 0.10 | ₹1,166 | ₹61 | ₹443 | ₹184 | ₹1,853 | $21 |
@@ -2301,7 +2303,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 | OBS-02 | Status page and incident communication | Public status host, SEV declaration and comms (W45) | R2-A | AI-partial | 16.40 | 7.94 | ₹93,181 | ₹4,849 | ₹35,424 | ₹14,705 | ₹1,48,158 | $1,646 |
 | OBS-03 | 24×7 paging and on-call tooling | Paging tool, rotations, runbooks, game days (DEC-773) | R2-A | AI-partial | 16.40 | 7.94 | ₹93,181 | ₹4,849 | ₹35,424 | ₹14,705 | ₹1,48,158 | $1,646 |
 | SEC-01 | Secrets management and credential references | Secrets Manager, rotation, CredentialRef only in DB | R1 | AI-partial | 4.01 | 1.94 | ₹22,791 | ₹1,186 | ₹8,664 | ₹3,597 | ₹36,238 | $403 |
-| SEC-02 | WAF, rate limiting and edge protection | WAF rules, bot control, RL-* rate-limit classes | R1 | AI-partial | 4.01 | 1.94 | ₹22,791 | ₹1,186 | ₹8,664 | ₹3,597 | ₹36,238 | $403 |
+| SEC-02 | WAF, rate limiting and edge protection | WAF rules, bot control, RL- rate-limit classes | R1 | AI-partial | 4.01 | 1.94 | ₹22,791 | ₹1,186 | ₹8,664 | ₹3,597 | ₹36,238 | $403 |
 | SEC-03 | Backup, PITR and DR drills | Logical dumps, PITR, quarterly DR drills (dr-drill.yml) | R1 | AI-partial | 7.02 | 3.40 | ₹39,885 | ₹2,076 | ₹15,163 | ₹6,294 | ₹63,417 | $705 |
 | SEC-04 | SIEM sinks and log drains | Audit export to SIEM, log drains, retention | R2-A | AI-partial | 16.40 | 7.94 | ₹93,181 | ₹4,849 | ₹35,424 | ₹14,705 | ₹1,48,158 | $1,646 |
 | CFG-ENV | Environment variable catalogue (51 ENV + 6 FE) | Fail-closed configuration validation (config/env_catalogue.csv) | R0 | AI-partial | 0.10 | 0.05 | ₹583 | ₹30 | ₹222 | ₹92 | ₹927 | $10 |
@@ -2324,7 +2326,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.23 Cross-cutting test programmes
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|------------------------------------------------------------|------------------------------------------------------------|------|----------|------------|----------|-------------|-------------|-------------|-------------|--------------|-----------|
 | TP-01 | Unit and component test suites | Unit tests generated with code; coverage gates | R1 | AI-partial | 5.51 | 6.73 | ₹31,322 | ₹4,110 | ₹11,908 | ₹5,315 | ₹52,655 | $585 |
 | TP-02 | API contract tests (OpenAPI 1,122 operations) | Schema, auth, RLS and error contracts per operation | R1 | AI-partial | 5.51 | 6.73 | ₹31,322 | ₹4,110 | ₹11,908 | ₹5,315 | ₹52,655 | $585 |
 | TP-03 | RLS and tenant-isolation suite (1,610 policies) | Cross-tenant denial, scope leakage and policy tests | R1 | AI-partial | 9.45 | 11.54 | ₹53,696 | ₹7,046 | ₹20,413 | ₹9,111 | ₹90,265 | $1,003 |
@@ -2356,7 +2358,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.24 Compliance and enterprise engineering
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|--------------------------------------------------------|----------------------------------------------------------|------|----------|------------|----------|-------------|-----------|-------------|-----------|-------------|----------|
 | CMP-01 | SOC 2 Type I evidence automation | Control mapping, evidence collectors, auditor exports | R2-A | AI-partial | 6.23 | 3.02 | ₹35,417 | ₹1,843 | ₹13,464 | ₹5,589 | ₹56,314 | $626 |
 | CMP-02 | SOC 2 Type II continuous evidence | ≥ 6-month observation evidence and exception tracking | R3 | AI-partial | 0.81 | 0.39 | ₹4,581 | ₹238 | ₹1,742 | ₹723 | ₹7,284 | $81 |
 | CMP-03 | ISO/IEC 27001 ISMS tooling | Risk register, SoA, Annex A evidence | R3 | AI-partial | 0.81 | 0.39 | ₹4,581 | ₹238 | ₹1,742 | ₹723 | ₹7,284 | $81 |
@@ -2378,7 +2380,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 8.25 Documentation, handover and programme management (per release)
 
 | ID | Name | What it does | Rel. | Build mode | Builder-days | Agent-days | Labour | AI API | Subs | Cont. | Total ₹ | USD |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|----------|---------------------------------------|------------------------------------------------------------|------|----------|------------|----------|--------------|-------------|--------------|-------------|--------------|-----------|
 | DOC-R0 | Documentation and handover pack: R0 | User/admin guides, runbooks, API docs, training content and monthly handover for R0 (Foun… | R0 | AI-full | 1.19 | 1.77 | ₹6,751 | ₹1,079 | ₹2,566 | ₹1,175 | ₹11,571 | $129 |
 | DOC-R1 | Documentation and handover pack: R1 | User/admin guides, runbooks, API docs, training content and monthly handover for R1 (Core… | R1 | AI-full | 16.55 | 24.63 | ₹94,052 | ₹15,038 | ₹35,755 | ₹16,364 | ₹1,61,209 | $1,791 |
 | DOC-R2-A | Documentation and handover pack: R2-A | User/admin guides, runbooks, API docs, training content and monthly handover for R2-A (Fu… | R2-A | AI-full | 19.00 | 28.27 | ₹1,07,938 | ₹17,258 | ₹41,034 | ₹18,779 | ₹1,85,009 | $2,056 |
@@ -2410,7 +2412,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 9.1 (A) Builder's subscriptions while building (inside the builder fee)
 
 | Subscription | $ / month | ₹ / month | Purpose | Total over 176 months |
-|---|---|---|---|---|
+|------------------------------------------------|---------|-----------|-----------------------------------------------|---------------------|
 | Claude Max 20x seat 1 (Claude Code, interactive) | $200 | ₹18,000 | Specs, code, review with the builder | ₹31,62,895 |
 | Claude Max 20x seat 2 (parallel agent sessions) | $200 | ₹18,000 | Second stream of agent work running in parallel | ₹31,62,895 |
 | GitHub Team (1 seat) + Actions minutes | $20 | ₹1,800 | Repos, CI/CD, code scanning | ₹3,16,289 |
@@ -2422,7 +2424,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 | **Total** | **$504** | **₹45,360** |  | **₹79,70,495** |
 
 | Release | Months | Builder subscriptions |
-|---|---|---|
+|----------|---------|---------------------|
 | R0 | 2.4 | ₹1,10,041 |
 | R1 | 33.8 | ₹15,33,076 |
 | R2-A | 38.8 | ₹17,59,411 |
@@ -2440,7 +2442,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 9.2 (B) Client running subscriptions after go-live
 
 | Line | Running line | Provider / what it pays for | Consumed by | Kind | Starts | ₹/month low | ₹/month central | ₹/month high |
-|---|---|---|---|---|---|---|---|---|
+|----------|------------------------------------------------------------|------------------------------------------------------------|-----------------------------------------------|------|-----------------|--------------|---------------|--------------|
 | B-S01 | Pilot hosting base: Vercel + Supabase + AWS Mumbai, AI, ema… | Vercel (Website/Admin), Supabase Pro (Postgres, auth storage), AWS ap-south-1 (… | Every item: platform hosting base | Shared | R0 (Feb 2027) | ₹26,105 | ₹30,734 | ₹35,362 |
 | B-S02 | Point-in-time recovery add-on (RPO 15 min) | Supabase point-in-time recovery add-on | ENV-RECOVERY, SEC-03, all tables | Shared | R0 (Feb 2027) | ₹8,500 | ₹9,150 | ₹9,800 |
 | B-S03 | Platform decisions IN: standby, WAL archive, log drains, WA… | AWS standby, WAL archive, log drains, WAF; evaluation runs; benchmark data | ENV-RECOVERY, SEC-02, LLM-15, ENG-BENCH | Shared | R1 (Dec 2029) | ₹13,800 | ₹30,900 | ₹48,000 |
@@ -2479,7 +2481,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 9.3 Running cost per service (central, per month)
 
 | Service | Name | Running lines attributed | ₹/month central |
-|---|---|---|---|
+|-----------------------|------------------------------------------------------------|--------------------------|---------------|
 | SM-SVC-01 | Market & Competitive Intelligence Automation | B-S04, B-S10 | ₹168 |
 | SM-SVC-02 | Global Business Opportunity Discovery Automation | B-S04, B-S10 | ₹168 |
 | SM-SVC-03 | B2B Contact & Decision-Maker Intelligence Automation | B-S04, B-S10 | ₹126 |
@@ -2549,7 +2551,7 @@ Each screen is one responsive build with full mobile parity (DEC-623). Excel spl
 ### 9.4 Shared platform running lines (central, per month)
 
 | Line | Running line | Provider / what it pays for | Shared ₹/month |
-|---|---|---|---|
+|-------------------------------|------------------------------------------------------------|------------------------------------------------------------|--------------|
 | B-S01 | Pilot hosting base: Vercel + Supabase + AWS Mumbai, AI, email, monito… | Vercel (Website/Admin), Supabase Pro (Postgres, auth storage), AWS ap-south-1 (… | ₹30,734 |
 | B-S02 | Point-in-time recovery add-on (RPO 15 min) | Supabase point-in-time recovery add-on | ₹9,150 |
 | B-S03 | Platform decisions IN: standby, WAL archive, log drains, WAF, evaluat… | AWS standby, WAL archive, log drains, WAF; evaluation runs; benchmark data | ₹30,900 |
@@ -2582,7 +2584,7 @@ Check: item-specific ₹6,96,512 + shared ₹10,80,111 + retainer ₹1,50,000 = 
 ### 9.5 Third-party one-time items (client, at actuals; not subscriptions, not in the fee)
 
 | # | Item | Release | Items it serves | ₹ L low | ₹ L central | ₹ L high |
-|---|---|---|---|---|---|---|
+|----------|------------------------------------------------------------|-------|-----------------------------------------------------------|----------|-----------|----------|
 | X-01 | Counsel review and sign-off of the 11 marketing rule packs | R1 | 11 marketing rule packs (RP-IN-*, RP-EU-MKT, RP-US-EMAIL …) | 1.00 | 1.75 | 2.75 |
 | X-02 | Platform-decision legal: Vercel DPA, CRM transfers, edge-transit opinion | R1 | Vercel projects, INT-01 CRM transfers, edge transit | 2.00 | 3.50 | 5.00 |
 | X-03 | Penetration test incl. SSO, SCIM, developer host, webhooks, connectors | R1 | ENG-IDN, ENG-DEV, ENG-HOOK, ENG-CONN | 2.00 | 3.25 | 4.50 |
@@ -2611,7 +2613,7 @@ Check: item-specific ₹6,96,512 + shared ₹10,80,111 + retainer ₹1,50,000 = 
 ### 9.6 Client staging and reviewer while building
 
 | Item | Per month | Total (central) |
-|---|---|---|
+|-------------------------------------------------|---------|---------------|
 | Vercel Pro (staging) | ₹1,800 | ₹3.16 L |
 | Supabase Pro (staging project, IN) | ₹2,250 | ₹3.95 L |
 | AWS ap-south-1 staging (API, workers, Valkey, S3) | ₹3,600 | ₹6.33 L |
@@ -2624,24 +2626,24 @@ Check: item-specific ₹6,96,512 + shared ₹10,80,111 + retainer ₹1,50,000 = 
 ## 10. Per-tenant unit economics (variable cost per tenant per month)
 
 | Per tenant per month (central) | Starter ₹ | Growth ₹ | Scale ₹ | Basis |
-|---|---|---|---|---|
-| AI tasks per month | 1,000 | ₹5,000 | ₹20,000 | DEC-047 plan quotas; Scale illustrative |
-| AI cost (model tokens via gateway) | 897 | ₹4,485 | ₹17,940 | ₹0.69 mean internal cost per workflow invocation (src Cost_Model, 252 workflows) × 1.3 for retries and review calls |
-| Email (SES) | 45 | ₹180 | ₹900 | $0.10 per 1,000 emails; 5k / 20k / 100k emails |
-| WhatsApp conversations | 0 | ₹860 | ₹4,300 | ≈ ₹0.86 per marketing conversation in India (verify Meta rate card); 0 / 1k / 5k |
-| SMS (DLT) | 0 | ₹0 | ₹2,000 | ≈ ₹0.20 per SMS incl. DLT scrubbing (verify aggregator); Scale 10k |
-| Voice minutes | 0 | ₹0 | ₹13,618 | ₹6.81/min = B-S18 central ₹1,36,184 ÷ 20,000 min; Scale 2,000 min |
-| Share of pilot hosting base B-S01 (30 tenants) | 1,024 | ₹1,024 | ₹1,024 | B-S01 central ₹30,734/month ÷ 30 tenants |
-| Variable + hosting share per tenant per month | 1,966 | ₹6,549 | ₹39,783 | Excludes NOC, audits, retainer (shared fixed lines) |
-| DEC-008 owned-portfolio AI ceilings (comparison) | 3,000 | ₹12,000 | ₹40,000 | Pilot ₹3,000 · Growth gate ₹12,000 · Scale ₹40,000 per month; tenants carry their own metered AI budget |
-| AI cost at the high case (× 2.0 on ₹0.69) | 1,380 | ₹6,900 | ₹27,600 | Sensitivity |
+|------------------------------------------------|---------|--------|-------|------------------------------------------------------------|
+| AI tasks per month (count, not ₹) | 1,000 | 5,000 | 20,000 | DEC-047 plan quotas; Scale illustrative |
+| AI cost (model tokens via gateway) | ₹897 | ₹4,485 | ₹17,940 | ₹0.69 mean internal cost per workflow invocation (src Cost_Model, 252 workflows) × 1.3 for retries and review calls |
+| Email (SES) | ₹45 | ₹180 | ₹900 | $0.10 per 1,000 emails; 5k / 20k / 100k emails |
+| WhatsApp conversations | ₹0 | ₹860 | ₹4,300 | ≈ ₹0.86 per marketing conversation in India (verify Meta rate card); 0 / 1k / 5k |
+| SMS (DLT) | ₹0 | ₹0 | ₹2,000 | ≈ ₹0.20 per SMS incl. DLT scrubbing (verify aggregator); Scale 10k |
+| Voice minutes | ₹0 | ₹0 | ₹13,618 | ₹6.81/min = B-S18 central ₹1,36,184 ÷ 20,000 min; Scale 2,000 min |
+| Share of pilot hosting base B-S01 (30 tenants) | ₹1,024 | ₹1,024 | ₹1,024 | B-S01 central ₹30,734/month ÷ 30 tenants |
+| Variable + hosting share per tenant per month | ₹1,966 | ₹6,549 | ₹39,783 | Excludes NOC, audits, retainer (shared fixed lines) |
+| DEC-008 owned-portfolio AI ceilings (comparison) | ₹3,000 | ₹12,000 | ₹40,000 | Pilot ₹3,000 · Growth gate ₹12,000 · Scale ₹40,000 per month; tenants carry their own metered AI budget |
+| AI cost at the high case (× 2.0 on ₹0.69) | ₹1,380 | ₹6,900 | ₹27,600 | Sensitivity |
 
 Messaging, voice and AI scale with use; the fixed lines (NOC, audits, retainer) do not. Price plans above the variable cost plus a share of the fixed lines. DEC-008 ceilings cap the owned-portfolio AI spend; SaaS tenants carry their own metered AI budget.
 
 ## 11. GST view
 
 | Element | Excl. GST | GST 18% | Incl. GST | Treatment |
-|---|---|---|---|---|
+|------------------------------------------------|------------|------------|------------|------------------------------------------------------------|
 | Builder fee (solo build cost) | ₹3,43,54,539 | ₹61,83,817 | ₹4,05,38,356 | 18% GST on the builder's invoice (SAC 998314/998315); input credit for a GST-registered client |
 | Independent reviewer | ₹49,20,059 | ₹8,85,611 | ₹58,05,669 | 18% if the reviewer is GST-registered |
 | Staging hosting | ₹20,71,815 | ₹3,72,927 | ₹24,44,742 | Imported cloud services: IGST 18% under reverse charge (client pays, claims credit) |
@@ -2656,7 +2658,7 @@ GST treatment is indicative; confirm with the tax adviser (X-06).
 ## 12. Payment schedule by release
 
 | Release | Go-live (central) | Months | Release fee ₹ | Monthly invoice ₹ (90%) | Retention at gate ₹ (10%) | GST ₹ | Fee incl. GST ₹ | Cumulative fee ₹ |
-|---|---|---|---|---|---|---|---|---|
+|----------|-----------------|---------|----------------|-----------------------|-------------------------|--------------|----------------|----------------|
 | R0 | Feb 2027 | 2.4 | ₹4,74,302 | ₹1,75,960 | ₹47,430 | ₹85,374 | ₹5,59,676 | ₹4,74,302 |
 | R1 | Dec 2029 | 33.8 | ₹66,07,886 | ₹1,75,960 | ₹6,60,789 | ₹11,89,419 | ₹77,97,305 | ₹70,82,188 |
 | R2-A | Mar 2033 | 38.8 | ₹75,83,438 | ₹1,75,960 | ₹7,58,344 | ₹13,65,019 | ₹89,48,457 | ₹1,46,65,626 |
@@ -2676,7 +2678,7 @@ Monthly invoices carry 90% of the release fee spread over its months; 10% is hel
 ## 13. Tech stack and skills per item type
 
 | Item type | Tech stack | Skills |
-|---|---|---|
+|---------------------------------|------------------------------------------------------------|---------------------------------------------------|
 | User stories | Gherkin, Markdown backlog, RTM CSV | Business analysis, acceptance criteria |
 | Functional requirements | RTM_v12.csv, Gherkin, traceability scripts | Requirements engineering, traceability |
 | Automation services | Django service registry, entitlement engine, Celery | Product configuration, SaaS packaging |
@@ -2709,7 +2711,7 @@ Monthly invoices carry 90% of the release fee spread over its months; 10% is hel
 Traditional cost = the item's share of the Part 11.20 traditional effort × the staffed-plan labour rate (₹25,227/pd = ₹16.08 Cr ÷ 6,374 pd). Third-party costs are the same in both and excluded.
 
 | Item type | Traditional pd | Staffed cost | Solo builder-days | Solo build cost | Avoided by AI | Saving |
-|---|---|---|---|---|---|---|
+|---------------------------------|--------------|-----------------|-----------------|----------------|-----------------|-------|
 | User stories | 303 | ₹76,45,685 | 95 | ₹9,57,333 | ₹66,88,353 | 87% |
 | Functional requirements | 430 | ₹1,08,40,554 | 185 | ₹17,72,556 | ₹90,67,998 | 84% |
 | Automation services | 66 | ₹16,54,913 | 31 | ₹2,95,107 | ₹13,59,806 | 82% |
@@ -2743,7 +2745,7 @@ Programme management, documentation, compliance engineering and AI overhead item
 ## 15. Risks to the estimate
 
 | Risk | Effect | Mitigation |
-|---|---|---|
+|--------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|
 | AI acceleration lower than planned | Builder-days rise towards the 'Calibrated' scenario (+30%) | Sprint 2 calibration gate (DEC-420); fee per builder-day fixed; re-estimate |
 | Effort at the Part 11.20 high case | Fee ₹5.01 Cr, calendar 21.4 years | Phase the scope (§16); cut or defer releases A2–A4 and Investment II |
 | Item weights are an allocation, not a bottom-up estimate | Individual item costs can be ±50% while totals hold | Use item costs for prioritisation and payment milestones, not as fixed prices per item |
@@ -2758,7 +2760,7 @@ Programme management, documentation, compliance engineering and AI overhead item
 ## 16. Making a solo build work: phase it
 
 | Phase | Releases | Items | Builder-days | Months | Builder fee | Third-party (central) | Ready | Cumulative fee |
-|---|---|---|---|---|---|---|---|---|
+|--------------------------------------|--------------|-----|------------|------|-----------|---------------------|--------|--------------|
 | Phase 1: sellable core | R0, R1 | 2,837 | 761 | 36 | ₹70.82 L | ₹10.95 L | Dec 2029 | ₹0.71 Cr |
 | Phase 2: full V12 catalogue | R2-A | 1,541 | 815 | 39 | ₹75.83 L | ₹25.75 L | Mar 2033 | ₹1.47 Cr |
 | Phase 3: consequential capabilities | R2-B | 458 | 408 | 19 | ₹37.94 L | ₹41.60 L | Oct 2034 | ₹1.85 Cr |
@@ -2769,7 +2771,7 @@ Programme management, documentation, compliance engineering and AI overhead item
 ### 16.1 What a solo builder cannot do alone
 
 | Requirement | Handled by |
-|---|---|
+|------------------------------------------------------------|------------------------------------------------------------|
 | Two-person approval and separation of duties (SOC 2, DEC-779 mandates) | Independent second reviewer (§9.6); client approvers for mandates |
 | 24×7 on-call (DEC-773) | Contracted NOC/SOC first line (B-S14); builder is second line in business hours |
 | Counsel sign-off of the 32 rule packs | Counsel at actuals (§9.5); capabilities stay off until sign-off (activation matrix, §8.18) |
@@ -2781,7 +2783,7 @@ Programme management, documentation, compliance engineering and AI overhead item
 ### 17.1 Totals
 
 | View | Sum | Model builder fee | Difference |
-|---|---|---|---|
+|-------------------------------------------------------|---------------------------------------------------|---------------------------------------------------|--------------------------------------|
 | Register, all items | ₹3,43,54,539 | ₹3,43,54,539 | ₹0.000000 |
 | By type (§1.3) | ₹3,43,54,539 | ₹3,43,54,539 | ₹0.000000 |
 | By release (§6.1) | ₹3,43,54,539 | ₹3,43,54,539 | ₹0 (each release equals its model fee) |
@@ -2796,7 +2798,7 @@ Programme management, documentation, compliance engineering and AI overhead item
 ### 17.2 Completeness: item IDs vs blueprint registers
 
 | Register | In this register | In blueprint | Status | Source of the blueprint count |
-|---|---|---|---|---|
+|------------------------------------------------------------|----------------|------------|--------|------------------------------------------------------------|
 | User stories (US-*) | 1,191 | 1,191 | Complete | Workbook v1.2 'User Stories' sheet; Part 11.25 register 1,191 |
 | Epics EP-01…EP-34 | 34 | 34 | Complete | Workbook v1.2 'User Stories' epics; Part 11.22f epic map |
 | Baseline FRs (FR-W/FR-A/cross-cutting) | 181 | 181 | Complete | Workbook v1.2 'Functional Requirements' sheet |
@@ -2833,7 +2835,7 @@ Screen names: 368 of 368 screens are in the register (the DEC-962 registry). Nam
 ### 17.3 Release fallbacks
 
 | Release | Carried by | Builder-days |
-|---|---|---|
+|----------|----------|------------|
 | R0 | STORY | 8.1 |
 | R4 | all items | 2.0 |
 | A1 | FR | 14.5 |

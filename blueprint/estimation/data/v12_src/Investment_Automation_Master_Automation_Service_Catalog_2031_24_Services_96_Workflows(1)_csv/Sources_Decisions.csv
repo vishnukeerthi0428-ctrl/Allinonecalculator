@@ -1,0 +1,23 @@
+Investment Automation | Source traceability and decisions,,,
+Original source references retained. 2031 design changes explicitly distinguished from source facts and approved implementation.,,,
+
+Source / decision,Source file / origin,Specific location / reference,Interpretation and constraint
+Neutral storefront catalog,Investment_Automation_19_Neutral_SaaS_Website.zip,investment_website_layout_catalog.json,"Exact items IDs, core flag and revised Website route names. No client directory."
+Expanded engineering catalog,Investment_Automation_Final_36_Complete_Package_70_Screens.zip,engineering/ui_upgrade/current_ui_catalog.json,"Admin IDs, routes, tables, UAT reference. Earlier Website semantics obsolete."
+Workflow source,Investment_Automation_Final_36_Complete_Package_70_Screens.zip,documents/05_Workflow_Automation_and_Engagement_Playbook.docx,"Operating boundary, existing workflow intent, technology, autonomy."
+Latest public route conflict,Investment_Automation_19_Neutral_SaaS_Website.zip,Website route reconciliation CSV / layout catalog,Retain neutral Website IDs; review legacy API mappings for subscription storefront. Do not republish issuer or customer records.
+Proposed service IDs,This workbook,Service Catalog and Workflow Catalog,New SKU IDs stable once approved; do not reuse original capability IDs for SKU billing.
+Legacy selection mapping,This workbook,Capability Crosswalk,"All 75 optional capabilities mapped; related service families may share internals, no duplicate purchase charge."
+Cost and pricing,This workbook,Cost Model and Service Catalog,"Illustrative scenario only; live vendor fees, plan prices and caps unapproved."
+Approval & test status,This workbook,Acceptance Tests,"All new tests Not run; source UAT is only a related reference, not proof of successful service implementation."
+Public procurement scope,Design decision,Service Index / Entitlement Rules,"Selective one or more, partial predefined or client selected, full all approved SKUs; foundation non-removable."
+Remaining engineering gaps,Design decision,Technical Map,"Implement/review service-ID entitlement grants, per-SKU meters and quote/order/payment provisioning, neutral website API contracts, migrations and acceptance tests."
+Source package SHA-256,Investment_Automation_Final_36_Complete_Package_70_Screens.zip,1c13e20e52d887fcc46c609815793310a9f29c657d9f2f44bc8ebfc6f28533e5,Read-only inspection; package unchanged.
+Source storefront SHA-256,Investment_Automation_19_Neutral_SaaS_Website.zip,4782903e87a901d7f7182c9b0f405431271e2b3ad5a9b3d896a38087c77a378f,Read-only inspection; package unchanged.
+2031 target architecture,User-approved direction in conversation; prior five-year evaluation,24/96 Investment; 39/156 Sales & Marketing; 50 catalog fields,"Proposed specification, not production availability or prices. Four named workflows per SKU."
+Source catalog workbook,Investment_Automation_Master_Automation_Service_Catalog.xlsx,Existing 30-field catalogs and related registers,Reopened actual workbook; preserve IDs and original 100 capability entries; update affected scopes.
+Neutral storefront and privacy,Current design decision,Only automation services public,"No subscriber identities, offerings or operational data in public source. Private client-controlled integrations may be separately authorized."
+Ownership and specialized funding separation,2031 scope decision,INV-SVC-01/09/14/13 overlap boundaries,Keep legacy IDs; migration must honor existing entitlements and preserve history.
+Technical limitations,Candidate mapping,Technical Map / Service & Workflow Catalog,"New routes, data models and screen requirements unresolved. No changes to engineering packages, HTML, API specs or DB schema."
+Cost assumptions,Original scenario rates retained,Cost Model M5:M8,"Not vendor prices. New token assumptions illustrative; external fees, media, calls, human review and retries excluded."
+2031 interoperability,Planning assumption,Service and workflow fields 38–41,Standards/provider support and adoption may change. Validate at integration time.

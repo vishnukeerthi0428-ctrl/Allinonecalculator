@@ -1,0 +1,28 @@
+Investment Automation | Independent purchasable services,,,,,
+"One row per SKU; four named workflows per SKU. Full, partial and selective subscriptions; pricing/entitlement subject to approval.",,,,,
+
+Service ID,Independently purchasable automation service,Service family,Suggested partial bundle,Workflow count,Selective purchase,Meter unit,Illustrative monthly allowance,Price status
+INV-SVC-01,Global Funding & Investor Discovery Automation,Research & discovery,Discovery & Qualification,4,"Yes, conditional",source batch,100,Quotation pending
+INV-SVC-02,Investor Intelligence & Qualification Automation,Investor intelligence,Discovery & Qualification,4,"Yes, conditional",investor assessment,500,Quotation pending
+INV-SVC-03,Investor Contact Intelligence Automation,Contact intelligence,Discovery & Qualification,4,"Yes, conditional",contact assessed,500,Quotation pending
+INV-SVC-04,Investor Email Outreach Automation,Outreach,Investor Engagement,4,"Yes, conditional",email attempt,500,Quotation pending
+INV-SVC-05,Investor WhatsApp Engagement Automation,Outreach,Investor Engagement,4,"Yes, conditional",message attempt,200,Quotation pending
+INV-SVC-06,Investor Follow-up & Engagement Sequence Automation,Relationship engagement,Investor Engagement,4,"Yes, conditional",follow-up decision,500,Quotation pending
+INV-SVC-07,Investor Conversation & Objection Resolution Automation,Conversation intelligence,Investor Engagement,4,"Yes, conditional",conversation item,500,Quotation pending
+INV-SVC-08,Investor Meeting & Briefing Automation,Meetings,Investor Engagement,4,"Yes, conditional",meeting cycle,100,Quotation pending
+INV-SVC-09,Fundraising Pitch & Financial Scenario Automation,Investment conversion,Diligence & Conversion,4,"Yes, conditional",pitch scenario,50,Quotation pending
+INV-SVC-10,Due Diligence & Secure Data Room Automation,Due diligence,Diligence & Conversion,4,"Yes, conditional",diligence item,200,Quotation pending
+INV-SVC-11,"Investment Terms, Offers & Agreement Automation",Investment conversion,Diligence & Conversion,4,"Yes, conditional",offer or application case,50,Quotation pending
+INV-SVC-12,Investment Receipt & Financial Reconciliation Automation,Financial controls,Closing & Investor Lifecycle,4,"Yes, conditional",receipt record,200,Quotation pending
+INV-SVC-13,Legal Investment Closing & Statutory Task Automation,Verified closing,Closing & Investor Lifecycle,4,"Yes, conditional",closing case,30,Quotation pending
+INV-SVC-14,Investor Reporting & Capital Lifecycle Automation,Investor lifecycle,Closing & Investor Lifecycle,4,"Yes, conditional",report cycle,50,Quotation pending
+INV-SVC-15,"Fundraising CRM, Pipeline & Analytics Automation",Relationship & analytics,Investor Engagement,4,"Yes, conditional",pipeline review,100,Quotation pending
+INV-SVC-16,Private Website Enquiry & Integration Automation,Intake & integration,Investor Engagement,4,"Yes, conditional",enquiry event,500,Quotation pending
+INV-SVC-17,Grant & Non-Dilutive Funding Application Automation,Specialized funding,Specialized Funding,4,"Yes, conditional",Grant case,30,Quotation pending
+INV-SVC-18,Debt Financing & Credit Readiness Automation,Specialized funding,Specialized Funding,4,"Yes, conditional",Financing case,30,Quotation pending
+INV-SVC-19,Continuous Fundraising Readiness & Financial Intelligence Automation,Funding readiness,Discovery & Qualification,4,"Yes, conditional",Readiness review,50,Quotation pending
+INV-SVC-20,Cap Table & Ownership Intelligence Automation,Ownership intelligence,Ownership & Governance,4,"Yes, conditional",Ownership scenario,50,Quotation pending
+INV-SVC-21,"ESG, Climate & Impact Funding Intelligence Automation",Impact intelligence,Specialized Funding,4,"Yes, conditional",Evidence review,50,Quotation pending
+INV-SVC-22,Cross-Border Funding Compliance Coordination Automation,Jurisdiction coordination,International & Risk,4,"Yes, conditional",Cross-border case,30,Quotation pending
+INV-SVC-23,Board & Shareholder Governance Automation,Governance,Ownership & Governance,4,"Yes, conditional",Governance case,50,Quotation pending
+INV-SVC-24,"Investor Identity, Ownership & Risk Evidence Automation",Verification,International & Risk,4,"Yes, conditional",Verification case,50,Quotation pending

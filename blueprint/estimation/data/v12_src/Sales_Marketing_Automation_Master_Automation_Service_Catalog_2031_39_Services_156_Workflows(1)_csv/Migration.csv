@@ -1,0 +1,43 @@
+Sales & Marketing Automation | Service and workflow migration,,,,,
+"Retained IDs, new service IDs, and scope transitions. Existing subscription rights must not be silently revoked.",,,,,
+
+Service ID,Decision,Previous service / source,2031 service,Previous workflows,Target workflows,Workflow transition,Entitlement transition
+SM-SVC-01,Retain + expand,Market & Competitive Intelligence Automation,Market & Competitive Intelligence Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-02,Retain + expand,Global Business Opportunity Discovery Automation,Global Business Opportunity Discovery Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-03,Retain + expand,B2B Contact & Decision-Maker Intelligence Automation,B2B Contact & Decision-Maker Intelligence Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-04,Retain + expand,Lead Qualification & Intelligent Matching Automation,Lead Qualification & Intelligent Matching Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-05,Retain + expand,CRM & Sales Pipeline Automation,CRM & Sales Pipeline Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-06,Retain + expand,Email Marketing & Outreach Automation,Email Marketing & Outreach Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-07,Retain + expand,WhatsApp Business Marketing Automation,WhatsApp Business Marketing Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-08,Retain + expand,Omnichannel Follow-up & Lead Nurturing Automation,Omnichannel Follow-up & Lead Nurturing Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-09,Retain + expand,"AI Chat, Unified Inbox & Objection Automation","AI Chat, Unified Inbox & Objection Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-10,Retain + expand,"Meeting, Demo & Appointment Automation","Meeting, Demo & Appointment Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-11,Retain + expand,Content Marketing Automation,Content Marketing Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-12,Retain + expand,Social Media Publishing & Listening Automation,Social Media Publishing & Listening Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-13,Retain + expand,SEO & Search Visibility Automation,SEO & Search Visibility Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-14,Retain + expand,Paid Digital Advertising Automation,Paid Digital Advertising Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-15,Retain + expand,Landing Page & Website Lead Intake Automation,Landing Page & Website Lead Intake Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-16,Retain + expand,"Webinar, Event & Referral Acquisition Automation","Webinar, Event & Referral Acquisition Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-17,Retain + expand,Proposal & Quotation Automation,Proposal & Quotation Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-18,Retain + expand,"Negotiation, Contract & MoU Automation","Negotiation, Contract & MoU Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-19,Retain + expand,Tender & Project Bid Automation,Tender & Project Bid Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-20,Split procurement,"Procurement, Sales Order & Fulfillment Automation",Sales Order & Fulfillment Automation,3,4,WF01 narrows to sales; purchase component moves to SM-SVC-39-WF03,Honor purchased scope until approved transition; no silent removal
+SM-SVC-21,Retain + expand,"Payment, Invoice & Reconciliation Automation","Payment, Invoice & Reconciliation Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-22,Retain + expand,"Customer, Partner & Institutional Onboarding Automation","Customer, Partner & Institutional Onboarding Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-23,Retain + expand,"Customer Retention, Renewal & Feedback Automation","Customer Retention, Renewal & Feedback Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-24,Retain + expand,"Revenue, Attribution & Sales Forecast Automation","Revenue, Attribution & Sales Forecast Automation",3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-25,Retain + expand,Business Document & Knowledge Intelligence Automation,Business Document & Knowledge Intelligence Automation,3,4,Preserve WF01–03; add WF04,Honor purchased scope until approved transition; no silent removal
+SM-SVC-26,New service,,AI Voice & Intelligent Telephony Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-27,New service,,Multimodal Creative & Localization Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-28,New service,,Agentic Commerce & AI-to-AI Business Transaction Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-29,New service,,Account-Based Marketing & Enterprise Buying Group Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-30,New service,,Conversion Rate Optimization & Intelligent Experimentation Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-31,New service,,Marketplace & E-commerce Channel Operations Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-32,New service,,"Partner, Distributor & Co-Selling Automation",0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-33,New service,,Customer Service & Support Operations Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-34,New service,,Product-Led Growth & Usage Intelligence Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-35,New service,,Brand Reputation & Review Intelligence Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-36,New service,,AI Sales Enablement & Coaching Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-37,New service,,"Pricing, Offer & Revenue Optimization Automation",0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-38,New service,,"SMS, RCS & Business Messaging Automation",0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites
+SM-SVC-39,Split from SM-SVC-20,Procurement portion of SM-SVC-20,Procurement & Supplier Management Automation,0,4,New WF01–04; prior capability crosswalk preserved,Do not activate or bill until owner approves service and prerequisites

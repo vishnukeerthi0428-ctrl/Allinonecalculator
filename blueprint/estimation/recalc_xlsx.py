@@ -12,7 +12,8 @@ def pv(n, v):
     p = PropertyValue(); p.Name = n; p.Value = v; return p
 
 
-src, dst = sys.argv[1], sys.argv[2]
+import os
+src, dst = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
 proc = subprocess.Popen(["soffice", "--headless", "--invisible", "--norestore", "--accept=socket,host=127.0.0.1,port=2003;urp;"])
 ctx = None
 for _ in range(60):

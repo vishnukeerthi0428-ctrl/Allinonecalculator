@@ -23,7 +23,7 @@ BP = HERE.parent
 FINAL = BP / "final"
 BUILD = FINAL / "build"
 WB = FINAL / "AI_Growth_Engine_Blueprint_Workbook_v1.2.xlsx"
-SRC = Path("/tmp/claude-0/-home-user-Allinonecalculator/233b6551-af93-57f5-8f0b-015057ecee11/scratchpad/v12/src")
+SRC = HERE / "data" / "v12_src"   # copies of the V12 source-archive catalogue CSVs
 SM_CSV = SRC / "Sales_Marketing_Automation_Master_Automation_Service_Catalog_2031_39_Services_156_Workflows(1)_csv"
 INV_CSV = SRC / "Investment_Automation_Master_Automation_Service_Catalog_2031_24_Services_96_Workflows(1)_csv"
 WEB_CSV = SRC / "Sales_Marketing_Automation_34_Neutral_SaaS_Website(1)" / "commercial_website_route_reconciliation.csv"
@@ -270,7 +270,7 @@ def table_rows(id_rx, ncols=2):
 
 def clean(s, n=220):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
-    s = s.replace("**", "").replace("`", "").replace("|", "/")
+    s = s.replace("*", "").replace("`", "").replace("|", "/").replace("<=", "≤").replace(">=", "≥").replace("<", "‹").replace(">", "›")
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 
@@ -293,7 +293,9 @@ def build_mode(it):
     t, s = it["type"], it["size"]
     if t in ("PM",):
         return "Builder-only"
-    if t in ("TABLE", "STORY", "FR", "DOC", "KPI", "REPORT", "NOTIF", "SKU"):
+    if t == "TABLE":
+        return "Fully automated by AI agents"          # generated from final/build/schema.sql, builder reviews RLS
+    if t in ("STORY", "FR", "DOC", "KPI", "REPORT", "NOTIF", "SKU"):
         return "Fully automated by AI agents" if s in ("S", "M", "L") else "Partially automated"
     if t in ("API", "SCREEN", "PWF", "SWF", "AUTO", "INTEG"):
         return "Fully automated by AI agents" if s in ("S", "M") else "Partially automated"

@@ -1,0 +1,43 @@
+Sales & Marketing Automation | Independent purchasable services,,,,,
+"One row per SKU; four named workflows per SKU. Full, partial and selective subscriptions; pricing/entitlement subject to approval.",,,,,
+
+Service ID,Independently purchasable automation service,Service family,Suggested partial bundle,Workflow count,Selective purchase,Meter unit,Illustrative monthly allowance,Price status
+SM-SVC-01,Market & Competitive Intelligence Automation,Market intelligence,Research & Lead Intelligence,4,"Yes, conditional",market research batch,100,Quotation pending
+SM-SVC-02,Global Business Opportunity Discovery Automation,Research & acquisition,Research & Lead Intelligence,4,"Yes, conditional",discovery batch,100,Quotation pending
+SM-SVC-03,B2B Contact & Decision-Maker Intelligence Automation,Contact intelligence,Research & Lead Intelligence,4,"Yes, conditional",contact assessed,500,Quotation pending
+SM-SVC-04,Lead Qualification & Intelligent Matching Automation,Qualification,Research & Lead Intelligence,4,"Yes, conditional",lead assessed,500,Quotation pending
+SM-SVC-05,CRM & Sales Pipeline Automation,Relationship management,Research & Lead Intelligence,4,"Yes, conditional",relationship update,500,Quotation pending
+SM-SVC-06,Email Marketing & Outreach Automation,Outreach,Outreach & Conversations,4,"Yes, conditional",email attempt,1000,Quotation pending
+SM-SVC-07,WhatsApp Business Marketing Automation,Outreach,Outreach & Conversations,4,"Yes, conditional",message attempt,500,Quotation pending
+SM-SVC-08,Omnichannel Follow-up & Lead Nurturing Automation,Relationship engagement,Outreach & Conversations,4,"Yes, conditional",follow-up decision,1000,Quotation pending
+SM-SVC-09,"AI Chat, Unified Inbox & Objection Automation",Conversation intelligence,Outreach & Conversations,4,"Yes, conditional",conversation item,1000,Quotation pending
+SM-SVC-10,"Meeting, Demo & Appointment Automation",Meetings,Outreach & Conversations,4,"Yes, conditional",meeting cycle,100,Quotation pending
+SM-SVC-11,Content Marketing Automation,Content marketing,Digital Marketing & Acquisition,4,"Yes, conditional",content draft,100,Quotation pending
+SM-SVC-12,Social Media Publishing & Listening Automation,Digital marketing,Digital Marketing & Acquisition,4,"Yes, conditional",social action or listening batch,300,Quotation pending
+SM-SVC-13,SEO & Search Visibility Automation,Digital marketing,Digital Marketing & Acquisition,4,"Yes, conditional",page or keyword review,200,Quotation pending
+SM-SVC-14,Paid Digital Advertising Automation,Digital marketing,Digital Marketing & Acquisition,4,"Yes, conditional",campaign review or action,100,Quotation pending
+SM-SVC-15,Landing Page & Website Lead Intake Automation,Intake & integration,Digital Marketing & Acquisition,4,"Yes, conditional",page draft or enquiry event,500,Quotation pending
+SM-SVC-16,"Webinar, Event & Referral Acquisition Automation",Event acquisition,Digital Marketing & Acquisition,4,"Yes, conditional",attendee or referral event,500,Quotation pending
+SM-SVC-17,Proposal & Quotation Automation,Commercial conversion,Sales Conversion & Operations,4,"Yes, conditional",proposal or quotation case,100,Quotation pending
+SM-SVC-18,"Negotiation, Contract & MoU Automation",Commercial conversion,Sales Conversion & Operations,4,"Yes, conditional",agreement case,50,Quotation pending
+SM-SVC-19,Tender & Project Bid Automation,Commercial acquisition,Sales Conversion & Operations,4,"Yes, conditional",tender case,50,Quotation pending
+SM-SVC-20,Sales Order & Fulfillment Automation,Commercial operations,Sales Conversion & Operations,4,"Yes, conditional",order case,200,Quotation pending
+SM-SVC-21,"Payment, Invoice & Reconciliation Automation",Financial controls,Sales Conversion & Operations,4,"Yes, conditional",invoice or receipt record,500,Quotation pending
+SM-SVC-22,"Customer, Partner & Institutional Onboarding Automation",Customer lifecycle,Lifecycle & Business Intelligence,4,"Yes, conditional",onboarding case,100,Quotation pending
+SM-SVC-23,"Customer Retention, Renewal & Feedback Automation",Customer lifecycle,Lifecycle & Business Intelligence,4,"Yes, conditional",customer review,500,Quotation pending
+SM-SVC-24,"Revenue, Attribution & Sales Forecast Automation",Analytics,Lifecycle & Business Intelligence,4,"Yes, conditional",analytics review,100,Quotation pending
+SM-SVC-25,Business Document & Knowledge Intelligence Automation,Document intelligence,Lifecycle & Business Intelligence,4,"Yes, conditional",document processed,200,Quotation pending
+SM-SVC-26,AI Voice & Intelligent Telephony Automation,Voice engagement,Outreach & Conversations,4,"Yes, conditional",Call minute,100,Quotation pending
+SM-SVC-27,Multimodal Creative & Localization Automation,Creative production,Digital Marketing & Acquisition,4,"Yes, conditional",Creative asset,50,Quotation pending
+SM-SVC-28,Agentic Commerce & AI-to-AI Business Transaction Automation,Agentic commerce,Commerce & Procurement,4,"Yes, conditional",Agent transaction case,50,Quotation pending
+SM-SVC-29,Account-Based Marketing & Enterprise Buying Group Automation,Account intelligence,Research & Lead Intelligence,4,"Yes, conditional",Account review,100,Quotation pending
+SM-SVC-30,Conversion Rate Optimization & Intelligent Experimentation Automation,Experimentation,Digital Marketing & Acquisition,4,"Yes, conditional",Experiment,30,Quotation pending
+SM-SVC-31,Marketplace & E-commerce Channel Operations Automation,Marketplace operations,Commerce & Procurement,4,"Yes, conditional",Marketplace order/event,500,Quotation pending
+SM-SVC-32,"Partner, Distributor & Co-Selling Automation",Partner growth,Lifecycle & Business Intelligence,4,"Yes, conditional",Partner opportunity,100,Quotation pending
+SM-SVC-33,Customer Service & Support Operations Automation,Support operations,Lifecycle & Business Intelligence,4,"Yes, conditional",Support case,500,Quotation pending
+SM-SVC-34,Product-Led Growth & Usage Intelligence Automation,Usage intelligence,Lifecycle & Business Intelligence,4,"Yes, conditional",Account usage review,200,Quotation pending
+SM-SVC-35,Brand Reputation & Review Intelligence Automation,Reputation,Digital Marketing & Acquisition,4,"Yes, conditional",Review item,200,Quotation pending
+SM-SVC-36,AI Sales Enablement & Coaching Automation,Sales enablement,Lifecycle & Business Intelligence,4,"Yes, conditional",Coaching session,100,Quotation pending
+SM-SVC-37,"Pricing, Offer & Revenue Optimization Automation",Pricing intelligence,Sales Conversion & Operations,4,"Yes, conditional",Pricing scenario,50,Quotation pending
+SM-SVC-38,"SMS, RCS & Business Messaging Automation",Mobile messaging,Outreach & Conversations,4,"Yes, conditional",Message attempt,500,Quotation pending
+SM-SVC-39,Procurement & Supplier Management Automation,Procurement,Commerce & Procurement,4,"Yes, conditional",Procurement case,200,Quotation pending

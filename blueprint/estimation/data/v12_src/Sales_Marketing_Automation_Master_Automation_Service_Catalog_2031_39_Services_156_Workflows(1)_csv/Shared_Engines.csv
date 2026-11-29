@@ -1,0 +1,19 @@
+Sales & Marketing Automation | Reusable execution engines,,,,
+15 logical engines shared by services within this product. Common code may be reused across products; operational data remains independent.,,,,
+
+Engine ID,Logical engine,Primary mapped services,Commercial treatment,Engineering constraint
+ENG-01,Research and evidence,SM-SVC-01; SM-SVC-02; SM-SVC-13; SM-SVC-19; SM-SVC-35,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-02,Contact intelligence,SM-SVC-03; SM-SVC-29,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-03,AI knowledge and RAG,SM-SVC-09; SM-SVC-15; SM-SVC-25; SM-SVC-33,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-04,Multimodal AI,SM-SVC-26; SM-SVC-27; SM-SVC-36,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-05,Communication,SM-SVC-06; SM-SVC-07; SM-SVC-08; SM-SVC-12; SM-SVC-38,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-06,Calendar,SM-SVC-10; SM-SVC-16,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-07,Identity and permission,SM-SVC-28,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-08,Document generation,SM-SVC-11; SM-SVC-17; SM-SVC-18,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-09,Financial calculation,SM-SVC-24; SM-SVC-37,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-10,Transaction reconciliation,SM-SVC-21; SM-SVC-31,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-11,Prediction,SM-SVC-04; SM-SVC-23; SM-SVC-34,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-12,Experimentation,SM-SVC-14; SM-SVC-30,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-13,Workflow orchestration,SM-SVC-05; SM-SVC-20; SM-SVC-22; SM-SVC-32; SM-SVC-39,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-14,Governance,Shared infrastructure; no exclusive service assignment,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
+ENG-15,Optimization,Shared infrastructure; no exclusive service assignment,Reusable logical software capability; not an independently billed SKU,Private tenant/startup scope; entitlement; audit; policy; model/connector portability; acceptance required
