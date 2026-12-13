@@ -1,0 +1,274 @@
+[
+  {
+    "id": "WF-01",
+    "cadence": "Daily",
+    "name": "Matter triage",
+    "owner": "P01",
+    "steps": "New claim/subpoena/regulator letter → classify, deadline, hold trigger, insurance-notice check, route",
+    "output": "Triage log; draft LIT-01/LIT-05"
+  },
+  {
+    "id": "WF-02",
+    "cadence": "Daily",
+    "name": "DSAR intake & clocks",
+    "owner": "P05",
+    "steps": "Ticket → identity verification → statutory clock by jurisdiction → search tasks → draft PRV-09",
+    "output": "DSAR package draft"
+  },
+  {
+    "id": "WF-03",
+    "cadence": "Daily",
+    "name": "Security escalation legal track",
+    "owner": "P08",
+    "steps": "Security event flagged → AG-13 clocks → counsel alert",
+    "output": "Clock dashboard"
+  },
+  {
+    "id": "WF-04",
+    "cadence": "Daily",
+    "name": "Sanctions screening & geo-blocking",
+    "owner": "P20",
+    "steps": "Re-screen customers/vendors on list updates; adjudication queue",
+    "output": "Screening log"
+  },
+  {
+    "id": "WF-05",
+    "cadence": "Daily",
+    "name": "G&H approvals queue",
+    "owner": "P03",
+    "steps": "Request → score vs thresholds/public official → auto-approve/route/block",
+    "output": "Approval record"
+  },
+  {
+    "id": "WF-06",
+    "cadence": "Daily",
+    "name": "Speak-up intake",
+    "owner": "P31",
+    "steps": "Report → acknowledgement within 7 days (EU) → triage → investigation plan",
+    "output": "Case record"
+  },
+  {
+    "id": "WF-07",
+    "cadence": "Daily",
+    "name": "Horizon feed ingestion",
+    "owner": "P17",
+    "steps": "Ingest sources → classify → extract obligations → map to templates → review tasks; High → block templates",
+    "output": "Horizon log"
+  },
+  {
+    "id": "WF-08",
+    "cadence": "Weekly",
+    "name": "AI intake & release gates",
+    "owner": "P09",
+    "steps": "New AI features → classify risk tier → assessment → release gate",
+    "output": "Gate report"
+  },
+  {
+    "id": "WF-09",
+    "cadence": "Weekly",
+    "name": "Filings look-ahead",
+    "owner": "P02",
+    "steps": "Statutory calendar → 90/60/30-day alerts (e.g. India MGT-14, AOC-4, MGT-7; Board meeting gap > 120 days)",
+    "output": "Filing alerts"
+  },
+  {
+    "id": "WF-10",
+    "cadence": "Weekly",
+    "name": "Legal hold reconciliation",
+    "owner": "P15",
+    "steps": "Custodian changes (joiners/leavers) vs active holds → reminders → offboarding block",
+    "output": "Hold report"
+  },
+  {
+    "id": "WF-11",
+    "cadence": "Weekly",
+    "name": "Termination reviews",
+    "owner": "P19",
+    "steps": "Termination requests → risk flags (recent complaint, leave, tenure) → review",
+    "output": "Review record"
+  },
+  {
+    "id": "WF-12",
+    "cadence": "Monthly",
+    "name": "Litigation reserve review",
+    "owner": "P01",
+    "steps": "Matter exposure update → ASC 450/IAS 37 memo draft",
+    "output": "Reserve memo (privileged)"
+  },
+  {
+    "id": "WF-13",
+    "cadence": "Monthly",
+    "name": "KRI review",
+    "owner": "P04",
+    "steps": "KRI feeds vs thresholds → alerts → owner action within 5 business days",
+    "output": "KRI pack"
+  },
+  {
+    "id": "WF-14",
+    "cadence": "Monthly",
+    "name": "Transfer map refresh",
+    "owner": "P07",
+    "steps": "Detect new flows (sub-processors, remote access) → mechanism check → TIA freshness",
+    "output": "Transfer map"
+  },
+  {
+    "id": "WF-15",
+    "cadence": "Monthly",
+    "name": "Obligation register update",
+    "owner": "P17",
+    "steps": "New obligations → owner → policy/clause mapping",
+    "output": "Register delta"
+  },
+  {
+    "id": "WF-16",
+    "cadence": "Monthly",
+    "name": "Contractor classification review",
+    "owner": "P19",
+    "steps": "Contractors > 12 months / full-time patterns → classification questionnaire",
+    "output": "Review queue"
+  },
+  {
+    "id": "WF-17",
+    "cadence": "Monthly",
+    "name": "Insurance circumstance review",
+    "owner": "P24",
+    "steps": "Matters/incidents → notice trigger detector → draft LIT-05",
+    "output": "Notice drafts"
+  },
+  {
+    "id": "WF-18",
+    "cadence": "Monthly",
+    "name": "Hold–disposition reconciliation",
+    "owner": "P26",
+    "steps": "Disposition candidates vs holds → RSK-04 certificates",
+    "output": "Disposition certificates"
+  },
+  {
+    "id": "WF-19",
+    "cadence": "Monthly",
+    "name": "Indirect tax & regulated pipeline",
+    "owner": "P28 / P34",
+    "steps": "New countries/customers → nexus/GST/VAT check; regulated deals → sector checklist",
+    "output": "Checklists"
+  },
+  {
+    "id": "WF-20",
+    "cadence": "Quarterly",
+    "name": "Board & committee cycle",
+    "owner": "P01–P04, P25, P31",
+    "steps": "Assemble dashboards → draft reports → GOV-03 minutes templates",
+    "output": "Board pack"
+  },
+  {
+    "id": "WF-21",
+    "cadence": "Quarterly",
+    "name": "RoPA & TIA refresh",
+    "owner": "P05 / P07",
+    "steps": "Attest owners → update → evidence",
+    "output": "RoPA/TIA versions"
+  },
+  {
+    "id": "WF-22",
+    "cadence": "Quarterly",
+    "name": "Incident tabletop",
+    "owner": "P08",
+    "steps": "Scenario testing CERT-In 6h, GDPR 72h, customer SLAs in parallel",
+    "output": "After-action report"
+  },
+  {
+    "id": "WF-23",
+    "cadence": "Quarterly",
+    "name": "ITGC testing & accessibility audit",
+    "owner": "P16 / P27",
+    "steps": "Sampling → test → exceptions",
+    "output": "Workpapers"
+  },
+  {
+    "id": "WF-24",
+    "cadence": "Quarterly",
+    "name": "Template & clause freshness review",
+    "owner": "P13 / P17",
+    "steps": "Templates past cadence or with new [VERIFY] → review tasks",
+    "output": "Review log"
+  },
+  {
+    "id": "WF-25",
+    "cadence": "Annual",
+    "name": "Policy re-certification",
+    "owner": "P03 + owners",
+    "steps": "Code of Conduct, ABAC, insider trading, POSH acknowledgements; chase non-completers",
+    "output": "Certification records"
+  },
+  {
+    "id": "WF-26",
+    "cadence": "Annual",
+    "name": "Renewals of programme documents",
+    "owner": "All",
+    "steps": "Annual items from dossier Part 9-B (risk appetite, IR plan, retention schedule, AI bias audits, TP documentation, insurance renewal…)",
+    "output": "Updated documents"
+  },
+  {
+    "id": "WF-27",
+    "cadence": "Annual",
+    "name": "Dormant persona trigger tests",
+    "owner": "P04",
+    "steps": "Re-test P32/P33 triggers",
+    "output": "Trigger memo"
+  },
+  {
+    "id": "WF-28",
+    "cadence": "Event",
+    "name": "Incident response",
+    "owner": "P08 lead",
+    "steps": "Incident → clocks → notices → insurer notice → disclosure check (P21)",
+    "output": "Notices, memo"
+  },
+  {
+    "id": "WF-29",
+    "cadence": "Event",
+    "name": "New market entry (country pack)",
+    "owner": "P17 + P02, P07, P19, P28",
+    "steps": "New country → rule-pack draft → counsel validation → enable in dropdown",
+    "output": "Country pack"
+  },
+  {
+    "id": "WF-30",
+    "cadence": "Event",
+    "name": "Document request → signature",
+    "owner": "Requester",
+    "steps": "Studio generation → approvals → e-sign → ingest → obligations",
+    "output": "Executed document"
+  },
+  {
+    "id": "WF-31",
+    "cadence": "Event",
+    "name": "Counterparty paper received",
+    "owner": "P13",
+    "steps": "Upload → AG-06 redline → escalation if beyond fallback",
+    "output": "Redline"
+  },
+  {
+    "id": "WF-32",
+    "cadence": "Event",
+    "name": "Regulator inquiry",
+    "owner": "P30 / P06 / P01",
+    "steps": "Intake → deadline → owner → REG-01 draft → approvals",
+    "output": "Response"
+  },
+  {
+    "id": "WF-33",
+    "cadence": "Event",
+    "name": "Dawn raid",
+    "owner": "P14",
+    "steps": "Trigger → protocol checklist → hold → counsel",
+    "output": "Raid log"
+  },
+  {
+    "id": "WF-34",
+    "cadence": "Event",
+    "name": "M&A diligence",
+    "owner": "P14, P03, P11, P12, P18",
+    "steps": "Data room → checklists → merger filing analysis",
+    "output": "Diligence report"
+  }
+]

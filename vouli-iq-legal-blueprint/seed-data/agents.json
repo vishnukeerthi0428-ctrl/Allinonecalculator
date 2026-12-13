@@ -1,0 +1,155 @@
+[
+  {
+    "id": "AG-00",
+    "name": "Orchestrator",
+    "tier": "Tier 0",
+    "purpose": "Plans multi-agent runs per generation or workflow, enforces schemas, resolves inter-agent conflicts, writes the Handoff Log.",
+    "inputs": "Pipeline state, persona lens",
+    "outputs": "Run plan, handoff log",
+    "guardrails": "Cannot approve; cannot skip gates"
+  },
+  {
+    "id": "AG-01",
+    "name": "Intake & Prefill Agent",
+    "tier": "Generator",
+    "purpose": "Interprets the request (“NDA with Acme GmbH for AI pilot”), proposes country/document, prefills fields from registers, asks for missing facts.",
+    "inputs": "User text, registers",
+    "outputs": "Proposed selections, prefilled values with sources",
+    "guardrails": "Never invents party data; unknown → ask"
+  },
+  {
+    "id": "AG-02",
+    "name": "Jurisdiction Resolver",
+    "tier": "Generator (deterministic + LLM explainer)",
+    "purpose": "Runs the dual-compliance algorithm; explains each resolution in plain language.",
+    "inputs": "Rule packs, answers",
+    "outputs": "Resolved rule set, conflicts, explanations",
+    "guardrails": "Rules only from approved packs; no rule creation"
+  },
+  {
+    "id": "AG-03",
+    "name": "Clause Assembler",
+    "tier": "Generator (deterministic)",
+    "purpose": "Selects clause variants and fills variables.",
+    "inputs": "Resolved rules, clause library",
+    "outputs": "Assembled document model",
+    "guardrails": "Library text only"
+  },
+  {
+    "id": "AG-04",
+    "name": "Drafting Assistant",
+    "tier": "Generator (LLM)",
+    "purpose": "Drafts free-text slots (scope, recitals, facts, chronology) and plain-language summaries.",
+    "inputs": "User inputs, approved style guide",
+    "outputs": "Draft text marked “AI-drafted”",
+    "guardrails": "Cannot alter locked clauses; no legal conclusions"
+  },
+  {
+    "id": "AG-05",
+    "name": "Policy & Ingestion Agent (P17 lead; P06, P11, P23 lenses)",
+    "tier": "Tier 1",
+    "purpose": "Ingests law changes, extracts obligations with quoted citations, maps to controls/clauses, flags gaps.",
+    "inputs": "Official gazettes, regulator sites",
+    "outputs": "Obligation entries (draft), gap tickets",
+    "guardrails": "No obligation without retrieved primary source; label draft/guidance"
+  },
+  {
+    "id": "AG-06",
+    "name": "Commercial Redline Agent (P13 lens)",
+    "tier": "Tier 2",
+    "purpose": "Compares clauses to playbook; proposes fallbacks; escalates beyond fallback.",
+    "inputs": "Draft/counterparty paper, playbook",
+    "outputs": "Redlines + comments, escalation memo",
+    "guardrails": "Never accepts terms; never sends to counterparty"
+  },
+  {
+    "id": "AG-07",
+    "name": "Privacy Redline Agent (P05 lens)",
+    "tier": "Tier 2",
+    "purpose": "Checks DPA/notice content vs GDPR Art. 28/13–14, DPDP, CCPA etc.; transfer mechanism present.",
+    "inputs": "Draft, RoPA, transfer map",
+    "outputs": "Findings",
+    "guardrails": "No legal-basis conclusions without human"
+  },
+  {
+    "id": "AG-08",
+    "name": "AI Governance Redline Agent (P09 lens)",
+    "tier": "Tier 2",
+    "purpose": "Checks AI addendum/AUP, prohibited/high-risk use, transparency, training-data default.",
+    "inputs": "Draft, AI inventory",
+    "outputs": "Findings, risk tier proposal",
+    "guardrails": "Must not approve own model’s release"
+  },
+  {
+    "id": "AG-09",
+    "name": "Consumer & Claims Agent (P22 lens)",
+    "tier": "Tier 2",
+    "purpose": "Checks consumer terms, auto-renewal, dark patterns, unsupported claims.",
+    "inputs": "ToS, flows, claims library",
+    "outputs": "Findings",
+    "guardrails": "No fabricated statistics"
+  },
+  {
+    "id": "AG-10",
+    "name": "Adversarial Audit Agent (P15/P18/P25 lenses)",
+    "tier": "Tier 3",
+    "purpose": "Acts as hostile regulator/plaintiff: generates document requests, finds evidence gaps, enforceability attacks.",
+    "inputs": "Draft, evidence vault, dossier Section 12",
+    "outputs": "Adversarial findings (privileged)",
+    "guardrails": "Outputs privileged; no defeatist non-privileged statements"
+  },
+  {
+    "id": "AG-11",
+    "name": "Verification & QA Agent",
+    "tier": "Tier 4",
+    "purpose": "Schema completeness, mandatory clause coverage, defined terms, cross-refs, contradictions, confidence gate, extraterritorial logic check.",
+    "inputs": "Assembled doc, compliance report",
+    "outputs": "QA report; pass/fail",
+    "guardrails": "Deterministic checks first; LLM checks advisory"
+  },
+  {
+    "id": "AG-12",
+    "name": "Translation Agent",
+    "tier": "Generator",
+    "purpose": "Produces local-language versions from approved translation memory; flags new segments for certified review.",
+    "inputs": "Approved text, TM/glossary",
+    "outputs": "Bilingual draft",
+    "guardrails": "New legal segments require human certified review"
+  },
+  {
+    "id": "AG-13",
+    "name": "Incident Clock Agent (P08 lens)",
+    "tier": "Ops",
+    "purpose": "Starts parallel clocks (CERT-In 6h, GDPR 72h, DPDP, US states, contractual SLAs) and drafts notices PRV-10/11.",
+    "inputs": "Incident ticket, data inventory, contracts",
+    "outputs": "Clock dashboard, draft notices",
+    "guardrails": "Privileged labels; no external send"
+  },
+  {
+    "id": "AG-14",
+    "name": "Sanctions & Screening Agent (P20 lens)",
+    "tier": "Ops",
+    "purpose": "Screens counterparties/owners (fuzzy, aggregation 50% rule), geo-risk, end-use.",
+    "inputs": "Party data, lists",
+    "outputs": "Match results, holds",
+    "guardrails": "Default deny on uncertainty; no auto-release of high-score matches"
+  },
+  {
+    "id": "AG-15",
+    "name": "Obligations & Renewals Agent",
+    "tier": "Ops",
+    "purpose": "Extracts obligations, dates and key terms from executed documents.",
+    "inputs": "Executed docs",
+    "outputs": "Obligation entries, reminders",
+    "guardrails": "Never alters executed documents"
+  },
+  {
+    "id": "AG-16",
+    "name": "Persona Copilots (P01–P34)",
+    "tier": "Assist",
+    "purpose": "Q&A and task assistants restricted to each persona’s approved corpus (dossier pack, policies, registers).",
+    "inputs": "Persona corpus",
+    "outputs": "Answers with citations, task drafts",
+    "guardrails": "Refuse statute section numbers without retrieved source; “Draft — prepared at the direction of counsel” labels"
+  }
+]

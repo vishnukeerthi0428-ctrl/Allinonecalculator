@@ -1,0 +1,2056 @@
+[
+  {
+    "id": "COM-01",
+    "name": "Mutual Non-Disclosure Agreement",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "P12",
+    "exec": "BIL",
+    "tier": "C",
+    "signers": "Both parties’ authorised signatories",
+    "fields": [
+      "Purpose of disclosure",
+      "Term of agreement / confidentiality survival (years)",
+      "Residuals clause (Y/N)",
+      "Permitted disclosees",
+      "Personal data to be exchanged (Y/N)"
+    ],
+    "clauses": [
+      "Parties & recitals",
+      "Definition of Confidential Information (incl. oral, visual, AI prompts/outputs)",
+      "Exclusions (public, prior knowledge, independent development, third-party receipt)",
+      "Obligations of receiving party & standard of care",
+      "Permitted disclosure (need-to-know, advisers, compelled by law with notice)",
+      "No licence / no obligation to proceed",
+      "No use for AI model training",
+      "Return or destruction + certification",
+      "Term & survival",
+      "Remedies – injunctive relief / specific performance (India: Specific Relief Act 1963 as amended 2018)",
+      "Data protection (if personal data: DPDP/GDPR mini-terms)",
+      "Export control & sanctions",
+      "Governing law & disputes",
+      "Stamp duty & execution",
+      "Counterparts & electronic signature"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-02",
+    "name": "One-way (Unilateral) NDA",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "P12",
+    "exec": "BIL",
+    "tier": "C",
+    "signers": "Recipient (and Discloser)",
+    "fields": [
+      "Disclosing party",
+      "Receiving party",
+      "Purpose",
+      "Confidentiality period"
+    ],
+    "clauses": [
+      "Same clause set as COM-01 with one-directional obligations",
+      "Whistleblower carve-out (US DTSA 18 U.S.C. 1833(b) immunity notice where US individuals sign)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-03",
+    "name": "Master Subscription Agreement (SaaS MSA)",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "P05, P08, P09, P10, P20, P24",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Customer and Vouli IQ authorised signatories",
+    "fields": [
+      "Customer segment (enterprise / mid-market / public sector / regulated FS / healthcare)",
+      "Subscription term & auto-renewal (Y/N, notice days)",
+      "Fees, currency, invoicing frequency, payment terms (days)",
+      "Late-payment interest",
+      "Price escalator %",
+      "General liability cap (x fees paid in prior 12 months)",
+      "Super-cap for data protection / security breach (amount or multiple)",
+      "Uncapped carve-outs selection",
+      "IP indemnity scope",
+      "SLA reference (COM-05)",
+      "Data residency region",
+      "AI features enabled (Y/N → attach COM-07)",
+      "Customer data used for training (default NO)",
+      "Insurance limits to state",
+      "Customer is financial entity (→ SEC-01/SEC-03) / covered entity (→ SEC-02)"
+    ],
+    "clauses": [
+      "Definitions",
+      "Provision of the Services; Users; Affiliates",
+      "Customer obligations & Acceptable Use (incl. AI AUP COM-15)",
+      "Fees, invoicing, taxes (GST/VAT/withholding gross-up logic)",
+      "Term, renewal and termination (for convenience/cause; insolvency)",
+      "Effect of termination; data export & deletion; exit assistance",
+      "Proprietary rights; feedback; customer data ownership; no training on customer data by default",
+      "Confidentiality",
+      "Data protection (incorporates DPA COM-06)",
+      "Security (incorporates Security Exhibit COM-08)",
+      "AI terms (incorporates COM-07 where AI enabled)",
+      "Warranties & disclaimers",
+      "Indemnities (IP infringement; customer content; procedure; mitigation options)",
+      "Limitation of liability (general cap; super-cap; exclusions; carve-outs)",
+      "Insurance",
+      "Compliance with laws; anti-bribery (FCPA, UK Bribery Act, India PCA); sanctions & export (US EAR/OFAC, EU, UK, India SCOMET)",
+      "Sub-contracting & sub-processors",
+      "Publicity",
+      "Force majeure",
+      "Assignment & change of control",
+      "Notices (e-mail + physical address)",
+      "Governing law & dispute resolution (country matrix)",
+      "Entire agreement; order of precedence; amendments; waiver; severability; counterparts; e-signature",
+      "Language clause (where local language prevails)",
+      "Stamp duty clause (India: party bearing duty; state of execution)"
+    ],
+    "notes": "Order of precedence: Order Form > DPA (for personal data) > AI Addendum (for AI) > MSA > Exhibits."
+  },
+  {
+    "id": "COM-04",
+    "name": "Order Form / Statement of Subscription",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "Finance",
+    "exec": "BIL",
+    "tier": "C",
+    "signers": "Customer and Vouli IQ",
+    "fields": [
+      "Order number",
+      "Products/SKUs, quantities, unit price, discounts",
+      "Subscription start/end",
+      "Billing contact & PO number",
+      "Customer GSTIN / VAT ID / Tax ID",
+      "Place of supply (India GST)",
+      "Special terms (free text; flagged for review if present)"
+    ],
+    "clauses": [
+      "Reference to governing MSA version",
+      "Commercial table",
+      "Payment terms & taxes",
+      "Special terms (deviation register)",
+      "Signature block"
+    ],
+    "notes": "Auto-escalates to tier B if total contract value exceeds {{THRESHOLD}} or special terms present."
+  },
+  {
+    "id": "COM-05",
+    "name": "Service Level Agreement (SLA) Schedule",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "P10",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "As part of MSA",
+    "fields": [
+      "Uptime commitment %",
+      "Measurement window",
+      "Exclusions (maintenance windows)",
+      "Support tiers & response times (P1–P4)",
+      "Service credit table",
+      "Credit cap %",
+      "Chronic failure termination right (Y/N)"
+    ],
+    "clauses": [
+      "Definitions (Availability, Downtime, Scheduled Maintenance)",
+      "Availability commitment",
+      "Exclusions",
+      "Service credits & claims procedure",
+      "Sole and exclusive remedy (subject to chronic failure right)",
+      "Support & severity matrix",
+      "Reporting"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-06",
+    "name": "Data Processing Agreement (Processor / Service-Provider Terms)",
+    "cat": "PRV",
+    "owner": "P13",
+    "co": "P05, P06, P07",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Controller (customer) and Processor (Vouli IQ)",
+    "fields": [
+      "Categories of data subjects / data principals",
+      "Categories of personal data; sensitive data (Y/N)",
+      "Processing purposes & duration",
+      "Hosting region(s)",
+      "Sub-processor list URL & notice period (days)",
+      "Transfer mechanism (auto from country pair)",
+      "Breach notice to customer (hours; default 48h, 24h for regulated FS)",
+      "Audit right model (reports first, on-site once/yr)"
+    ],
+    "clauses": [
+      "Roles (controller/processor; Data Fiduciary/Data Processor under DPDP; service provider/contractor under CCPA)",
+      "Instructions & purpose limitation",
+      "Confidentiality of personnel",
+      "Security measures (Annex II TOMs)",
+      "Sub-processors (general authorisation + objection right)",
+      "Data subject / Data Principal rights assistance",
+      "Personal data breach notification (customer clock aligned to CERT-In 6h / GDPR 72h / DPDP)",
+      "DPIA & prior consultation assistance",
+      "International transfers (SCCs Modules 2/3, UK Addendum/IDTA, Swiss addendum, DPDP s.16, PIPL standard contract, LGPD clauses, KVKK notification)",
+      "Deletion or return at end",
+      "Audits & information",
+      "CCPA service-provider certifications (no sale/share)",
+      "Government access requests",
+      "Liability (subject to MSA super-cap)",
+      "Annex I (parties, processing details), Annex II (TOMs), Annex III (sub-processors)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-07",
+    "name": "AI Terms / AI Addendum",
+    "cat": "AI",
+    "owner": "P13",
+    "co": "P09, P12, P22",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Customer and Vouli IQ",
+    "fields": [
+      "AI features in scope",
+      "Third-party GPAI models used",
+      "Customer data used for training/fine-tuning (default NO; opt-in only)",
+      "Output ownership allocation",
+      "Output IP indemnity (Y/N; conditions)",
+      "High-risk use declared by customer (HR, credit, essential services) → restricted",
+      "Human oversight commitments",
+      "Transparency/labelling obligations"
+    ],
+    "clauses": [
+      "Definitions (AI Feature, Input, Output, GPAI model)",
+      "Use restrictions & prohibited uses (EU AI Act Art. 5; AUP)",
+      "High-risk use notification & joint obligations (EU AI Act Annex III; Colorado AI Act; NYC LL 144; Illinois HB 3773)",
+      "No training on customer data without opt-in",
+      "Output ownership & no guarantee of uniqueness",
+      "Accuracy disclaimer & human review obligation",
+      "Transparency (AI interaction & synthetic content labelling – EU AI Act Art. 50; India IT Rules synthetic content [L][VERIFY]; China labelling measures)",
+      "Output IP indemnity conditions & exclusions",
+      "Model changes & notice",
+      "Incident reporting for AI",
+      "Record-keeping & logs",
+      "Suspension for misuse"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-08",
+    "name": "Information Security Exhibit",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "P08, P16",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "As part of MSA",
+    "fields": [
+      "Certifications held (ISO 27001, SOC 2 Type II, ISO 27701, ISO 42001)",
+      "Encryption standards",
+      "Penetration test frequency",
+      "Log retention (India: 180 days CERT-In)",
+      "BC/DR RPO/RTO"
+    ],
+    "clauses": [
+      "Security programme",
+      "Access control",
+      "Encryption",
+      "Vulnerability management & SBOM availability",
+      "Logging & monitoring",
+      "Incident management",
+      "Business continuity",
+      "Personnel security",
+      "Third-party assurance reports",
+      "Customer responsibilities"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-09",
+    "name": "Reseller / Channel Partner Agreement",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "P03, P20, P28",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Partner and Vouli IQ",
+    "fields": [
+      "Territory",
+      "Exclusivity (Y/N)",
+      "Discount / margin structure",
+      "Minimum commitments",
+      "Government end-customers (Y/N)",
+      "Intermediary risk score (from P03 DDQ)",
+      "End-user certificate required (→ CMP-05)"
+    ],
+    "clauses": [
+      "Appointment & territory (competition-law check on territorial/customer restrictions: EU VBER 2022/720; India Competition Act s.3(4))",
+      "Partner obligations; end-customer terms flow-down",
+      "Pricing (partner free to set resale prices – no RPM)",
+      "Anti-bribery representations, audit rights, termination for breach",
+      "Sanctions & export: screening, no diversion, end-use certification",
+      "Books and records",
+      "Data protection (controller/processor roles)",
+      "Trademarks licence",
+      "Term & termination; commercial agent indemnity analysis (EU Directive 86/653, where agent)",
+      "Liability; indemnities",
+      "Governing law & disputes"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-10",
+    "name": "Professional Services Agreement / Statement of Work",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "P12, P19",
+    "exec": "BIL",
+    "tier": "C",
+    "signers": "Customer and Vouli IQ",
+    "fields": [
+      "Scope & deliverables",
+      "Milestones & acceptance criteria",
+      "Fee model (T&M / fixed)",
+      "On-site personnel in customer country (Y/N → PE & visa flag to P28/P19)"
+    ],
+    "clauses": [
+      "Scope",
+      "Change control",
+      "Acceptance",
+      "Personnel (non-solicit, background checks, contractor misclassification safeguards)",
+      "IP in deliverables vs background IP",
+      "Fees & expenses",
+      "Warranties",
+      "Incorporation of MSA"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-11",
+    "name": "Vendor / Supplier Master Agreement (Vouli IQ as customer)",
+    "cat": "VEN",
+    "owner": "P13",
+    "co": "P23, P05, P08",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Vendor and Vouli IQ",
+    "fields": [
+      "Vendor tier (critical / high / medium / low from TPRM)",
+      "Access to personal data (Y/N)",
+      "Access to systems (Y/N)",
+      "Location of service delivery",
+      "Sub-contracting allowed"
+    ],
+    "clauses": [
+      "Services & SLAs",
+      "P23 Minimum Contract Clauses Schedule by tier (audit, security, breach notice 24h, sub-contracting consent, exit, business continuity)",
+      "Data protection (vendor as processor – inverse DPA)",
+      "Anti-bribery & modern slavery / forced labour warranties (UK MSA 2015 s.54; EU Forced Labour Regulation from 14 Dec 2027 [M]; Canada S-211)",
+      "Sanctions screening",
+      "IP & deliverables",
+      "Liability & insurance",
+      "Termination & exit plan"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-12",
+    "name": "Sub-processor Agreement (back-to-back)",
+    "cat": "PRV",
+    "owner": "P13",
+    "co": "P05, P23",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Sub-processor and Vouli IQ",
+    "fields": [
+      "Customer DPA obligations to flow down",
+      "Transfer route"
+    ],
+    "clauses": [
+      "Same obligations as COM-06 imposed downstream (GDPR Art. 28(4))",
+      "Transfer clauses (SCC Module 3)",
+      "Audit & breach notice tighter than upstream clock"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-13",
+    "name": "Referral / Introducer Agreement",
+    "cat": "COM",
+    "owner": "P13",
+    "co": "P03",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Referrer and Vouli IQ",
+    "fields": [
+      "Referral fee %",
+      "Public-official referrers (Y/N)"
+    ],
+    "clauses": [
+      "Referral process",
+      "Fee & payment (no cash; to account in referrer’s name/country)",
+      "ABAC & conflict representations",
+      "Audit"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-14",
+    "name": "Online Terms of Service (click-wrap, self-serve)",
+    "cat": "CNS",
+    "owner": "P22",
+    "co": "P13, P05",
+    "exec": "PUB",
+    "tier": "B",
+    "signers": "Accepted electronically by user",
+    "fields": [
+      "B2B only vs consumers allowed",
+      "Auto-renewal & cancellation mechanics",
+      "Free-trial conversion"
+    ],
+    "clauses": [
+      "Acceptance mechanics & record",
+      "Subscription & auto-renewal disclosures (US state ARL; FTC; UK DMCC subscription rules [M][VERIFY]; India Consumer Protection (E-Commerce) Rules 2020; dark-pattern guidelines 2023)",
+      "Cancellation (easy as sign-up)",
+      "Consumer statutory rights not excluded",
+      "Dispute resolution (consumer forum rules)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-15",
+    "name": "Customer AI Acceptable Use Policy",
+    "cat": "AI",
+    "owner": "P09",
+    "co": "P13, P29",
+    "exec": "PUB",
+    "tier": "B",
+    "signers": "Incorporated by reference into MSA",
+    "fields": [
+      "Prohibited uses list",
+      "Restricted (high-risk) uses requiring approval"
+    ],
+    "clauses": [
+      "Prohibited practices (EU AI Act Art. 5)",
+      "Restricted uses (employment, credit, biometric, minors)",
+      "Customer deployer obligations",
+      "Enforcement & suspension"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "COM-16",
+    "name": "Exit Plan / Termination Assistance Annex",
+    "cat": "SEC",
+    "owner": "P10",
+    "co": "P23",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Annex to MSA",
+    "fields": [
+      "Exit period (months)",
+      "Data formats",
+      "Assistance fees"
+    ],
+    "clauses": [
+      "Triggers",
+      "Transition period & continuity",
+      "Data export & formats (EU Data Act switching)",
+      "Deletion certification",
+      "Knowledge transfer",
+      "Costs"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "SEC-01",
+    "name": "DORA Financial Services Addendum (EU)",
+    "cat": "SEC",
+    "owner": "P10",
+    "co": "P34, P13",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Financial-entity customer and Vouli IQ",
+    "fields": [
+      "Critical or important function supported (Y/N)",
+      "Locations of processing",
+      "Sub-contracting chain",
+      "TLPT participation"
+    ],
+    "clauses": [
+      "DORA Art. 30(2) minimum terms (description of functions, locations, data protection, access/recovery, service levels, incident assistance, cooperation with authorities, termination rights, ICT security awareness)",
+      "Art. 30(3) additional terms for critical/important functions (SLA with targets, notice periods, BC plans, TLPT participation, unrestricted audit/access, exit strategies)",
+      "Sub-contracting RTS conditions [M]"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "SEC-02",
+    "name": "HIPAA Business Associate Agreement (US)",
+    "cat": "SEC",
+    "owner": "P34",
+    "co": "P13, P05",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Covered Entity and Business Associate",
+    "fields": [
+      "{{COVERED_ENTITY}}",
+      "{{BREACH_NOTICE_DAYS}} (≤60 days statutory; contractual shorter)"
+    ],
+    "clauses": [
+      "Permitted uses & disclosures",
+      "Safeguards (Security Rule)",
+      "Reporting of breaches of unsecured PHI",
+      "Subcontractor BAAs",
+      "Individual rights (access, amendment, accounting)",
+      "HHS access to books and records",
+      "Return/destruction",
+      "Term & termination",
+      "LOCAL COUNSEL REVIEW REQUIRED"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "SEC-03",
+    "name": "India Regulated Entity Outsourcing Addendum (RBI / SEBI / IRDAI)",
+    "cat": "SEC",
+    "owner": "P34",
+    "co": "P10, P07",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Regulated entity and Vouli IQ",
+    "fields": [
+      "Regulator (RBI / SEBI / IRDAI / PFRDA)",
+      "Material outsourcing (Y/N)",
+      "Payment-system data involved (Y/N → data stored only in India)"
+    ],
+    "clauses": [
+      "Regulator and RE audit/inspection rights (RBI Master Direction on Outsourcing of IT Services 2023 [M])",
+      "Data location & localisation (RBI payment data storage directive 2018 [H])",
+      "Confidentiality & security",
+      "Business continuity & exit/termination",
+      "Sub-contracting with RE consent",
+      "Incident reporting to RE within agreed hours (to enable regulator reporting)",
+      "SEBI Cloud Framework 2023 requirements where SEBI-regulated [M]"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "SEC-04",
+    "name": "Public Sector / Government Customer Addendum",
+    "cat": "SEC",
+    "owner": "P34",
+    "co": "P13, P10, P03",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Government buyer and Vouli IQ",
+    "fields": [
+      "Country & procuring entity",
+      "Empanelment (India MeitY CSP empanelment / GeM)",
+      "Data localisation required"
+    ],
+    "clauses": [
+      "Mandatory public procurement terms precedence",
+      "Localisation & sovereign hosting",
+      "Integrity pact / anti-corruption undertaking",
+      "Audit by government auditors"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-01",
+    "name": "Privacy Notice (Website / Customer)",
+    "cat": "PRV",
+    "owner": "P05",
+    "co": "P06, P22",
+    "exec": "PUB",
+    "tier": "B",
+    "signers": "Published (no signature); version-stamped",
+    "fields": [
+      "Processing activities from RoPA",
+      "Countries of users",
+      "Cookies/trackers used",
+      "Grievance officer / DPO / representative contacts"
+    ],
+    "clauses": [
+      "Identity of controller/Data Fiduciary & contacts (DPDP: notice in English or any Eighth Schedule language on request [M])",
+      "Personal data collected & sources",
+      "Purposes & legal bases (GDPR Art. 6) / consent or legitimate uses (DPDP s.7)",
+      "Recipients & sub-processors",
+      "International transfers",
+      "Retention",
+      "Rights & how to exercise (incl. DPDP nomination; CCPA opt-out of sale/share; LGPD; PIPL)",
+      "Grievance redressal & right to complain to DPB/DPA",
+      "Automated decision-making / profiling",
+      "Children’s data",
+      "Updates"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-02",
+    "name": "Employee & Candidate Privacy Notice",
+    "cat": "PRV",
+    "owner": "P05",
+    "co": "P19",
+    "exec": "ACK",
+    "tier": "B",
+    "signers": "Employee acknowledgement",
+    "fields": [
+      "Employee monitoring tools",
+      "Background checks",
+      "HR AI tools used"
+    ],
+    "clauses": [
+      "As PRV-01 tailored to HR; monitoring disclosures (works council co-determination DE/NL/FR)",
+      "AI in recruitment notices (NYC LL 144; Illinois; EU AI Act)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-03",
+    "name": "Consent Notice & Consent Form (DPDP-compliant)",
+    "cat": "PRV",
+    "owner": "P05",
+    "co": "P06",
+    "exec": "FRM",
+    "tier": "B",
+    "signers": "Data Principal consent (electronic record)",
+    "fields": [
+      "Itemised purposes",
+      "Consent manager used (Y/N)",
+      "Language of notice"
+    ],
+    "clauses": [
+      "Itemised description of personal data & purpose (DPDP s.5, Rules [M])",
+      "Withdrawal as easy as giving",
+      "Rights & grievance",
+      "Verifiable parental consent for children (<18 under DPDP)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-04",
+    "name": "Intra-Group Data Transfer Agreement (IGDTA)",
+    "cat": "PRV",
+    "owner": "P07",
+    "co": "P05, P02",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "All group entities (multi-party, accession model)",
+    "fields": [
+      "Group entities & roles",
+      "Transfer flows (from Transfer Map)",
+      "Module selection"
+    ],
+    "clauses": [
+      "EU SCCs (Modules 1–4) incorporated",
+      "UK Addendum/IDTA",
+      "Swiss addendum",
+      "Brazil ANPD clauses [M][VERIFY]",
+      "China PIPL standard contract appendix (if applicable)",
+      "Accession mechanism",
+      "TIA reference"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-05",
+    "name": "Controller-to-Controller Data Sharing Agreement",
+    "cat": "PRV",
+    "owner": "P05",
+    "co": "P07, P13",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Both controllers",
+    "fields": [
+      "Shared datasets",
+      "Joint controllership (Y/N → GDPR Art. 26 arrangement)"
+    ],
+    "clauses": [
+      "Purpose & lawful basis",
+      "Transparency allocation",
+      "Rights handling",
+      "Security",
+      "Transfers",
+      "Breach cooperation"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-06",
+    "name": "EU / UK Article 27 Representative Agreement",
+    "cat": "PRV",
+    "owner": "P06",
+    "co": "P05",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Representative and Vouli IQ",
+    "fields": [
+      "Representative entity",
+      "Member state"
+    ],
+    "clauses": [
+      "Mandate (GDPR Art. 27)",
+      "Access to RoPA",
+      "Cooperation with SAs",
+      "Fees"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-07",
+    "name": "DPO Appointment Letter & Charter",
+    "cat": "PRV",
+    "owner": "P06",
+    "co": "P01",
+    "exec": "UNI",
+    "tier": "B",
+    "signers": "Board/CEO and DPO",
+    "fields": [
+      "DPO name & reporting line",
+      "Resources",
+      "Conflict check (DPO ≠ CISO)"
+    ],
+    "clauses": [
+      "Appointment & tasks (GDPR Arts. 37–39; DPDP SDF DPO based in India [M])",
+      "Independence & no dismissal for tasks",
+      "Resources",
+      "Confidentiality",
+      "Registration with authorities"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-08",
+    "name": "Transfer Impact Assessment Sign-off",
+    "cat": "PRV",
+    "owner": "P07",
+    "co": "P05",
+    "exec": "FRM",
+    "tier": "B",
+    "signers": "P07 and business owner",
+    "fields": [
+      "Importer country",
+      "Data categories",
+      "Supplementary measures"
+    ],
+    "clauses": [
+      "Transfer description",
+      "Destination law assessment",
+      "Supplementary measures",
+      "Conclusion & review date"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-09",
+    "name": "Data Subject / Data Principal Request Response Letter",
+    "cat": "PRV",
+    "owner": "P05",
+    "co": "P06",
+    "exec": "UNI",
+    "tier": "C",
+    "signers": "Privacy team",
+    "fields": [
+      "Request type",
+      "Received date",
+      "Identity verified (Y/N)",
+      "Statutory deadline (auto)"
+    ],
+    "clauses": [
+      "Acknowledgement",
+      "Response / data supplied",
+      "Exemptions applied",
+      "Right to complain"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-10",
+    "name": "Personal Data Breach Notification – Regulator",
+    "cat": "INC",
+    "owner": "P08",
+    "co": "P06, P01",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "DPO / authorised officer",
+    "fields": [
+      "Incident ID",
+      "Time of awareness",
+      "Jurisdictions affected (auto clocks)",
+      "Data categories & volume",
+      "Likely consequences",
+      "Measures taken"
+    ],
+    "clauses": [
+      "Regulator-specific form mapping (CERT-In 6h form; DPB intimation & 72h report [M][VERIFY]; GDPR Art. 33 content; ICO; PDPC 3 days; OAIC; ANPD 3 business days; KVKK 72h; PIPC 72h)",
+      "Phased reporting statement",
+      "Privilege review gate"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "PRV-11",
+    "name": "Personal Data Breach Notification – Individuals / Customers",
+    "cat": "INC",
+    "owner": "P08",
+    "co": "P06, P30",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "Authorised officer",
+    "fields": [
+      "Audience",
+      "Plain-language description",
+      "Recommended actions",
+      "Contact point"
+    ],
+    "clauses": [
+      "What happened",
+      "What information",
+      "What we are doing",
+      "What you can do",
+      "Contacts",
+      "US state-specific content (e.g. credit monitoring offers)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-01",
+    "name": "Offer Letter",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P28",
+    "exec": "BIL",
+    "tier": "C",
+    "signers": "Employer signatory and candidate",
+    "fields": [
+      "Candidate name & address",
+      "Designation, grade, work location",
+      "Start date",
+      "CTC / salary breakdown (country template)",
+      "Variable pay / bonus",
+      "Equity/ESOP grant reference",
+      "Probation period",
+      "Pre-employment checks",
+      "Offer validity"
+    ],
+    "clauses": [
+      "Position & location",
+      "Compensation & benefits (India: CTC incl. PF, gratuity, NPS; Code on Wages 50% wages definition [M][VERIFY])",
+      "Conditions precedent (background check, right-to-work, references)",
+      "Probation",
+      "Reference to Employment Agreement",
+      "Acceptance block"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-02",
+    "name": "Employment Agreement (Indefinite)",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P12, P05, P28",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Employer and employee",
+    "fields": [
+      "All EMP-01 fields",
+      "Working hours & overtime eligibility",
+      "Notice period (employer/employee)",
+      "Leave entitlements",
+      "Non-solicit duration",
+      "Garden leave (Y/N)",
+      "Works council / collective agreement applicable",
+      "Remote work arrangement"
+    ],
+    "clauses": [
+      "Appointment, duties, place of work",
+      "Term & probation",
+      "Remuneration & statutory benefits (country pack)",
+      "Working time, overtime, leave",
+      "Confidentiality",
+      "IP assignment (→ EMP-07) with statutory carve-outs (California Labor Code s.2870; Germany ArbnErfG)",
+      "Restrictive covenants (India: in-term non-compete only; post-employment non-compete void s.27 ICA – generator suppresses; non-solicit included with risk note)",
+      "Data protection (→ PRV-02)",
+      "Policies incorporated (Code CMP-01, POSH EMP-11, IT use)",
+      "Termination & notice; summary dismissal; garden leave",
+      "Return of property",
+      "Mandatory local particulars (EU Directive 2019/1152; Nachweisgesetz; UK ERA s.1 statement; China written contract within 1 month)",
+      "Governing law (lex loci laboris – mandatory employee protections cannot be contracted out)",
+      "Language (FR mandatory French; QC French; AE/SA Arabic)",
+      "Signatures (DE termination wet-ink note)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-03",
+    "name": "Fixed-Term Employment Contract",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P28",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Employer and employee",
+    "fields": [
+      "End date / project",
+      "Renewal limits"
+    ],
+    "clauses": [
+      "As EMP-02 plus objective justification & maximum renewals (EU Fixed-term Directive 1999/70; DE TzBfG; FR CDD rules)",
+      "India: fixed-term employee gratuity after 1 year (SS Code) [M]"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-04",
+    "name": "Independent Contractor / Consultant Agreement",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P12, P28, P03",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Contractor and Vouli IQ",
+    "fields": [
+      "Contractor type (individual / entity)",
+      "Classification questionnaire score (ABC test / IR35 / India control test)",
+      "Fees & invoicing; GST registration",
+      "TDS rate (s.194J/194C or equivalent)",
+      "Deliverables"
+    ],
+    "clauses": [
+      "Services & independence (no control indicators)",
+      "Fees, invoicing & tax (contractor responsible; withholding)",
+      "IP assignment & moral rights waiver (India Copyright Act s.19/s.57 limits [M])",
+      "Confidentiality",
+      "Data protection",
+      "ABAC & sanctions",
+      "Insurance",
+      "Term & termination",
+      "Misclassification safeguard review flag (UK IR35 SDS; US state ABC tests)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-05",
+    "name": "Internship Agreement",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P12",
+    "exec": "BIL",
+    "tier": "C",
+    "signers": "Intern (and institution if tripartite)",
+    "fields": [
+      "Stipend",
+      "Duration",
+      "Academic institution"
+    ],
+    "clauses": [
+      "Learning objectives",
+      "Stipend (minimum-wage law check; FR gratification de stage)",
+      "IP & confidentiality",
+      "Conduct"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-06",
+    "name": "Employer-of-Record (EOR) Services Agreement",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P28, P13",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "EOR provider and Vouli IQ",
+    "fields": [
+      "Countries covered",
+      "Fee per worker"
+    ],
+    "clauses": [
+      "Employer obligations of EOR",
+      "Co-employment & PE risk allocation (to P28)",
+      "IP flow-through",
+      "Data protection",
+      "Indemnities for statutory non-compliance"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-07",
+    "name": "Proprietary Information & Invention Assignment Agreement (PIIA)",
+    "cat": "IP",
+    "owner": "P12",
+    "co": "P19",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Employee/contractor and Vouli IQ",
+    "fields": [
+      "Prior inventions schedule",
+      "Jurisdiction-specific excluded inventions notice"
+    ],
+    "clauses": [
+      "Assignment of inventions & works (present assignment language)",
+      "Prior inventions",
+      "Moral rights waiver/consent",
+      "Further assurances & POA for filings",
+      "Confidentiality & trade secrets (DTSA notice in US)",
+      "Statutory notices (CA, IL, WA, others)",
+      "Employee inventor remuneration (Germany)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-08",
+    "name": "Separation & Release (Settlement) Agreement",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P01, P28",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Employer and employee",
+    "fields": [
+      "Separation date",
+      "Severance amount & tax treatment",
+      "Age 40+ (US ADEA/OWBPA: 21/45-day review, 7-day revocation)",
+      "Pending claims (Y/N)",
+      "Reference letter agreed"
+    ],
+    "clauses": [
+      "Termination & final pay (statutory dues: India gratuity, leave encashment, full & final within statutory timelines [M][VERIFY])",
+      "Severance consideration",
+      "Release of claims (non-waivable rights carved out; UK settlement agreement needs independent legal adviser certificate s.203 ERA)",
+      "Confidentiality (whistleblower and harassment carve-outs: US Speak Out Act; UK NDAs)",
+      "Non-disparagement (mutual)",
+      "Return of property",
+      "Cooperation",
+      "Re-affirmation of PIIA"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-09",
+    "name": "Relieving & Experience Letter",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "",
+    "exec": "UNI",
+    "tier": "C",
+    "signers": "HR authorised signatory",
+    "fields": [
+      "Employee",
+      "Tenure",
+      "Last designation"
+    ],
+    "clauses": [
+      "Confirmation of service period & relieving",
+      "No dues statement (where applicable)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-10",
+    "name": "Termination / Show-Cause / Warning Letter",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P01, P31",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "HR authorised signatory",
+    "fields": [
+      "Ground (performance / misconduct / redundancy)",
+      "Investigation reference",
+      "Notice / pay in lieu"
+    ],
+    "clauses": [
+      "Facts & allegations (natural justice: opportunity to be heard – India standing orders)",
+      "Decision & effective date",
+      "Statutory consultations (works council, collective redundancy thresholds: EU Directive 98/59; India IR Code retrenchment notice/permission thresholds [M])",
+      "Final dues",
+      "Appeal right",
+      "Wet-ink requirement flag (DE)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-11",
+    "name": "Prevention of Sexual Harassment (POSH) Policy & Acknowledgement",
+    "cat": "POL",
+    "owner": "P19",
+    "co": "P31",
+    "exec": "ACK",
+    "tier": "B",
+    "signers": "Employee acknowledgement",
+    "fields": [
+      "Internal Committee members (presiding officer woman; external member)",
+      "Local Committee details"
+    ],
+    "clauses": [
+      "Definitions per POSH Act 2013",
+      "Internal Committee constitution",
+      "Complaint & inquiry procedure (90 days)",
+      "Interim relief",
+      "Confidentiality (s.16)",
+      "Annual report to District Officer",
+      "Acknowledgement"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-12",
+    "name": "Employee Handbook Acknowledgement",
+    "cat": "POL",
+    "owner": "P19",
+    "co": "P03",
+    "exec": "ACK",
+    "tier": "C",
+    "signers": "Employee",
+    "fields": [
+      "Handbook version"
+    ],
+    "clauses": [
+      "Receipt",
+      "Not a contract statement (US)",
+      "Consent to policies"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "EMP-13",
+    "name": "Works Council / Employee Representative Agreement (DE/FR/NL)",
+    "cat": "EMP",
+    "owner": "P19",
+    "co": "P05, P09",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Works council and employer",
+    "fields": [
+      "Tool/system in scope (monitoring, AI)",
+      "Data categories"
+    ],
+    "clauses": [
+      "Scope & purpose limitation",
+      "No performance monitoring beyond agreed purposes (BetrVG s.87(1) no.6)",
+      "Access & deletion",
+      "Evaluation & review"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-01",
+    "name": "Board Resolution (Authorising Signatory / Transaction)",
+    "cat": "GOV",
+    "owner": "P02",
+    "co": "P01",
+    "exec": "BRD",
+    "tier": "B",
+    "signers": "Certified true copy by Director / Company Secretary",
+    "fields": [
+      "Meeting type (physical/VC/circular)",
+      "Date & quorum",
+      "Resolution text type (authorise signatory / approve contract / open bank account / appoint auditor)",
+      "Authorised persons & limits"
+    ],
+    "clauses": [
+      "Recitals",
+      "Resolved clauses",
+      "Further resolved (authority to sign, file forms, affix seal)",
+      "Certification block (CTC)",
+      "India: Companies Act s.179/180 powers; MGT-14 filing within 30 days for specified resolutions (s.117) [H]; SS-1 secretarial standard compliance"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-02",
+    "name": "Circular / Written Resolution",
+    "cat": "GOV",
+    "owner": "P02",
+    "co": "",
+    "exec": "BRD",
+    "tier": "B",
+    "signers": "Directors (all/ majority per law)",
+    "fields": [
+      "Circulation date",
+      "Directors list"
+    ],
+    "clauses": [
+      "Draft resolution & explanatory note",
+      "Assent/dissent block",
+      "India: s.175 – approval by majority of directors entitled to vote; one-third may demand meeting [H]",
+      "UK: Companies Act 2006 s.288 (members) / articles (directors)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-03",
+    "name": "Board / Committee Minutes",
+    "cat": "GOV",
+    "owner": "P02",
+    "co": "P01",
+    "exec": "BRD",
+    "tier": "B",
+    "signers": "Chairperson",
+    "fields": [
+      "Attendees",
+      "Agenda",
+      "Declarations of interest"
+    ],
+    "clauses": [
+      "Attendance & quorum",
+      "Conflicts declared",
+      "Items, discussion summary, decisions",
+      "Action items",
+      "India: s.118, SS-1 – signed within 30 days [H]; UK s.248 retention 10 years"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-04",
+    "name": "Power of Attorney (Corporate)",
+    "cat": "GOV",
+    "owner": "P02",
+    "co": "P01",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "Company under seal/authorised signatories; notarised & apostilled/legalised as required",
+    "fields": [
+      "Attorney",
+      "Powers (specific/general)",
+      "Validity",
+      "Country of use (→ legalisation route)"
+    ],
+    "clauses": [
+      "Grant of powers",
+      "Limitations & ratification",
+      "Revocation",
+      "India: e-sign NOT valid for POA (IT Act First Schedule) – wet ink + stamp duty + notarisation [H]",
+      "Apostille (Hague 1961) or consular legalisation (UAE, China pre-Nov 2023 accession now apostille [M])"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-05",
+    "name": "Secretary’s / Incumbency Certificate",
+    "cat": "GOV",
+    "owner": "P02",
+    "co": "",
+    "exec": "FRM",
+    "tier": "C",
+    "signers": "Company Secretary",
+    "fields": [
+      "Officers & specimen signatures"
+    ],
+    "clauses": [
+      "Certification of officers, resolutions, constitutional documents"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-06",
+    "name": "Delegation of Authority Matrix",
+    "cat": "GOV",
+    "owner": "P02",
+    "co": "P01",
+    "exec": "BRD",
+    "tier": "B",
+    "signers": "Board-approved",
+    "fields": [
+      "Thresholds by decision type"
+    ],
+    "clauses": [
+      "Decision types",
+      "Thresholds",
+      "Sub-delegation rules",
+      "Legal sign-off triggers"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-07",
+    "name": "Committee Charter (Audit / Nomination / Compensation / Disclosure)",
+    "cat": "GOV",
+    "owner": "P02",
+    "co": "P21, P25",
+    "exec": "BRD",
+    "tier": "B",
+    "signers": "Board-adopted",
+    "fields": [
+      "Committee type",
+      "Listing venue (US/India)"
+    ],
+    "clauses": [
+      "Purpose",
+      "Composition & independence (India: s.177/178; SEBI LODR Reg 18/19 [H]; US exchange rules)",
+      "Authority & responsibilities",
+      "Meetings",
+      "Evaluation"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-08",
+    "name": "Director D&O Questionnaire / Declaration",
+    "cat": "GOV",
+    "owner": "P02",
+    "co": "P21",
+    "exec": "FRM",
+    "tier": "B",
+    "signers": "Director",
+    "fields": [
+      "Director details",
+      "Interests & relationships"
+    ],
+    "clauses": [
+      "Independence",
+      "Related parties",
+      "Legal proceedings",
+      "India: DIR-8 disqualification declaration; MBP-1 interest disclosure [H]"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "GOV-09",
+    "name": "Legal Department Charter",
+    "cat": "GOV",
+    "owner": "P01",
+    "co": "P02",
+    "exec": "BRD",
+    "tier": "B",
+    "signers": "Board-adopted",
+    "fields": [
+      "{{SETTLEMENT_AUTHORITY}}"
+    ],
+    "clauses": [
+      "Mandate",
+      "Independence & Board access",
+      "Decision rights",
+      "Privilege protocol",
+      "Outside counsel management"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-01",
+    "name": "Code of Conduct & Annual Certification",
+    "cat": "POL",
+    "owner": "P03",
+    "co": "P31",
+    "exec": "ACK",
+    "tier": "B",
+    "signers": "Every employee (annual certification)",
+    "fields": [
+      "Version",
+      "Languages"
+    ],
+    "clauses": [
+      "Values & leadership",
+      "Speak-up & non-retaliation",
+      "Anti-bribery",
+      "Conflicts",
+      "Fair competition",
+      "Data & AI responsibility",
+      "Insider trading",
+      "Certification statement"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-02",
+    "name": "Anti-Bribery & Anti-Corruption Policy",
+    "cat": "POL",
+    "owner": "P03",
+    "co": "P20",
+    "exec": "ACK",
+    "tier": "B",
+    "signers": "Employees & intermediaries",
+    "fields": [
+      "G&H thresholds by country",
+      "Public official definitions"
+    ],
+    "clauses": [
+      "Prohibition (FCPA, UK Bribery Act, India PCA s.9, Brazil Clean Company Act)",
+      "Facilitation payments prohibited",
+      "Gifts & hospitality thresholds and approvals",
+      "Third parties & due diligence",
+      "Books & records",
+      "Reporting"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-03",
+    "name": "Third-Party ABAC Compliance Certificate",
+    "cat": "CMP",
+    "owner": "P03",
+    "co": "P23",
+    "exec": "FRM",
+    "tier": "B",
+    "signers": "Third party authorised officer",
+    "fields": [
+      "Third party",
+      "Ownership incl. government officials"
+    ],
+    "clauses": [
+      "Representations",
+      "Beneficial ownership",
+      "Audit consent",
+      "Annual re-certification"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-04",
+    "name": "Conflict of Interest Declaration",
+    "cat": "CMP",
+    "owner": "P03",
+    "co": "",
+    "exec": "FRM",
+    "tier": "C",
+    "signers": "Employee/director",
+    "fields": [
+      "Interests"
+    ],
+    "clauses": [
+      "Declaration",
+      "Mitigation agreed"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-05",
+    "name": "End-User / End-Use Certificate (Reseller)",
+    "cat": "TRD",
+    "owner": "P20",
+    "co": "P23",
+    "exec": "FRM",
+    "tier": "B",
+    "signers": "Reseller and end user",
+    "fields": [
+      "End user",
+      "Country of end use",
+      "End use description",
+      "Product ECCN / encryption classification",
+      "Screening result reference"
+    ],
+    "clauses": [
+      "End-use & end-user statement",
+      "No re-export to embargoed destinations ({{SANCTIONED_REGIONS_LIST}})",
+      "No military/WMD end use",
+      "India SCOMET where applicable",
+      "Screening via {{SCREENING_TOOL}}",
+      "Audit & termination rights"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-06",
+    "name": "Sanctions & Export Compliance Policy",
+    "cat": "POL",
+    "owner": "P20",
+    "co": "P03",
+    "exec": "ACK",
+    "tier": "B",
+    "signers": "Staff acknowledgement",
+    "fields": [
+      "Screening tool",
+      "Geo-blocked regions"
+    ],
+    "clauses": [
+      "Scope (OFAC/EAR, EU, UK OFSI, UN, India)",
+      "Screening & geo-blocking",
+      "Classification",
+      "Red flags & escalation",
+      "Anti-boycott"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-07",
+    "name": "Insider Trading Policy & Pre-clearance Form",
+    "cat": "POL",
+    "owner": "P21",
+    "co": "P02",
+    "exec": "ACK",
+    "tier": "B",
+    "signers": "Designated persons",
+    "fields": [
+      "Trading window",
+      "Designated persons list"
+    ],
+    "clauses": [
+      "US Rule 10b-5/10b5-1; India SEBI PIT Regulations 2015 (structured digital database, trading window, code of fair disclosure) [H]",
+      "Pre-clearance",
+      "Blackouts",
+      "Reporting"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-08",
+    "name": "Speak-Up / Whistleblower Policy",
+    "cat": "POL",
+    "owner": "P31",
+    "co": "P03",
+    "exec": "PUB",
+    "tier": "B",
+    "signers": "Published; Audit Committee approved",
+    "fields": [
+      "Channels",
+      "Countries"
+    ],
+    "clauses": [
+      "Scope & who may report",
+      "Channels (incl. anonymous where lawful)",
+      "Protection & non-retaliation (EU Directive 2019/1937 – 7-day acknowledgement, 3-month feedback; India Companies Act s.177(9) vigil mechanism) [H]",
+      "Investigation & confidentiality",
+      "External reporting rights"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-09",
+    "name": "Competitor Contact Pre-clearance Form",
+    "cat": "CMP",
+    "owner": "P14",
+    "co": "",
+    "exec": "FRM",
+    "tier": "C",
+    "signers": "Employee & P14",
+    "fields": [
+      "Event/meeting",
+      "Competitors present",
+      "Agenda"
+    ],
+    "clauses": [
+      "Agenda review",
+      "Prohibited topics",
+      "Attendance record & minutes"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "CMP-10",
+    "name": "Competition Compliance Policy",
+    "cat": "POL",
+    "owner": "P14",
+    "co": "P01",
+    "exec": "ACK",
+    "tier": "C",
+    "signers": "Staff acknowledgement",
+    "fields": [],
+    "clauses": [
+      "Cartels",
+      "Abuse of dominance",
+      "Information exchange",
+      "Dawn raids",
+      "India Competition Act 2002 (as amended 2023) [M][VERIFY]"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "LIT-01",
+    "name": "Legal Hold Notice & Custodian Acknowledgement",
+    "cat": "LIT",
+    "owner": "P15",
+    "co": "P26, P01",
+    "exec": "ACK",
+    "tier": "B",
+    "signers": "Custodian acknowledgement",
+    "fields": [
+      "Matter ID & name",
+      "Custodians",
+      "Date range",
+      "Data sources incl. chat/AI tools",
+      "Reminder cadence"
+    ],
+    "clauses": [
+      "Why you received this",
+      "What to preserve (incl. ephemeral messaging & AI prompts/outputs)",
+      "Suspension of deletion",
+      "Do not discuss",
+      "Acknowledgement within 5 business days",
+      "Release notice (on matter close)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "LIT-02",
+    "name": "Legal Notice / Demand Letter",
+    "cat": "LIT",
+    "owner": "P01",
+    "co": "P13",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "Advocate / authorised officer",
+    "fields": [
+      "Recipient",
+      "Facts & chronology",
+      "Claim amount",
+      "Cure period (days)",
+      "Contract clause references"
+    ],
+    "clauses": [
+      "Facts",
+      "Breach & legal basis",
+      "Demand & cure period",
+      "Reservation of rights",
+      "India: pre-institution mediation notice (Commercial Courts Act s.12A); s.80 CPC notice for government (2 months); arbitration invocation notice (s.21 A&C Act) [H]"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "LIT-03",
+    "name": "Reply to Legal Notice",
+    "cat": "LIT",
+    "owner": "P01",
+    "co": "",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "Advocate / authorised officer",
+    "fields": [
+      "Notice received date",
+      "Points of denial"
+    ],
+    "clauses": [
+      "Preliminary objections",
+      "Para-wise reply",
+      "Without prejudice reservations"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "LIT-04",
+    "name": "Settlement Agreement (Commercial Dispute)",
+    "cat": "LIT",
+    "owner": "P01",
+    "co": "P24, P28",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Parties",
+    "fields": [
+      "Dispute reference",
+      "Settlement sum & schedule",
+      "Insurer consent obtained (Y/N)"
+    ],
+    "clauses": [
+      "Background",
+      "Settlement payment (tax withholding)",
+      "Full & final release",
+      "No admission",
+      "Withdrawal of proceedings (India: s.89 CPC / Order XXIII; arbitral consent award s.30)",
+      "Confidentiality",
+      "Default consequences",
+      "Stamp duty (India – settlement deeds dutiable)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "LIT-05",
+    "name": "Notice of Circumstances / Claim to Insurer",
+    "cat": "LIT",
+    "owner": "P24",
+    "co": "P01, P08",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "Authorised officer / broker",
+    "fields": [
+      "Policy number",
+      "Circumstance description",
+      "Date of awareness"
+    ],
+    "clauses": [
+      "Policy & insured",
+      "Facts",
+      "Potential claims",
+      "Reservation; no admission",
+      "Consent requests (defence costs, panel counsel)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "LIT-06",
+    "name": "Outside Counsel / Forensic Engagement Letter (privileged)",
+    "cat": "LIT",
+    "owner": "P01",
+    "co": "P08, P18",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Counsel/firm and Vouli IQ",
+    "fields": [
+      "Matter",
+      "Rates & budget",
+      "Forensic firm engaged via counsel (Y/N)"
+    ],
+    "clauses": [
+      "Scope (directed by counsel for legal advice)",
+      "Privilege protocol",
+      "Billing guidelines",
+      "Data security",
+      "Conflicts"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "LIT-07",
+    "name": "Cease and Desist (IP)",
+    "cat": "IP",
+    "owner": "P12",
+    "co": "P01",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "Advocate / authorised officer",
+    "fields": [
+      "IP right & registration no.",
+      "Infringing activity"
+    ],
+    "clauses": [
+      "Rights",
+      "Infringement",
+      "Demands",
+      "Deadline",
+      "Groundless-threats safeguard (UK IP (Unjustified Threats) Act 2017; India Patents Act s.106 / TM Act s.142)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "LIT-08",
+    "name": "Common Interest / Joint Defence Agreement",
+    "cat": "LIT",
+    "owner": "P01",
+    "co": "P15",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Parties and counsel",
+    "fields": [
+      "Matter",
+      "Parties"
+    ],
+    "clauses": [
+      "Common legal interest",
+      "Shared materials remain privileged",
+      "Withdrawal"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "IP-01",
+    "name": "IP Assignment Deed",
+    "cat": "IP",
+    "owner": "P12",
+    "co": "",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "Assignor (and assignee)",
+    "fields": [
+      "IP described",
+      "Consideration"
+    ],
+    "clauses": [
+      "Assignment",
+      "Moral rights",
+      "Further assurance",
+      "India Copyright Act s.18/19 written & signed; TM/patent recordal forms",
+      "Stamp duty (India)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "IP-02",
+    "name": "Trademark / Brand Licence",
+    "cat": "IP",
+    "owner": "P12",
+    "co": "P13",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Licensor and licensee",
+    "fields": [
+      "Marks & registrations",
+      "Territory",
+      "Royalty"
+    ],
+    "clauses": [
+      "Grant",
+      "Quality control",
+      "Royalty & withholding (DTAA)",
+      "Registered-user recordal (India TM Act s.49 optional)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "IP-03",
+    "name": "Software Licence / EULA (on-prem agent or SDK)",
+    "cat": "IP",
+    "owner": "P11",
+    "co": "P12, P13",
+    "exec": "BIL",
+    "tier": "B",
+    "signers": "Licensee acceptance",
+    "fields": [
+      "Downloadable component",
+      "OSS components"
+    ],
+    "clauses": [
+      "Licence grant & restrictions",
+      "OSS notices",
+      "Security updates & CRA vulnerability handling (from 11 Sept 2026) [H]",
+      "Export control"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "IP-04",
+    "name": "Contributor Licence Agreement (OSS)",
+    "cat": "IP",
+    "owner": "P11",
+    "co": "P12",
+    "exec": "BIL",
+    "tier": "C",
+    "signers": "Contributor",
+    "fields": [
+      "Project"
+    ],
+    "clauses": [
+      "Copyright licence",
+      "Patent licence",
+      "Originality representation"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TAX-01",
+    "name": "Intercompany Services Agreement",
+    "cat": "TAX",
+    "owner": "P28",
+    "co": "P02, P13",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Group entities",
+    "fields": [
+      "Service provider & recipient",
+      "Service description",
+      "TP method (cost-plus markup %)",
+      "Benchmarking study reference"
+    ],
+    "clauses": [
+      "Services",
+      "Remuneration at arm’s length (India s.92 ff. & Form 3CEB; OECD TP Guidelines)",
+      "Invoicing & GST (export of services / import RCM)",
+      "Withholding & DTAA",
+      "IP ownership & DEMPE",
+      "PE safeguards",
+      "Term & termination"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TAX-02",
+    "name": "Intercompany IP / Software Licence",
+    "cat": "TAX",
+    "owner": "P28",
+    "co": "P12",
+    "exec": "BIL",
+    "tier": "A",
+    "signers": "Group entities",
+    "fields": [
+      "Royalty rate"
+    ],
+    "clauses": [
+      "Grant",
+      "Royalty",
+      "Withholding",
+      "DEMPE functions"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "TAX-03",
+    "name": "Tax Residency & No-PE Declaration (DTAA pack)",
+    "cat": "TAX",
+    "owner": "P28",
+    "co": "",
+    "exec": "FRM",
+    "tier": "B",
+    "signers": "Authorised officer of payee",
+    "fields": [
+      "TRC number & validity",
+      "Form 10F particulars",
+      "Beneficial ownership"
+    ],
+    "clauses": [
+      "Residency",
+      "No PE in India",
+      "Beneficial ownership",
+      "MLI principal purpose test representation"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "RSK-01",
+    "name": "Risk Acceptance Form",
+    "cat": "RSK",
+    "owner": "P04",
+    "co": "P25",
+    "exec": "FRM",
+    "tier": "B",
+    "signers": "Risk owner & approver per appetite",
+    "fields": [
+      "Risk ID",
+      "Residual rating",
+      "Expiry date",
+      "Compensating controls"
+    ],
+    "clauses": [
+      "Risk description",
+      "Rationale",
+      "Conditions & expiry",
+      "Approvals"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "RSK-02",
+    "name": "Risk Appetite Statement",
+    "cat": "RSK",
+    "owner": "P04",
+    "co": "Board",
+    "exec": "BRD",
+    "tier": "B",
+    "signers": "Board-approved",
+    "fields": [
+      "Risk categories & tolerances"
+    ],
+    "clauses": [
+      "Statements by category",
+      "Metrics & limits",
+      "Escalation"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "RSK-03",
+    "name": "Internal Audit Charter",
+    "cat": "RSK",
+    "owner": "P25",
+    "co": "Audit Committee",
+    "exec": "BRD",
+    "tier": "B",
+    "signers": "Audit Committee-approved",
+    "fields": [],
+    "clauses": [
+      "Mission",
+      "Independence (IIA Global Internal Audit Standards 2024)",
+      "Scope & authority",
+      "Reporting",
+      "India Companies Act s.138 [H]"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "RSK-04",
+    "name": "Certificate of Records Disposition",
+    "cat": "REC",
+    "owner": "P26",
+    "co": "P15",
+    "exec": "FRM",
+    "tier": "C",
+    "signers": "Records owner & P26",
+    "fields": [
+      "Record series",
+      "Retention rule",
+      "Hold check result"
+    ],
+    "clauses": [
+      "Series & volume",
+      "Retention basis",
+      "Legal hold clearance",
+      "Method & date of destruction",
+      "Approvals"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "REG-01",
+    "name": "Response to Regulator Inquiry / Notice",
+    "cat": "REG",
+    "owner": "P30",
+    "co": "P01, P06",
+    "exec": "UNI",
+    "tier": "A",
+    "signers": "Authorised officer",
+    "fields": [
+      "Regulator",
+      "Reference & deadline",
+      "Questions"
+    ],
+    "clauses": [
+      "Acknowledgement",
+      "Responses",
+      "Confidentiality request",
+      "Without prejudice/ reservation"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "REG-02",
+    "name": "Accessibility Statement",
+    "cat": "ACC",
+    "owner": "P27",
+    "co": "P22",
+    "exec": "PUB",
+    "tier": "C",
+    "signers": "Published",
+    "fields": [
+      "WCAG level",
+      "Known limitations",
+      "Feedback contact"
+    ],
+    "clauses": [
+      "Conformance status (WCAG 2.2 AA; EN 301 549; EAA from 28 June 2025; India RPwD Act 2016 & GIGW 3.0)",
+      "Limitations",
+      "Feedback & enforcement procedure"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "REG-03",
+    "name": "Accessibility Conformance Report (VPAT-based)",
+    "cat": "ACC",
+    "owner": "P27",
+    "co": "",
+    "exec": "PUB",
+    "tier": "B",
+    "signers": "Published",
+    "fields": [
+      "Product version",
+      "Evaluation methods"
+    ],
+    "clauses": [
+      "Section 508 / EN 301 549 / WCAG tables",
+      "Remarks"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "REG-04",
+    "name": "Content & Acceptable Use Policy (Trust & Safety)",
+    "cat": "TNS",
+    "owner": "P29",
+    "co": "P09",
+    "exec": "PUB",
+    "tier": "B",
+    "signers": "Published",
+    "fields": [
+      "Grievance officer (India IT Rules 2021)"
+    ],
+    "clauses": [
+      "Prohibited content",
+      "Notice & action",
+      "Statement of reasons (DSA Art. 17)",
+      "India grievance officer & timelines [M][VERIFY]"
+    ],
+    "notes": ""
+  }
+]

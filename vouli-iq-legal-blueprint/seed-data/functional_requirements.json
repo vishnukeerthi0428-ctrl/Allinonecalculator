@@ -1,0 +1,402 @@
+[
+  {
+    "module": "M01",
+    "name": "Access & Persona Mode",
+    "requirements": [
+      {
+        "id": "FR-01-01",
+        "text": "The system shall allow sign-in to Legal Studio only for the two allow-listed identities, with passkey/WebAuthn MFA."
+      },
+      {
+        "id": "FR-01-02",
+        "text": "The system shall return HTTP 404 for Legal Studio routes and APIs to any other principal and log the attempt."
+      },
+      {
+        "id": "FR-01-03",
+        "text": "The system shall provide a Persona Mode switcher listing P01–P31, P34 (P32/P33 shown as dormant) and “All personas”."
+      },
+      {
+        "id": "FR-01-04",
+        "text": "The system shall record the acting persona on every action, draft, approval and export."
+      },
+      {
+        "id": "FR-01-05",
+        "text": "The system shall require step-up re-authentication for Generate-Final, Approve, Export-Final and Admin changes."
+      },
+      {
+        "id": "FR-01-06",
+        "text": "The system shall change the allow-list only with approval of both identities and alert both by e-mail and in-app."
+      },
+      {
+        "id": "FR-01-07",
+        "text": "The system shall warn on segregation-of-duties conflicts (e.g. same identity drafting and approving a Tier A document) and request the second identity as approver."
+      }
+    ]
+  },
+  {
+    "module": "M02",
+    "name": "Country Selector",
+    "requirements": [
+      {
+        "id": "FR-02-01",
+        "text": "The system shall display a searchable country dropdown populated from the Country Register, showing flag, name, ISO code and rule-pack status."
+      },
+      {
+        "id": "FR-02-02",
+        "text": "The system shall list only countries whose rule pack status is Counsel-approved and effective today, unless “Show pipeline countries” is toggled (draft-only generation)."
+      },
+      {
+        "id": "FR-02-03",
+        "text": "The system shall never list comprehensively sanctioned jurisdictions and shall block their entry by URL or API."
+      },
+      {
+        "id": "FR-02-04",
+        "text": "The system shall show, on hover, the country’s heat score, last review date and open [VERIFY] items."
+      },
+      {
+        "id": "FR-02-05",
+        "text": "The system shall default to India and support “India only (domestic)” as a first-class selection."
+      },
+      {
+        "id": "FR-02-06",
+        "text": "The system shall support sub-national selections where required (US state, Indian state of execution, Canadian province, UAE free zone DIFC/ADGM, Swiss canton) via a dependent dropdown."
+      }
+    ]
+  },
+  {
+    "module": "M03",
+    "name": "Document Selector",
+    "requirements": [
+      {
+        "id": "FR-03-01",
+        "text": "The system shall display a document dropdown grouped by category with owner persona, tier badge and execution-mode icon."
+      },
+      {
+        "id": "FR-03-02",
+        "text": "The system shall filter documents to those with an approved variant for the selected country; unavailable items show “Not yet available for {country}” with a request button."
+      },
+      {
+        "id": "FR-03-03",
+        "text": "The system shall filter by Persona Mode when a persona is active."
+      },
+      {
+        "id": "FR-03-04",
+        "text": "The system shall show a document card: purpose, typical signatories, estimated time, required attachments, and related documents that may be auto-attached."
+      },
+      {
+        "id": "FR-03-05",
+        "text": "The system shall allow favourites and recent documents."
+      }
+    ]
+  },
+  {
+    "module": "M04",
+    "name": "Dynamic Form Engine",
+    "requirements": [
+      {
+        "id": "FR-04-01",
+        "text": "The system shall compose the form from the Field Registry: common groups G1–G7 + document fields + India fields + country fields + sector overlays."
+      },
+      {
+        "id": "FR-04-02",
+        "text": "The system shall evaluate visibility and required-if rules on every change, within 100 ms client-side."
+      },
+      {
+        "id": "FR-04-03",
+        "text": "The system shall prefill from Entity, Vendor, Customer, Employee (minimised) and prior-contract registers, showing the source of each prefill."
+      },
+      {
+        "id": "FR-04-04",
+        "text": "The system shall validate formats per country (GSTIN, PAN, CIN, VAT, EIN, TRN, UEN, ABN, CNPJ, IBAN, postcode) and cross-field rules."
+      },
+      {
+        "id": "FR-04-05",
+        "text": "The system shall show a live “Compliance meter” listing triggered overlays (e.g. DPA required, DORA addendum, stamp duty) as the user answers."
+      },
+      {
+        "id": "FR-04-06",
+        "text": "The system shall autosave drafts every 10 seconds and on blur, with version history."
+      },
+      {
+        "id": "FR-04-07",
+        "text": "The system shall support repeatable groups (e.g. multiple parties, SKUs, sub-processors, prior inventions)."
+      },
+      {
+        "id": "FR-04-08",
+        "text": "The system shall support CSV/XLSX bulk input for bulk generation with row-level validation reports."
+      },
+      {
+        "id": "FR-04-09",
+        "text": "The system shall explain each field (“Why are we asking this?”) with the rule reference."
+      },
+      {
+        "id": "FR-04-10",
+        "text": "The system shall prevent free-text entry in fields that drive legal logic (enums only) and allow “Other – requires review” which raises tier."
+      }
+    ]
+  },
+  {
+    "module": "M05",
+    "name": "Generation Engine",
+    "requirements": [
+      {
+        "id": "FR-05-01",
+        "text": "The system shall execute the 15-stage pipeline (Section 7.1) and display progress by stage."
+      },
+      {
+        "id": "FR-05-02",
+        "text": "The system shall apply the dual-compliance resolution algorithm and present conflicts with ranked resolutions."
+      },
+      {
+        "id": "FR-05-03",
+        "text": "The system shall assemble clauses from the approved library only; AI-drafted free-text slots shall be visibly marked until approved."
+      },
+      {
+        "id": "FR-05-04",
+        "text": "The system shall produce a Compliance Report (rules applied, clauses included/excluded with reasons, overlays, conflicts, agent findings, confidence tags)."
+      },
+      {
+        "id": "FR-05-05",
+        "text": "The system shall complete standard generation within 20 s p95 and complex within 60 s p95."
+      },
+      {
+        "id": "FR-05-06",
+        "text": "The system shall be deterministic: same inputs + same versions ⇒ byte-identical DOCX body text (excluding timestamps)."
+      },
+      {
+        "id": "FR-05-07",
+        "text": "The system shall support regeneration after edits, preserving approved manual edits where the slot is editable."
+      }
+    ]
+  },
+  {
+    "module": "M06",
+    "name": "Preview, Edit & Compare",
+    "requirements": [
+      {
+        "id": "FR-06-01",
+        "text": "The system shall show a paginated preview with clause hover explanations and rule references."
+      },
+      {
+        "id": "FR-06-02",
+        "text": "The system shall allow inline edits only in editable slots; edits to locked clauses require a deviation request (Tier B/A)."
+      },
+      {
+        "id": "FR-06-03",
+        "text": "The system shall provide redline comparison between any two versions and against uploaded counterparty .docx."
+      },
+      {
+        "id": "FR-06-04",
+        "text": "The system shall run the Tier 2 Redline agent on counterparty paper and classify each clause against the playbook (within fallback / escalate)."
+      }
+    ]
+  },
+  {
+    "module": "M07",
+    "name": "Review & Approvals",
+    "requirements": [
+      {
+        "id": "FR-07-01",
+        "text": "The system shall route approvals by tier: C none (auto-gates), B owner persona, A owner persona + counsel reviewer + second identity."
+      },
+      {
+        "id": "FR-07-02",
+        "text": "The system shall show a gate checklist G1–G15 with pass/fail and blocking reasons."
+      },
+      {
+        "id": "FR-07-03",
+        "text": "The system shall capture approval with step-up auth, comment and timestamp; approvals invalidate on material change."
+      },
+      {
+        "id": "FR-07-04",
+        "text": "The system shall support invite-only external counsel review link (if enabled) limited to one document, expiring in ≤ 7 days, watermark-tracked."
+      }
+    ]
+  },
+  {
+    "module": "M08",
+    "name": "Export & Execution",
+    "requirements": [
+      {
+        "id": "FR-08-01",
+        "text": "The system shall export DOCX and PDF/A-2b; DRAFT watermark until READY."
+      },
+      {
+        "id": "FR-08-02",
+        "text": "The system shall name files per convention and embed metadata (doc_id, version, hash, rule-pack versions)."
+      },
+      {
+        "id": "FR-08-03",
+        "text": "The system shall route to e-sign providers when eligible, with signing order, signer authentication method (e-mail OTP, Aadhaar e-Sign, QES) and certificate retrieval."
+      },
+      {
+        "id": "FR-08-04",
+        "text": "The system shall generate a wet-ink execution pack (stamp-paper instructions, witness blocks, notarisation/apostille checklist) when required."
+      },
+      {
+        "id": "FR-08-05",
+        "text": "The system shall ingest executed copies (from provider webhook or upload), verify hash/version and mark Executed."
+      },
+      {
+        "id": "FR-08-06",
+        "text": "The system shall allow export of a signed-PDF + audit certificate bundle."
+      }
+    ]
+  },
+  {
+    "module": "M09",
+    "name": "Repository & Lifecycle",
+    "requirements": [
+      {
+        "id": "FR-09-01",
+        "text": "The system shall store all drafts, versions and executed documents in the India-hosted legal vault with encryption at rest (AES-256, KMS) and in transit (TLS 1.2+)."
+      },
+      {
+        "id": "FR-09-02",
+        "text": "The system shall extract and track obligations, renewal/notice dates and key terms into the Obligations Register."
+      },
+      {
+        "id": "FR-09-03",
+        "text": "The system shall send renewal and obligation reminders (90/60/30/7 days)."
+      },
+      {
+        "id": "FR-09-04",
+        "text": "The system shall apply retention schedules (P26) and block deletion under legal hold (P15)."
+      },
+      {
+        "id": "FR-09-05",
+        "text": "The system shall provide full-text and metadata search with filters (country, doc type, counterparty, status, persona)."
+      }
+    ]
+  },
+  {
+    "module": "M10",
+    "name": "Clause Library & Template Admin",
+    "requirements": [
+      {
+        "id": "FR-10-01",
+        "text": "The system shall manage clauses with variants, predicates, positions, citations, confidence tags and lifecycle states."
+      },
+      {
+        "id": "FR-10-02",
+        "text": "The system shall require counsel approval to move a clause or rule to Approved, and VK approval to make it Effective."
+      },
+      {
+        "id": "FR-10-03",
+        "text": "The system shall provide impact analysis: list of templates and open drafts affected by a change."
+      },
+      {
+        "id": "FR-10-04",
+        "text": "The system shall run golden-file regression tests on publish and block publish on failures."
+      },
+      {
+        "id": "FR-10-05",
+        "text": "The system shall support template authoring in a WYSIWYG + code view with slot markers."
+      }
+    ]
+  },
+  {
+    "module": "M11",
+    "name": "Country Rule Pack Admin",
+    "requirements": [
+      {
+        "id": "FR-11-01",
+        "text": "The system shall manage countries, sub-national units and 15 rule families with versioning, citations and confidence tags."
+      },
+      {
+        "id": "FR-11-02",
+        "text": "The system shall manage reference data: Indian state stamp-duty schedules, tax-ID formats, breach clocks, statutory holidays (for deadline calculation)."
+      },
+      {
+        "id": "FR-11-03",
+        "text": "The system shall flag rules past review date and propagate “needs review” to dependent templates."
+      }
+    ]
+  },
+  {
+    "module": "M12",
+    "name": "Registers",
+    "requirements": [
+      {
+        "id": "FR-12-01",
+        "text": "The system shall provide registers: Entity, Obligation (regulatory), Contract Obligations, Risk, AI Inventory, Breach, Legal Hold, Vendor/TPRM, Sub-processor, Transfer Map, Policy Inventory, Trade Secret, Dataset, Insurance, Issues/Findings."
+      },
+      {
+        "id": "FR-12-02",
+        "text": "Each register shall support import/export, audit trail, owner persona, review cadence and evidence links."
+      }
+    ]
+  },
+  {
+    "module": "M13",
+    "name": "AI Agents Console",
+    "requirements": [
+      {
+        "id": "FR-13-01",
+        "text": "The system shall show each agent’s status, last run, inputs used, outputs, findings and human dispositions."
+      },
+      {
+        "id": "FR-13-02",
+        "text": "The system shall require human disposition (accept/reject/modify) for every agent finding that affects a document or register."
+      },
+      {
+        "id": "FR-13-03",
+        "text": "The system shall allow VK to enable/disable agents and set autonomy level within guardrail limits."
+      },
+      {
+        "id": "FR-13-04",
+        "text": "The system shall log every prompt, retrieved source, model version and output for audit (with personal data masked)."
+      }
+    ]
+  },
+  {
+    "module": "M14",
+    "name": "Workflow Automations",
+    "requirements": [
+      {
+        "id": "FR-14-01",
+        "text": "The system shall run scheduled and event-driven workflows (Section 11) with retries, idempotency and run history."
+      },
+      {
+        "id": "FR-14-02",
+        "text": "The system shall provide a Unified Compliance Calendar with owner persona, due date, evidence requirement and status."
+      },
+      {
+        "id": "FR-14-03",
+        "text": "The system shall escalate overdue items per KRI rules (red KRI → owner action within 5 business days)."
+      }
+    ]
+  },
+  {
+    "module": "M15",
+    "name": "Dashboards & Reports",
+    "requirements": [
+      {
+        "id": "FR-15-01",
+        "text": "The system shall provide persona dashboards (KPIs/KRIs from each dossier Section 5) and the Board view (Part 9-D tiles)."
+      },
+      {
+        "id": "FR-15-02",
+        "text": "The system shall export Board packs (PDF) with non-privileged metrics and a separate privileged annex."
+      }
+    ]
+  },
+  {
+    "module": "M16",
+    "name": "Horizon Scanning & Watchlist",
+    "requirements": [
+      {
+        "id": "FR-16-01",
+        "text": "The system shall ingest official sources, classify relevance, extract obligations with quoted citations, and label status (enacted / in force / draft / guidance)."
+      },
+      {
+        "id": "FR-16-02",
+        "text": "The system shall map changes to affected rules, clauses and templates and create review tasks with deadlines."
+      },
+      {
+        "id": "FR-16-03",
+        "text": "The system shall auto-block affected templates when severity = High until re-approved (BR-31)."
+      }
+    ]
+  }
+]

@@ -1,0 +1,274 @@
+{
+  "personas": [
+    [
+      "P01",
+      "General Counsel / Chief Legal Officer",
+      "A Governance",
+      "Legal strategy, litigation, privilege, settlement authority, Board access",
+      "Tier 0 approver"
+    ],
+    [
+      "P02",
+      "Corporate Secretary / Governance Counsel",
+      "A Governance",
+      "Board/committee governance, minutes, resolutions, statutory registers, entity management",
+      "Execution"
+    ],
+    [
+      "P03",
+      "Chief Ethics & Compliance Officer",
+      "A Governance",
+      "Code of Conduct, ABAC, G&H, third-party diligence, compliance risk assessment",
+      "Execution"
+    ],
+    [
+      "P04",
+      "Chief Risk Officer",
+      "A Governance",
+      "ERM framework, risk appetite, risk register, KRIs, risk acceptance",
+      "Execution"
+    ],
+    [
+      "P05",
+      "Chief Privacy Officer",
+      "B Privacy & Cyber",
+      "Privacy programme, notices, RoPA, DPIAs, DSARs, DPAs",
+      "Tier 2 Execution & Redline"
+    ],
+    [
+      "P06",
+      "Data Protection Officer",
+      "B Privacy & Cyber",
+      "Statutory DPO tasks, regulator contact, breach register, obligation register",
+      "Tier 1 Policy & Ingestion"
+    ],
+    [
+      "P07",
+      "Cross-Border Data Transfer Counsel",
+      "B Privacy & Cyber",
+      "Transfer map, IGDTA, TIAs, localisation, government access",
+      "Execution"
+    ],
+    [
+      "P08",
+      "Cybersecurity & Incident Response Counsel",
+      "B Privacy & Cyber",
+      "IR legal annex, breach notification matrix, materiality, ransomware protocol",
+      "Execution"
+    ],
+    [
+      "P09",
+      "Chief AI Ethics & Governance Officer",
+      "C AI, IT & Emerging Tech",
+      "AI inventory, risk tiers, AI impact assessments, AI AUP, model cards",
+      "Tier 2 Execution & Redline"
+    ],
+    [
+      "P10",
+      "Global IT & Cloud Regulatory Counsel",
+      "C AI, IT & Emerging Tech",
+      "DORA/NIS2/Data Act, exit plans, infrastructure regulatory map",
+      "Execution"
+    ],
+    [
+      "P11",
+      "Open-Source Software Compliance Counsel",
+      "C AI, IT & Emerging Tech",
+      "OSS policy, SBOM, notices, CRA",
+      "Tier 1 Policy & Ingestion"
+    ],
+    [
+      "P12",
+      "Chief IP Counsel (incl. FTO)",
+      "D Commercial, IP & Litigation",
+      "IP portfolio, FTO, PIIAs, trade secrets, training-data rights",
+      "Execution"
+    ],
+    [
+      "P13",
+      "Lead Commercial & SaaS Transactions Counsel",
+      "D Commercial, IP & Litigation",
+      "MSA, DPA, AI addendum, SLA, reseller, playbook, obligations register",
+      "Tier 2 Execution & Redline"
+    ],
+    [
+      "P14",
+      "Antitrust & Competition Counsel",
+      "D Commercial, IP & Litigation",
+      "Competition policy, dawn raids, competitor contacts, merger control",
+      "Execution"
+    ],
+    [
+      "P15",
+      "E-Discovery & Litigation Readiness Counsel",
+      "D Commercial, IP & Litigation",
+      "Legal holds, data map, ESI and cross-border discovery protocols",
+      "Tier 3 Adversarial Audit"
+    ],
+    [
+      "P16",
+      "Global Risk Advisory Managing Partner (Laws → ITGCs)",
+      "E Assurance & Workforce",
+      "Unified control matrix, SOX ITGCs, SOC 2/ISO mapping",
+      "Execution"
+    ],
+    [
+      "P17",
+      "Regulatory & Statutory Compliance Leader",
+      "E Assurance & Workforce",
+      "Horizon scanning, obligation register, country packs, watchlist",
+      "Tier 1 Policy & Ingestion (lead)"
+    ],
+    [
+      "P18",
+      "Forensic & Integrity Services Partner",
+      "E Assurance & Workforce",
+      "Fraud analytics, forensics, chain of custody",
+      "Tier 3 Adversarial Audit"
+    ],
+    [
+      "P19",
+      "Global Employment & Labor Counsel",
+      "E Assurance & Workforce",
+      "Employment contracts, handbooks, classification, pay transparency, works councils",
+      "Execution"
+    ],
+    [
+      "P20",
+      "Trade Controls, Sanctions & Export Counsel",
+      "F Added",
+      "Screening, geo-blocking, classification, end-use certificates",
+      "Execution"
+    ],
+    [
+      "P21",
+      "Securities & Disclosure Counsel",
+      "F Added",
+      "Disclosure committee, insider trading, Reg FD, IPO readiness",
+      "Execution"
+    ],
+    [
+      "P22",
+      "Consumer Protection, Advertising & Digital Services Counsel",
+      "F Added",
+      "Claims substantiation, subscriptions, DSA, endorsements",
+      "Tier 2 Execution & Redline"
+    ],
+    [
+      "P23",
+      "Third-Party & Supply-Chain Risk Lead",
+      "F Added",
+      "TPRM tiering, vendor diligence, minimum clauses, sub-processor list",
+      "Tier 1 Policy & Ingestion"
+    ],
+    [
+      "P24",
+      "Insurance & Risk-Transfer Lead",
+      "F Added",
+      "Insurance programme, notice protocol, contract-to-coverage map",
+      "Execution"
+    ],
+    [
+      "P25",
+      "Head of Internal Audit (Third Line)",
+      "F Added",
+      "Independent assurance, audit plan, issue tracking",
+      "Tier 3 Adversarial Audit"
+    ],
+    [
+      "P26",
+      "Records & Information Governance Lead",
+      "F Added",
+      "Retention schedule, disposition, hold–disposition reconciliation",
+      "Execution"
+    ],
+    [
+      "P27",
+      "Accessibility & Digital Inclusion Lead",
+      "F Added",
+      "WCAG conformance, ACRs, accessibility statements, EAA",
+      "Execution"
+    ],
+    [
+      "P28",
+      "Tax, Indirect Tax & Transfer-Pricing Counsel",
+      "F Added",
+      "TP policy, intercompany agreements, GST/VAT, withholding, PE",
+      "Execution"
+    ],
+    [
+      "P29",
+      "Product Liability, Trust & Safety Lead",
+      "F Added",
+      "Content/AUP policy, safety risk assessments, transparency report",
+      "Execution"
+    ],
+    [
+      "P30",
+      "Regulatory Engagement, Gov Affairs & Crisis Comms Lead",
+      "F Added",
+      "Regulator responses, crisis plan, holding statements, lobbying filings",
+      "Execution"
+    ],
+    [
+      "P31",
+      "Whistleblower & Internal Investigations Lead",
+      "F Added",
+      "Speak-up intake, investigations, non-retaliation",
+      "Execution"
+    ],
+    [
+      "P32",
+      "Financial Crime / AML / KYC Lead",
+      "G Conditional",
+      "NOT TRIGGERED (no funds handling/money transmission) – re-test annually",
+      "Dormant"
+    ],
+    [
+      "P33",
+      "ESG & Sustainability Disclosure Lead",
+      "G Conditional",
+      "NOT TRIGGERED (watch: CSRD/CSDDD Omnibus thresholds) – re-test annually",
+      "Dormant"
+    ],
+    [
+      "P34",
+      "Sector Regulator Liaison (Flow-Down Mode)",
+      "G Conditional",
+      "DORA/HIPAA/RBI-SEBI-IRDAI flow-downs, BAA, sector checklists",
+      "Execution"
+    ]
+  ],
+  "platform": [
+    [
+      "U01",
+      "VK – Cockpit Owner / Super Admin",
+      "vishnu.keerthi0428@gmail.com and vk@vouliiq.com (only two identities allowed into the module)",
+      "All personas’ capabilities via Persona Mode; configures countries, documents, clauses, agents, workflows; final approver for go-live content"
+    ],
+    [
+      "U02",
+      "Persona Mode (role-play lens)",
+      "Same two identities acting “as” P01–P34",
+      "Filters catalogue, dashboards, approval queues and agent behaviour to the selected persona; every action logged with acting persona"
+    ],
+    [
+      "U03",
+      "External Local Counsel Reviewer (invite-only, optional)",
+      "Time-boxed magic-link reviewer, no cockpit access",
+      "Comments/approves a single generated draft; cannot see other data. Disabled by default; enabling requires VK approval"
+    ],
+    [
+      "U04",
+      "Counterparty Signatory (external)",
+      "Receives the final document via e-sign provider",
+      "Signs only; never logs into Vouli IQ"
+    ],
+    [
+      "U05",
+      "System Agents (non-human)",
+      "Service accounts per agent",
+      "Least-privilege tool access; cannot approve or release documents"
+    ]
+  ]
+}
